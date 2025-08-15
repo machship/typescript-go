@@ -6,11 +6,11 @@ import (
 	"os"
 	"time"
 
-	"github.com/microsoft/typescript-go/internal/bundled"
-	"github.com/microsoft/typescript-go/internal/execute"
-	"github.com/microsoft/typescript-go/internal/tspath"
-	"github.com/microsoft/typescript-go/internal/vfs"
-	"github.com/microsoft/typescript-go/internal/vfs/osvfs"
+	"github.com/microsoft/typescript-go/external/bundled"
+	"github.com/microsoft/typescript-go/external/execute"
+	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/microsoft/typescript-go/external/vfs/osvfs"
 	"golang.org/x/term"
 )
 

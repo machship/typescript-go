@@ -7,9 +7,9 @@ import (
 	"io"
 	"os"
 
-	"github.com/microsoft/typescript-go/internal/api"
-	"github.com/microsoft/typescript-go/internal/bundled"
-	"github.com/microsoft/typescript-go/internal/core"
+	"github.com/microsoft/typescript-go/external/api"
+	"github.com/microsoft/typescript-go/external/bundled"
+	"github.com/microsoft/typescript-go/external/core"
 )
 
 func runAPI(args []string) int {
