@@ -7,12 +7,12 @@ import (
 	"unicode/utf8"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/ls"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/testrunner"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/ls"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/testrunner"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 // Inserted in source files by surrounding desired text

@@ -3,18 +3,18 @@ package tstransforms_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/binder"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/module"
-	"github.com/microsoft/typescript-go/external/modulespecifiers"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/testutil/emittestutil"
-	"github.com/microsoft/typescript-go/external/testutil/parsetestutil"
-	"github.com/microsoft/typescript-go/external/transformers/tstransforms"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/binder"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/module"
+	"github.com/machship/typescript-go/external/modulespecifiers"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/testutil/emittestutil"
+	"github.com/machship/typescript-go/external/testutil/parsetestutil"
+	"github.com/machship/typescript-go/external/transformers/tstransforms"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type fakeProgram struct {

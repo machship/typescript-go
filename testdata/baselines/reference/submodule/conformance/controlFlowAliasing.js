@@ -284,7 +284,7 @@ if (a) { }
 
 const a = obj.fn();
 
-// repro from https://github.com/microsoft/TypeScript/issues/53267
+// repro from https://github.com/machship/TypeScript/issues/53267
 class Utils {
   static isDefined<T>(value: T): value is NonNullable<T> {
     return value != null;
@@ -556,7 +556,7 @@ const obj = {
 };
 if (a) { }
 const a = obj.fn();
-// repro from https://github.com/microsoft/TypeScript/issues/53267
+// repro from https://github.com/machship/TypeScript/issues/53267
 class Utils {
     static isDefined(value) {
         return value != null;
@@ -715,7 +715,7 @@ declare const obj: {
     fn: () => boolean;
 };
 declare const a: boolean;
-// repro from https://github.com/microsoft/TypeScript/issues/53267
+// repro from https://github.com/machship/TypeScript/issues/53267
 declare class Utils {
     static isDefined<T>(value: T): value is NonNullable<T>;
 }

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"iter"
 
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/core"
 )
 
 type Mapping struct {

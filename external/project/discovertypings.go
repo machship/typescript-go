@@ -7,12 +7,12 @@ import (
 	"unicode/utf8"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/packagejson"
-	"github.com/microsoft/typescript-go/external/semver"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/packagejson"
+	"github.com/machship/typescript-go/external/semver"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type CachedTyping struct {

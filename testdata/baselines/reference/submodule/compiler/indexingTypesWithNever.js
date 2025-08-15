@@ -41,7 +41,7 @@ declare const key: never
 
 const result6 = obj[key]
 
-// Expanded examples from https://github.com/Microsoft/TypeScript/issues/21988
+// Expanded examples from https://github.com/machship/TypeScript/issues/21988
 type RequiredPropNames<T> = {
   [P in keyof T]-?: undefined extends T[P] ? never : P
 }[keyof T];

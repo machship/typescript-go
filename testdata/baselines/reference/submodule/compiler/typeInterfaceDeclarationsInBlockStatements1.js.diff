@@ -5,7 +5,7 @@
 
  //// [typeInterfaceDeclarationsInBlockStatements1.js]
 -"use strict";
- // https://github.com/microsoft/TypeScript/issues/60175
+ // https://github.com/machship/TypeScript/issues/60175
  function f1() {
      if (true)
 -        ;
@@ -24,7 +24,7 @@
 
 
  //// [typeInterfaceDeclarationsInBlockStatements1.d.ts]
-+// https://github.com/microsoft/TypeScript/issues/60175
++// https://github.com/machship/TypeScript/issues/60175
  declare function f1(): void;
  declare function f2(): void;
  declare function f3(): void;

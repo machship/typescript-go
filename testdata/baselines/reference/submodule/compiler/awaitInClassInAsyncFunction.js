@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/awaitInClassInAsyncFunction.ts] ////
 
 //// [awaitInClassInAsyncFunction.ts]
-// https://github.com/microsoft/TypeScript/issues/34887
+// https://github.com/machship/TypeScript/issues/34887
 
 async function bar() {
     return 2;
@@ -15,7 +15,7 @@ async function foo() {
 
 
 //// [awaitInClassInAsyncFunction.js]
-// https://github.com/microsoft/TypeScript/issues/34887
+// https://github.com/machship/TypeScript/issues/34887
 async function bar() {
     return 2;
 }

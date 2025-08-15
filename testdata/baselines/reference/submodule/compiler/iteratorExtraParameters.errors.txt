@@ -5,7 +5,7 @@ iteratorExtraParameters.ts(17,10): error TS2488: Type '{ [Symbol.iterator](_: nu
 
 
 ==== iteratorExtraParameters.ts (4 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/57130
+    // https://github.com/machship/TypeScript/issues/57130
     const iter = {
         *[Symbol.iterator](_: number) {
             yield 0;

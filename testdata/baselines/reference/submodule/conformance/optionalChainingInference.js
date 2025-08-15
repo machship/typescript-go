@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/expressions/optionalChaining/optionalChainingInference.ts] ////
 
 //// [optionalChainingInference.ts]
-// https://github.com/microsoft/TypeScript/issues/34579
+// https://github.com/machship/TypeScript/issues/34579
 declare function unbox<T>(box: { value: T | undefined }): T;
 declare const su: string | undefined;
 declare const fnu: (() => number) | undefined;

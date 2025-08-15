@@ -60,7 +60,7 @@ class Example2 {
   }
 }
 
-// https://github.com/microsoft/TypeScript/issues/59728
+// https://github.com/machship/TypeScript/issues/59728
 
 class Example3 {
 >Example3 : Symbol(Example3, Decl(controlFlowAutoAccessor1.ts, 25, 1))

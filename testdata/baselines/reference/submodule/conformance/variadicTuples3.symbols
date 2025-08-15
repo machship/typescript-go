@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/tuple/variadicTuples3.ts] ////
 
 === variadicTuples3.ts ===
-// https://github.com/microsoft/TypeScript/issues/58697
+// https://github.com/machship/TypeScript/issues/58697
 
 function test1<T extends any[], P extends any[]>(): [...T, ...P] {
 >test1 : Symbol(test1, Decl(variadicTuples3.ts, 0, 0))

@@ -308,7 +308,7 @@ type TN5<T, U> = keyof { [K in keyof T as keyof { [P in K as T[P] extends U ? K 
 >TN5 : keyof { [K in keyof T as keyof { [P in K as T[P] extends U ? K : never]: true; }]: string; }
 >true : true
 
-// repro from https://github.com/microsoft/TypeScript/issues/55129
+// repro from https://github.com/machship/TypeScript/issues/55129
 type Fruit =
 >Fruit : Fruit
 

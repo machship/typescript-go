@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/constEnums/constEnumNoObjectPrototypePropertyAccess.ts] ////
 
 === constEnumNoObjectPrototypePropertyAccess.ts ===
-// https://github.com/microsoft/TypeScript/issues/55421
+// https://github.com/machship/TypeScript/issues/55421
 
 const enum Bebra {}
 >Bebra : Bebra

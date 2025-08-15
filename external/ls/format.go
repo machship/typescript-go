@@ -4,12 +4,12 @@ import (
 	"context"
 	"iter"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/astnav"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/format"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/astnav"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/format"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/scanner"
 )
 
 func toFormatCodeSettings(opt *lsproto.FormattingOptions) *format.FormatCodeSettings {

@@ -4,8 +4,8 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type OutputRecorderFS struct {

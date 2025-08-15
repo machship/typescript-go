@@ -3,7 +3,7 @@ package encoder
 import (
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/ast"
 )
 
 type stringTable struct {

@@ -5,7 +5,7 @@ asyncGeneratorParameterEvaluation.ts(7,22): error TS2304: Cannot find name 'z'.
 
 
 ==== asyncGeneratorParameterEvaluation.ts (4 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/40410
+    // https://github.com/machship/TypeScript/issues/40410
     async function* f1(x, y = z) {}
                               ~
 !!! error TS2304: Cannot find name 'z'.

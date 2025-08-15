@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/signatureCombiningRestParameters1.ts] ////
 
 === signatureCombiningRestParameters1.ts ===
-// https://github.com/microsoft/TypeScript/issues/58371
+// https://github.com/machship/TypeScript/issues/58371
 
 type T1 = "A" | "B";
 >T1 : T1

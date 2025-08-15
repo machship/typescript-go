@@ -4,7 +4,7 @@
 function* g() {}
 >g : Symbol(g, Decl(generatorImplicitAny.ts, 0, 0))
 
-// https://github.com/microsoft/TypeScript/issues/35105
+// https://github.com/machship/TypeScript/issues/35105
 declare function noop(): void;
 >noop : Symbol(noop, Decl(generatorImplicitAny.ts, 0, 16))
 

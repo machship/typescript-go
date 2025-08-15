@@ -109,7 +109,7 @@ const result6 = obj[key]
 >obj : Symbol(obj, Decl(indexingTypesWithNever.ts, 35, 13))
 >key : Symbol(key, Decl(indexingTypesWithNever.ts, 36, 13))
 
-// Expanded examples from https://github.com/Microsoft/TypeScript/issues/21988
+// Expanded examples from https://github.com/machship/TypeScript/issues/21988
 type RequiredPropNames<T> = {
 >RequiredPropNames : Symbol(RequiredPropNames, Decl(indexingTypesWithNever.ts, 38, 24))
 >T : Symbol(T, Decl(indexingTypesWithNever.ts, 41, 23))

@@ -9,7 +9,7 @@
 
 -==== labeledStatementExportDeclarationNoCrash1.ts (3 errors) ====
 +==== labeledStatementExportDeclarationNoCrash1.ts (4 errors) ====
-     // https://github.com/microsoft/TypeScript/issues/59372
+     // https://github.com/machship/TypeScript/issues/59372
      
      export const box: string
                   ~~~

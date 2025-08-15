@@ -123,7 +123,7 @@ constAssertions.ts(118,3): error TS2322: Type '3' is not assignable to type '2'.
     
     const ns1 = accessorNames('foo');
     
-    // repro from https://github.com/microsoft/TypeScript/issues/54374
+    // repro from https://github.com/machship/TypeScript/issues/54374
     interface Foo54374 {
       a: 1;
       b: 2;

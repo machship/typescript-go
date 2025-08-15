@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/classes/mixinWithBaseDependingOnSelfNoCrash1.ts] ////
 
 === mixinWithBaseDependingOnSelfNoCrash1.ts ===
-// https://github.com/microsoft/TypeScript/issues/60202
+// https://github.com/machship/TypeScript/issues/60202
 
 declare class Document<Parent> {}
 >Document : Document<Parent>

@@ -9,11 +9,11 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/tspath"
 	"github.com/peter-evans/patience"
 	"gotest.tools/v3/assert"
 )

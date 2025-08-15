@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/packagejson"
+	"github.com/machship/typescript-go/external/packagejson"
 	"gotest.tools/v3/assert"
 )
 

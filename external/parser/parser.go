@@ -4,12 +4,12 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/scanner"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type ParsingContext int
@@ -4052,7 +4052,7 @@ func (p *Parser) nextIsParenthesizedArrowFunctionExpression() core.Tristate {
 		// a good error message.
 		if ast.IsModifierKind(second) && second != ast.KindAsyncKeyword && p.lookAhead((*Parser).nextTokenIsIdentifier) {
 			if p.nextToken() == ast.KindAsKeyword {
-				// https://github.com/microsoft/TypeScript/issues/44466
+				// https://github.com/machship/TypeScript/issues/44466
 				return core.TSFalse
 			}
 			return core.TSTrue

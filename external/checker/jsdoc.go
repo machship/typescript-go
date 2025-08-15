@@ -1,9 +1,9 @@
 package checker
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/diagnostics"
 )
 
 func (c *Checker) checkUnmatchedJSDocParameters(node *ast.Node) {

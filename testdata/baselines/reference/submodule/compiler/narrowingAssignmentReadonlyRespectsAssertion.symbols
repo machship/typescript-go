@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowingAssignmentReadonlyRespectsAssertion.ts] ////
 
 === narrowingAssignmentReadonlyRespectsAssertion.ts ===
-// https://github.com/microsoft/TypeScript/issues/41984
+// https://github.com/machship/TypeScript/issues/41984
 
 interface TestCase<T extends string | number> {
 >TestCase : Symbol(TestCase, Decl(narrowingAssignmentReadonlyRespectsAssertion.ts, 0, 0))

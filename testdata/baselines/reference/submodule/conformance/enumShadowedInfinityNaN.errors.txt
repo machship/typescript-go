@@ -3,7 +3,7 @@ enumShadowedInfinityNaN.ts(13,9): error TS18033: Type '{}' is not assignable to 
 
 
 ==== enumShadowedInfinityNaN.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/54981
+    // https://github.com/machship/TypeScript/issues/54981
     
     {
       let Infinity = {};

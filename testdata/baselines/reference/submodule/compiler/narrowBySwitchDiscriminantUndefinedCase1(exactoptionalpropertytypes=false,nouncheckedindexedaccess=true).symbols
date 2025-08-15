@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowBySwitchDiscriminantUndefinedCase1.ts] ////
 
 === narrowBySwitchDiscriminantUndefinedCase1.ts ===
-// https://github.com/microsoft/TypeScript/issues/57999
+// https://github.com/machship/TypeScript/issues/57999
 
 interface A {
 >A : Symbol(A, Decl(narrowBySwitchDiscriminantUndefinedCase1.ts, 0, 0))

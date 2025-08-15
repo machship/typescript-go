@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/literal/templateLiteralTypes5.ts] ////
 
 === templateLiteralTypes5.ts ===
-// https://github.com/microsoft/TypeScript/issues/55364
+// https://github.com/machship/TypeScript/issues/55364
 interface TypeMap {
   a: "A";
 >a : "A"

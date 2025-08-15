@@ -85,7 +85,7 @@ namespace Example5 {
     t = s;
 }
 
-// https://github.com/Microsoft/TypeScript/issues/14865
+// https://github.com/machship/TypeScript/issues/14865
 namespace GH14865 {
     type Style1 = {
         type: "A";
@@ -107,7 +107,7 @@ namespace GH14865 {
     b = a; // should be assignable
 }
 
-// https://github.com/Microsoft/TypeScript/issues/30170
+// https://github.com/machship/TypeScript/issues/30170
 namespace GH30170 {
     interface Blue {
         color: 'blue'
@@ -122,7 +122,7 @@ namespace GH30170 {
     }
 }
 
-// https://github.com/Microsoft/TypeScript/issues/12052
+// https://github.com/machship/TypeScript/issues/12052
 namespace GH12052 {
     interface ILinearAxis { type: "linear"; }
 
@@ -144,7 +144,7 @@ namespace GH12052 {
     good.type = getAxisType();
 }
 
-// https://github.com/Microsoft/TypeScript/issues/18421
+// https://github.com/machship/TypeScript/issues/18421
 namespace GH18421 {
     interface ThingTypeOne {
         type: 'one';
@@ -165,7 +165,7 @@ namespace GH18421 {
     }
 }
 
-// https://github.com/Microsoft/TypeScript/issues/15907
+// https://github.com/machship/TypeScript/issues/15907
 namespace GH15907 {
     type Action = { type: 'activate' } | { type: 'disactivate' };
 
@@ -178,7 +178,7 @@ namespace GH15907 {
     dispatchAction({ type : (active? 'disactivate' : 'activate') });
 }
 
-// https://github.com/Microsoft/TypeScript/issues/20889
+// https://github.com/machship/TypeScript/issues/20889
 namespace GH20889 {
     interface A1 {
         type: "A1";
@@ -195,7 +195,7 @@ namespace GH20889 {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/39357
+// https://github.com/machship/TypeScript/issues/39357
 namespace GH39357 {
     type A = ["a", number] | ["b", number] | ["c", string];
     type B = "a" | "b" | "c";
@@ -203,7 +203,7 @@ namespace GH39357 {
     const a: A = b === "a" || b === "b" ? [b, 1] : ["c", ""];
 }
 
-// https://github.com/microsoft/TypeScript/issues/58603
+// https://github.com/machship/TypeScript/issues/58603
 namespace GH58603 {
     enum MyEnum { A = 1, B = 2 }
 
@@ -266,7 +266,7 @@ var Example5;
     // combinations is too complex.
     t = s;
 })(Example5 || (Example5 = {}));
-// https://github.com/Microsoft/TypeScript/issues/14865
+// https://github.com/machship/TypeScript/issues/14865
 var GH14865;
 (function (GH14865) {
     const a = { type: "A", data: "whatevs" };
@@ -275,7 +275,7 @@ var GH14865;
     b.type; // "A" | "B"
     b = a; // should be assignable
 })(GH14865 || (GH14865 = {}));
-// https://github.com/Microsoft/TypeScript/issues/30170
+// https://github.com/machship/TypeScript/issues/30170
 var GH30170;
 (function (GH30170) {
     function draw(val) { }
@@ -283,7 +283,7 @@ var GH30170;
         return draw({ color: currentColor });
     }
 })(GH30170 || (GH30170 = {}));
-// https://github.com/Microsoft/TypeScript/issues/12052
+// https://github.com/machship/TypeScript/issues/12052
 var GH12052;
 (function (GH12052) {
     function getAxisType() {
@@ -298,7 +298,7 @@ var GH12052;
     const good = { type: undefined };
     good.type = getAxisType();
 })(GH12052 || (GH12052 = {}));
-// https://github.com/Microsoft/TypeScript/issues/18421
+// https://github.com/machship/TypeScript/issues/18421
 var GH18421;
 (function (GH18421) {
     function makeNewThing(thingType) {
@@ -307,7 +307,7 @@ var GH18421;
         };
     }
 })(GH18421 || (GH18421 = {}));
-// https://github.com/Microsoft/TypeScript/issues/15907
+// https://github.com/machship/TypeScript/issues/15907
 var GH15907;
 (function (GH15907) {
     function dispatchAction(action) {
@@ -315,7 +315,7 @@ var GH15907;
     const active = true;
     dispatchAction({ type: (active ? 'disactivate' : 'activate') });
 })(GH15907 || (GH15907 = {}));
-// https://github.com/Microsoft/TypeScript/issues/20889
+// https://github.com/machship/TypeScript/issues/20889
 var GH20889;
 (function (GH20889) {
     function foo(obj1) {
@@ -324,12 +324,12 @@ var GH20889;
         };
     }
 })(GH20889 || (GH20889 = {}));
-// https://github.com/microsoft/TypeScript/issues/39357
+// https://github.com/machship/TypeScript/issues/39357
 var GH39357;
 (function (GH39357) {
     const a = b === "a" || b === "b" ? [b, 1] : ["c", ""];
 })(GH39357 || (GH39357 = {}));
-// https://github.com/microsoft/TypeScript/issues/58603
+// https://github.com/machship/TypeScript/issues/58603
 var GH58603;
 (function (GH58603) {
     let MyEnum;

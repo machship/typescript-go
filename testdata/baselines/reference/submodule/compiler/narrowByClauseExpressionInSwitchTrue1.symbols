@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowByClauseExpressionInSwitchTrue1.ts] ////
 
 === narrowByClauseExpressionInSwitchTrue1.ts ===
-// https://github.com/microsoft/TypeScript/issues/37178
+// https://github.com/machship/TypeScript/issues/37178
 
 type A = { type: "A" };
 >A : Symbol(A, Decl(narrowByClauseExpressionInSwitchTrue1.ts, 0, 0))

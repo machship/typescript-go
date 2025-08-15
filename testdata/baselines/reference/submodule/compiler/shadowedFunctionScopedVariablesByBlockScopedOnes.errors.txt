@@ -6,7 +6,7 @@ shadowedFunctionScopedVariablesByBlockScopedOnes.ts(23,17): error TS2481: Cannot
 
 
 ==== shadowedFunctionScopedVariablesByBlockScopedOnes.ts (5 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/2185
+    // https://github.com/machship/TypeScript/issues/2185
     
     function test1() {
         for (let v; ; ) { var v; }

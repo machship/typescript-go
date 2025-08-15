@@ -3,7 +3,7 @@ package tsoptions
 import (
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/diagnostics"
 )
 
 var BuildOpts = slices.Concat(commonOptionsWithBuild, optionsForBuild)

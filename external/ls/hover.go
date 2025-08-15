@@ -6,11 +6,11 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/astnav"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/astnav"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
 )
 
 const (

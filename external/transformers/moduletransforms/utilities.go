@@ -1,12 +1,12 @@
 package moduletransforms
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/outputpaths"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/transformers"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/outputpaths"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/transformers"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 func isDeclarationNameOfEnumOrNamespace(emitContext *printer.EmitContext, node *ast.IdentifierNode) bool {

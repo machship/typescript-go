@@ -460,7 +460,7 @@ const Derived02c01 = new Derived02(1);
 const Derived02c02 = new Derived02<number>();
 const Derived02c03 = new Derived02<number>(1);
 
-// https://github.com/Microsoft/TypeScript/issues/16211
+// https://github.com/machship/TypeScript/issues/16211
 interface Base02 {}
 interface Base02Constructor { new <T = A>(a: T): Base02 & T; }
 declare const Base02: Base02Constructor;
@@ -491,7 +491,7 @@ const t03c02 = (<t03<number, number>>x).a;
 const t03c03 = (<t03<1, 1>>x).a;
 const t03c04 = (<t03<number, 1>>x).a;
 
-// https://github.com/Microsoft/TypeScript/issues/16221
+// https://github.com/machship/TypeScript/issues/16221
 interface SelfReference<T = SelfReference<string>> {}
 
 //// [genericDefaults.js]
@@ -1013,7 +1013,7 @@ declare const Derived02c00: Derived02<string>;
 declare const Derived02c01: Derived02<number>;
 declare const Derived02c02: Derived02<number>;
 declare const Derived02c03: Derived02<number>;
-// https://github.com/Microsoft/TypeScript/issues/16211
+// https://github.com/machship/TypeScript/issues/16211
 interface Base02 {
 }
 interface Base02Constructor {
@@ -1051,6 +1051,6 @@ declare const t03c01: [1, 1];
 declare const t03c02: [number, number];
 declare const t03c03: [1, 1];
 declare const t03c04: [number, 1];
-// https://github.com/Microsoft/TypeScript/issues/16221
+// https://github.com/machship/TypeScript/issues/16221
 interface SelfReference<T = SelfReference<string>> {
 }

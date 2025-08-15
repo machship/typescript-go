@@ -26,7 +26,7 @@ type Foo<A> = A extends Constrain<infer X, A> ? X : never;
 type T0 = Foo<string>;  // string
 >T0 : string
 
-// https://github.com/microsoft/TypeScript/issues/57286#issuecomment-1927920336
+// https://github.com/machship/TypeScript/issues/57286#issuecomment-1927920336
 
 class BaseClass<V> {
 >BaseClass : BaseClass<V>

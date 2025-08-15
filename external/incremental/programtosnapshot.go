@@ -3,13 +3,13 @@ package incremental
 import (
 	"context"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 func programToSnapshot(program *compiler.Program, oldProgram *Program, hashWithText bool) *snapshot {

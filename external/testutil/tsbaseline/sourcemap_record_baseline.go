@@ -3,10 +3,10 @@ package tsbaseline
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/testutil/baseline"
-	"github.com/microsoft/typescript-go/external/testutil/harnessutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/testutil/baseline"
+	"github.com/machship/typescript-go/external/testutil/harnessutil"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 func DoSourcemapRecordBaseline(

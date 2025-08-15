@@ -1,10 +1,10 @@
 package ls
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
 )
 
 type ScriptElementKind string

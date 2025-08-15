@@ -1,6 +1,6 @@
 package jsxtransforms
 
-import "github.com/microsoft/typescript-go/external/ast"
+import "github.com/machship/typescript-go/external/ast"
 
 func createExpressionFromEntityName(factory ast.NodeFactoryCoercible, node *ast.Node) *ast.Expression {
 	if ast.IsQualifiedName(node) {

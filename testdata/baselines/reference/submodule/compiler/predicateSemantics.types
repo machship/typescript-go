@@ -146,7 +146,7 @@ function foo(this: Object | undefined) {
 >0 : 0
 }
 
-// https://github.com/microsoft/TypeScript/issues/60401
+// https://github.com/machship/TypeScript/issues/60401
 {
   const maybe = null as true | null;
 >maybe : true
@@ -189,7 +189,7 @@ function foo(this: Object | undefined) {
 >true : true
 }
 
-// https://github.com/microsoft/TypeScript/issues/60439
+// https://github.com/machship/TypeScript/issues/60439
 class X {
 >X : X
 
@@ -203,7 +203,7 @@ class X {
   }
 }
 
-// https://github.com/microsoft/TypeScript/issues/60614
+// https://github.com/machship/TypeScript/issues/60614
 declare function tag<T>(
 >tag : <T>(strings: TemplateStringsArray, ...values: number[]) => T
 

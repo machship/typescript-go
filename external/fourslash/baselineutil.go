@@ -10,11 +10,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/ls"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/ls"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type baselineFromTest struct {

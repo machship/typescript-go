@@ -34,10 +34,10 @@ awaitedTypeStrictNull.ts(26,12): error TS2589: Type instantiation is excessively
                ~~~~~~~~~~~~~~~~~~~~
 !!! error TS2589: Type instantiation is excessively deep and possibly infinite.
     
-    // https://github.com/microsoft/TypeScript/issues/46934
+    // https://github.com/machship/TypeScript/issues/46934
     type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
     
-    // https://github.com/microsoft/TypeScript/issues/33562
+    // https://github.com/machship/TypeScript/issues/33562
     type MaybePromise<T> = T | Promise<T> | PromiseLike<T>
     declare function MaybePromise<T>(value: T): MaybePromise<T>;
     
@@ -54,7 +54,7 @@ awaitedTypeStrictNull.ts(26,12): error TS2589: Type instantiation is excessively
         ])
     }
     
-    // https://github.com/microsoft/TypeScript/issues/45924
+    // https://github.com/machship/TypeScript/issues/45924
     class Api<D = {}> {
     	// Should result in `Promise<T>` instead of `Promise<Awaited<T>>`.
     	async post<T = D>() { return this.request<T>(); }

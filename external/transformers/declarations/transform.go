@@ -3,15 +3,15 @@ package declarations
 import (
 	"fmt"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/modulespecifiers"
-	"github.com/microsoft/typescript-go/external/nodebuilder"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/transformers"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/modulespecifiers"
+	"github.com/machship/typescript-go/external/nodebuilder"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/transformers"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type ReferencedFilePair struct {

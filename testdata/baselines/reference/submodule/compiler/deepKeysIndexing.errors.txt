@@ -4,7 +4,7 @@ deepKeysIndexing.ts(55,26): error TS2345: Argument of type 'true' is not assigna
 
 
 ==== deepKeysIndexing.ts (3 errors) ====
-    // regression test from https://github.com/Microsoft/TypeScript/issues/29692
+    // regression test from https://github.com/machship/TypeScript/issues/29692
     interface DeepObject {
       [k1: string]: {
         [k2: string]: any;

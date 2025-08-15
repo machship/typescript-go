@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/transformNestedGeneratorsWithTry.ts] ////
 
 //// [main.ts]
-// https://github.com/Microsoft/TypeScript/issues/11177
+// https://github.com/machship/TypeScript/issues/11177
 import * as Bluebird from 'bluebird';
 async function a(): Bluebird<void> {
   try {
@@ -25,7 +25,7 @@ declare module "bluebird" {
 //// [main.js]
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-// https://github.com/Microsoft/TypeScript/issues/11177
+// https://github.com/machship/TypeScript/issues/11177
 const Bluebird = require("bluebird");
 async function a() {
     try {

@@ -3,16 +3,16 @@ package fourslash_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/fourslash"
-	. "github.com/microsoft/typescript-go/external/fourslash/tests/util"
-	"github.com/microsoft/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/fourslash"
+	. "github.com/machship/typescript-go/external/fourslash/tests/util"
+	"github.com/machship/typescript-go/external/testutil"
 )
 
 func TestCompletionsDotDotDotInObjectLiteral1(t *testing.T) {
 	t.Parallel()
 
 	defer testutil.RecoverAndFail(t, "Panic on fourslash test")
-	const content = `// https://github.com/microsoft/TypeScript/issues/57540
+	const content = `// https://github.com/machship/TypeScript/issues/57540
 
 const foo = { b: 100 };
 

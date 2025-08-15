@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/noImplicitThisBigThis.ts] ////
 
 === noImplicitThisBigThis.ts ===
-// https://github.com/microsoft/TypeScript/issues/29902
+// https://github.com/machship/TypeScript/issues/29902
 
 function createObj() {
 >createObj : Symbol(createObj, Decl(noImplicitThisBigThis.ts, 0, 0))

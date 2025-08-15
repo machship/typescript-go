@@ -3,7 +3,7 @@ contextuallyTypedOptionalProperty.ts(9,18): error TS18048: 'y' is possibly 'unde
 
 
 ==== contextuallyTypedOptionalProperty.ts (2 errors) ====
-    // repro from https://github.com/microsoft/TypeScript/issues/55164
+    // repro from https://github.com/machship/TypeScript/issues/55164
     
     declare function match<T>(cb: (value: T) => boolean): T;
     

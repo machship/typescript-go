@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/mappedTypeTupleConstraintAssignability.ts] ////
 
 === mappedTypeTupleConstraintAssignability.ts ===
-// https://github.com/microsoft/TypeScript/issues/53359#issuecomment-1475390594
+// https://github.com/machship/TypeScript/issues/53359#issuecomment-1475390594
 
 type Writeable<T> = { -readonly [P in keyof T]: T[P] };
 >Writeable : Symbol(Writeable, Decl(mappedTypeTupleConstraintAssignability.ts, 0, 0))
@@ -45,7 +45,7 @@ declare function createZodEnum<U extends string, T extends Readonly<[U, ...U[]]>
 >Writeable : Symbol(Writeable, Decl(mappedTypeTupleConstraintAssignability.ts, 0, 0))
 >T : Symbol(T, Decl(mappedTypeTupleConstraintAssignability.ts, 10, 48))
 
-// https://github.com/microsoft/TypeScript/issues/53359#issuecomment-1475390607
+// https://github.com/machship/TypeScript/issues/53359#issuecomment-1475390607
 
 type Maybe<T> = T | null | undefined;
 >Maybe : Symbol(Maybe, Decl(mappedTypeTupleConstraintAssignability.ts, 10, 116))

@@ -4,11 +4,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnosticwriter"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnosticwriter"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 // Simplifies parsing an input string into a SourceFile for testing purposes.

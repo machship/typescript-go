@@ -3,14 +3,14 @@ package compiler
 import (
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
-	"github.com/microsoft/typescript-go/external/vfs/cachedvfs"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs/cachedvfs"
 )
 
 type CompilerHost interface {

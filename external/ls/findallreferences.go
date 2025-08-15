@@ -8,17 +8,17 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/astnav"
-	"github.com/microsoft/typescript-go/external/binder"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/astnav"
+	"github.com/machship/typescript-go/external/binder"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/scanner"
 
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 // === types for settings ===

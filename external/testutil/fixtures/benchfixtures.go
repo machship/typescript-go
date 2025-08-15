@@ -3,8 +3,8 @@ package fixtures
 import (
 	"path/filepath"
 
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/testutil/filefixture"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/testutil/filefixture"
 )
 
 var BenchFixtures = []filefixture.Fixture{

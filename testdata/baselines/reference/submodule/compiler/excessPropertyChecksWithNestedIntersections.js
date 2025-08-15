@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/excessPropertyChecksWithNestedIntersections.ts] ////
 
 //// [excessPropertyChecksWithNestedIntersections.ts]
-// https://github.com/Microsoft/TypeScript/issues/13813
+// https://github.com/machship/TypeScript/issues/13813
 
 interface A {
     x: string
@@ -25,7 +25,7 @@ let d: D = { a: { x: 'hello' }, c: 5 }; // ok
 let e: D = { a: { x: 2 }, c: 5 }; // error - types of property x are incompatible
 let f: D = { a: { x: 'hello', y: 2 }, c: 5 }; // error - y does not exist in type A
 
-// https://github.com/Microsoft/TypeScript/issues/18075
+// https://github.com/machship/TypeScript/issues/18075
 
 export type MyType = { id: number; } & { name: string; } & { photo: { id: number; } & { url: string; } }
 
@@ -47,7 +47,7 @@ export const myInstance: MyType = {
     }
 };
 
-// https://github.com/Microsoft/TypeScript/issues/28616
+// https://github.com/machship/TypeScript/issues/28616
 
 export type View<T> = { [K in keyof T]: T[K] extends object ? boolean | View<T[K]> : boolean };
 

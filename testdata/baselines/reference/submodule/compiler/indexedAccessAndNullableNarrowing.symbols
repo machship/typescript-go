@@ -75,7 +75,7 @@ function f3<T, K extends keyof T>(t: T[K], p1: Partial<T>[K] & {}, p2: Partial<T
 >p2 : Symbol(p2, Decl(indexedAccessAndNullableNarrowing.ts, 14, 66))
 }
 
-// https://github.com/microsoft/TypeScript/issues/57693
+// https://github.com/machship/TypeScript/issues/57693
 
 type AnyObject = Record<string, any>;
 >AnyObject : Symbol(AnyObject, Decl(indexedAccessAndNullableNarrowing.ts, 17, 1))

@@ -81,7 +81,7 @@ class Private {
 >value : Symbol(value, Decl(jsdocAccessibilityTagDeclarations.js, 29, 10))
 }
 
-// https://github.com/microsoft/TypeScript/issues/38401
+// https://github.com/machship/TypeScript/issues/38401
 class C {
 >C : Symbol(C, Decl(jsdocAccessibilityTagDeclarations.js, 30, 1))
 

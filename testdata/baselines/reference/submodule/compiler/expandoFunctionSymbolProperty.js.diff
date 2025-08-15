@@ -4,7 +4,7 @@
 
 
  //// [expandoFunctionSymbolProperty.d.ts]
-+// repro from https://github.com/microsoft/TypeScript/issues/54220
++// repro from https://github.com/machship/TypeScript/issues/54220
  declare const symb: unique symbol;
  interface TestSymb {
      (): void;

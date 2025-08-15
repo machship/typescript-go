@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/mergedInstantiationAssignment.ts] ////
 
 === mergedInstantiationAssignment.ts ===
-// https://github.com/microsoft/TypeScript/issues/56320
+// https://github.com/machship/TypeScript/issues/56320
 
 class GenericObject<T = number> {
 >GenericObject : GenericObject<T>

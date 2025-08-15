@@ -21,7 +21,7 @@ import (
 	"unicode"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/repo"
 )
 
 type diagnosticMessage struct {

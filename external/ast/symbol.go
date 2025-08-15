@@ -3,7 +3,7 @@ package ast
 import (
 	"sync/atomic"
 
-	"github.com/microsoft/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/collections"
 )
 
 // Symbol

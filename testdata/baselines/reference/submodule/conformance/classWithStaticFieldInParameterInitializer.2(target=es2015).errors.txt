@@ -3,7 +3,7 @@ classWithStaticFieldInParameterInitializer.2.ts(6,45): error TS2373: Parameter '
 
 
 ==== classWithStaticFieldInParameterInitializer.2.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/36295
+    // https://github.com/machship/TypeScript/issues/36295
     class C {}
     ((b = class extends C { static x = 1 }) => { var C; })();
                         ~

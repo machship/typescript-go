@@ -4,10 +4,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/fourslash"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/testutil/projecttestutil"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/fourslash"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/testutil/projecttestutil"
 	"gotest.tools/v3/assert"
 )
 

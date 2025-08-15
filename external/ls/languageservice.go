@@ -1,9 +1,9 @@
 package ls
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
 )
 
 type LanguageService struct {

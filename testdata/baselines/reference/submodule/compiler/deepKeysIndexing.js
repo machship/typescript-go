@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/deepKeysIndexing.ts] ////
 
 //// [deepKeysIndexing.ts]
-// regression test from https://github.com/Microsoft/TypeScript/issues/29692
+// regression test from https://github.com/machship/TypeScript/issues/29692
 interface DeepObject {
   [k1: string]: {
     [k2: string]: any;

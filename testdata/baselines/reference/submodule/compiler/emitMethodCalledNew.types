@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/emitMethodCalledNew.ts] ////
 
 === emitMethodCalledNew.ts ===
-// https://github.com/microsoft/TypeScript/issues/55075
+// https://github.com/machship/TypeScript/issues/55075
 
 export const a = {
 >a : { "new"(x: number): number; }

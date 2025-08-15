@@ -7,16 +7,16 @@ import (
 	"sync"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/api/encoder"
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/astnav"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/project"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/api/encoder"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/astnav"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/project"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type handleMap[T any] map[Handle[T]]*T

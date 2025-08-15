@@ -797,7 +797,7 @@ const a = obj.fn();
 >obj : Symbol(obj, Decl(controlFlowAliasing.ts, 275, 5))
 >fn : Symbol(fn, Decl(controlFlowAliasing.ts, 275, 13))
 
-// repro from https://github.com/microsoft/TypeScript/issues/53267
+// repro from https://github.com/machship/TypeScript/issues/53267
 class Utils {
 >Utils : Symbol(Utils, Decl(controlFlowAliasing.ts, 281, 19))
 

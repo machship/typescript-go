@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/extractInferenceImprovement.ts] ////
 
 //// [extractInferenceImprovement.ts]
-// repro mostly from https://github.com/Microsoft/TypeScript/issues/25065
+// repro mostly from https://github.com/machship/TypeScript/issues/25065
 function getProperty2<T, K extends keyof T>(obj: T, key: Extract<K, string>): T[K] {
     return obj[key];
 }
@@ -32,7 +32,7 @@ prop = getProperty3(obj, s);
 
 
 //// [extractInferenceImprovement.js]
-// repro mostly from https://github.com/Microsoft/TypeScript/issues/25065
+// repro mostly from https://github.com/machship/TypeScript/issues/25065
 function getProperty2(obj, key) {
     return obj[key];
 }

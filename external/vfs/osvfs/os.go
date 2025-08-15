@@ -8,9 +8,9 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
-	"github.com/microsoft/typescript-go/external/vfs/internal"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs/internal"
 )
 
 // FS creates a new FS from the OS file system.

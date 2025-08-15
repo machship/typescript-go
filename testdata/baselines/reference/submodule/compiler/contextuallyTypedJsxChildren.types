@@ -6,7 +6,7 @@
 import React from 'react';
 >React : typeof React
 
-// repro from https://github.com/microsoft/TypeScript/issues/53941
+// repro from https://github.com/machship/TypeScript/issues/53941
 declare namespace DropdownMenu {
   interface BaseProps {
     icon: string;

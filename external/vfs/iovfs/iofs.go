@@ -5,10 +5,10 @@ import (
 	"io/fs"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
-	"github.com/microsoft/typescript-go/external/vfs/internal"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs/internal"
 )
 
 type RealpathFS interface {

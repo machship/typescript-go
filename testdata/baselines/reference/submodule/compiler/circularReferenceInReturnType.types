@@ -40,7 +40,7 @@ const res3 = fn3()(() => res3);
 >() => res3 : () => (a: unknown) => void
 >res3 : (a: unknown) => void
 
-// https://github.com/microsoft/TypeScript/issues/58616
+// https://github.com/machship/TypeScript/issues/58616
 
 function foo(arg: Parameters<typeof bar>[0]) {
 >foo : (arg: string) => string

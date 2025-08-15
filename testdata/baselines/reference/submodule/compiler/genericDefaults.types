@@ -1892,7 +1892,7 @@ const Derived02c03 = new Derived02<number>(1);
 >Derived02 : typeof Derived02
 >1 : 1
 
-// https://github.com/Microsoft/TypeScript/issues/16211
+// https://github.com/machship/TypeScript/issues/16211
 interface Base02 {}
 interface Base02Constructor { new <T = A>(a: T): Base02 & T; }
 >a : T
@@ -2047,5 +2047,5 @@ const t03c04 = (<t03<number, 1>>x).a;
 >x : any
 >a : [number, 1]
 
-// https://github.com/Microsoft/TypeScript/issues/16221
+// https://github.com/machship/TypeScript/issues/16221
 interface SelfReference<T = SelfReference<string>> {}

@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/decorators/class/method/parameter/decoratorOnClassMethodParameter3.ts] ////
 
 === decoratorOnClassMethodParameter3.ts ===
-// https://github.com/microsoft/TypeScript/issues/48509
+// https://github.com/machship/TypeScript/issues/48509
 declare function dec(a: any): any;
 >dec : Symbol(dec, Decl(decoratorOnClassMethodParameter3.ts, 0, 0))
 >a : Symbol(a, Decl(decoratorOnClassMethodParameter3.ts, 1, 21))

@@ -83,7 +83,7 @@ function f5<T, K extends keyof T>(obj: T | undefined, key: K) {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/57381
+// https://github.com/machship/TypeScript/issues/57381
 
 function f6<T extends string | (new () => {})>(a: T) {
   if (typeof a !== "string") {
@@ -151,7 +151,7 @@ function f5(obj, key) {
         obj[key];
     }
 }
-// https://github.com/microsoft/TypeScript/issues/57381
+// https://github.com/machship/TypeScript/issues/57381
 function f6(a) {
     if (typeof a !== "string") {
         new a();

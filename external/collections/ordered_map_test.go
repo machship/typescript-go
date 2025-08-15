@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/collections"
 	"gotest.tools/v3/assert"
 )
 

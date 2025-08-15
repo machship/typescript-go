@@ -19,7 +19,7 @@ labeledStatementDeclarationListInLoopNoCrash3.ts(22,1): error TS1160: Unterminat
 
 
 ==== labeledStatementDeclarationListInLoopNoCrash3.ts (18 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/59345
+    // https://github.com/machship/TypeScript/issues/59345
     
     export class ParseThemeData {
       parseButton(button: any) {

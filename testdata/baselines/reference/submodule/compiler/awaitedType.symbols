@@ -124,7 +124,7 @@ type T17 = Awaited<BadPromise1>; // error
 >Awaited : Symbol(Awaited, Decl(lib.es5.d.ts, --, --))
 >BadPromise1 : Symbol(BadPromise1, Decl(awaitedType.ts, 21, 31))
 
-// https://github.com/microsoft/TypeScript/issues/46934
+// https://github.com/machship/TypeScript/issues/46934
 type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >T18 : Symbol(T18, Decl(awaitedType.ts, 25, 32))
 >Awaited : Symbol(Awaited, Decl(lib.es5.d.ts, --, --))
@@ -133,7 +133,7 @@ type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >value : Symbol(value, Decl(awaitedType.ts, 28, 31))
 >other : Symbol(other, Decl(awaitedType.ts, 28, 45))
 
-// https://github.com/microsoft/TypeScript/issues/33562
+// https://github.com/machship/TypeScript/issues/33562
 type MaybePromise<T> = T | Promise<T> | PromiseLike<T>
 >MaybePromise : Symbol(MaybePromise, Decl(awaitedType.ts, 31, 54), Decl(awaitedType.ts, 28, 69))
 >T : Symbol(T, Decl(awaitedType.ts, 31, 18))
@@ -417,7 +417,7 @@ type _Expect<TActual extends TExpected, TExpected> = TActual;
 >TExpected : Symbol(TExpected, Decl(awaitedType.ts, 164, 39))
 >TActual : Symbol(TActual, Decl(awaitedType.ts, 164, 13))
 
-// https://github.com/microsoft/TypeScript/issues/48320
+// https://github.com/machship/TypeScript/issues/48320
 async function f17<T extends (...args: any[]) => Promise<any>>(fn: T) {
 >f17 : Symbol(f17, Decl(awaitedType.ts, 164, 61))
 >T : Symbol(T, Decl(awaitedType.ts, 167, 19))
@@ -448,7 +448,7 @@ async function f17_usage() {
 >x : Symbol(x, Decl(awaitedType.ts, 173, 12))
 }
 
-// https://github.com/microsoft/TypeScript/issues/47144
+// https://github.com/machship/TypeScript/issues/47144
 type GenericStructure<
 >GenericStructure : Symbol(GenericStructure, Decl(awaitedType.ts, 174, 1))
 

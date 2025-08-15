@@ -3,7 +3,7 @@ noImplicitAnyUnionNormalizedObjectLiteral1.ts(17,3): error TS7018: Object litera
 
 
 ==== noImplicitAnyUnionNormalizedObjectLiteral1.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/58150
+    // https://github.com/machship/TypeScript/issues/58150
     
     function doSthWithParams(params: unknown) {
       if (typeof params !== "object") {

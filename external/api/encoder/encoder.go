@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/ast"
 )
 
 const (

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/jsxIntrinsicDeclaredUsingTemplateLiteralTypeSignatures.tsx] ////
 
 === jsxIntrinsicDeclaredUsingTemplateLiteralTypeSignatures.tsx ===
-// https://github.com/microsoft/TypeScript/issues/55240
+// https://github.com/machship/TypeScript/issues/55240
 
 declare namespace JSX {
 >JSX : Symbol(JSX, Decl(jsxIntrinsicDeclaredUsingTemplateLiteralTypeSignatures.tsx, 0, 0))

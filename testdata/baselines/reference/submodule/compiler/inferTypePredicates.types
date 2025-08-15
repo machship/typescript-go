@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/inferTypePredicates.ts] ////
 
 === inferTypePredicates.ts ===
-// https://github.com/microsoft/TypeScript/issues/16069
+// https://github.com/machship/TypeScript/issues/16069
 
 const numsOrNull = [1, 2, 3, 4, null];
 >numsOrNull : (number | null)[]
@@ -194,7 +194,7 @@ const mySecondGuard = (o: string | undefined) => myGuard(o);
 >myGuard : (o: string | undefined) => o is string
 >o : string | undefined
 
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1327449914
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1327449914
 // This doesn't work because the false condition prevents type guard inference.
 // Breaking up the filters does work.
 type MyObj = { data?: string };
@@ -273,7 +273,7 @@ const result = myArray
 
 const result2 = myArray
 >result2 : any[][]
->myArray  .map((arr) => arr.list)  .filter((arr) => !!arr)  .filter(arr => arr.length)  .map((arr) => arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map(obj => JSON.parse(obj.data))  ) : any[][]
+>myArray  .map((arr) => arr.list)  .filter((arr) => !!arr)  .filter(arr => arr.length)  .map((arr) => arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map(obj => JSON.parse(obj.data))  ) : any[][]
 >myArray  .map((arr) => arr.list)  .filter((arr) => !!arr)  .filter(arr => arr.length)  .map : <U>(callbackfn: (value: MyObj[], index: number, array: MyObj[][]) => U, thisArg?: any) => U[]
 >myArray  .map((arr) => arr.list)  .filter((arr) => !!arr)  .filter(arr => arr.length) : MyObj[][]
 >myArray  .map((arr) => arr.list)  .filter((arr) => !!arr)  .filter : { <S extends MyObj[]>(predicate: (value: MyObj[], index: number, array: MyObj[][]) => value is S, thisArg?: any): S[]; (predicate: (value: MyObj[], index: number, array: MyObj[][]) => unknown, thisArg?: any): MyObj[][]; }
@@ -309,12 +309,12 @@ const result2 = myArray
 
   .map((arr) => arr  // should ok
 >map : <U>(callbackfn: (value: MyObj[], index: number, array: MyObj[][]) => U, thisArg?: any) => U[]
->(arr) => arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map(obj => JSON.parse(obj.data)) : (arr: MyObj[]) => any[]
+>(arr) => arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map(obj => JSON.parse(obj.data)) : (arr: MyObj[]) => any[]
 >arr : MyObj[]
->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map(obj => JSON.parse(obj.data)) : any[]
->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : <U>(callbackfn: (value: MyObj, index: number, array: MyObj[]) => U, thisArg?: any) => U[]
->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data) : MyObj[]
->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter : { <S extends MyObj>(predicate: (value: MyObj, index: number, array: MyObj[]) => value is S, thisArg?: any): S[]; (predicate: (value: MyObj, index: number, array: MyObj[]) => unknown, thisArg?: any): MyObj[]; }
+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map(obj => JSON.parse(obj.data)) : any[]
+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : <U>(callbackfn: (value: MyObj, index: number, array: MyObj[]) => U, thisArg?: any) => U[]
+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data) : MyObj[]
+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter : { <S extends MyObj>(predicate: (value: MyObj, index: number, array: MyObj[]) => value is S, thisArg?: any): S[]; (predicate: (value: MyObj, index: number, array: MyObj[]) => unknown, thisArg?: any): MyObj[]; }
 >arr  // should ok    .filter((obj) => obj) : MyObj[]
 >arr  // should ok    .filter : { <S extends MyObj>(predicate: (value: MyObj, index: number, array: MyObj[]) => value is S, thisArg?: any): S[]; (predicate: (value: MyObj, index: number, array: MyObj[]) => unknown, thisArg?: any): MyObj[]; }
 >arr : MyObj[]
@@ -325,7 +325,7 @@ const result2 = myArray
 >obj : MyObj
 >obj : MyObj
 
-    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384
+    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384
     .filter(obj => !!obj.data)
 >filter : { <S extends MyObj>(predicate: (value: MyObj, index: number, array: MyObj[]) => value is S, thisArg?: any): S[]; (predicate: (value: MyObj, index: number, array: MyObj[]) => unknown, thisArg?: any): MyObj[]; }
 >obj => !!obj.data : (obj: MyObj) => boolean
@@ -350,7 +350,7 @@ const result2 = myArray
 
   );
 
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1183547889
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1183547889
 type Foo = {
 >Foo : Foo
 
@@ -407,7 +407,7 @@ if (isBarNonNull(fooOrBar)) {
 >fooOrBar : Bar
 }
 
-// https://github.com/microsoft/TypeScript/issues/38390#issuecomment-626019466
+// https://github.com/machship/TypeScript/issues/38390#issuecomment-626019466
 // Ryan's example (currently legal):
 const a = [1, "foo", 2, "bar"].filter(x => typeof x === "string");
 >a : string[]
@@ -979,7 +979,7 @@ function inferWithRest(x: string | null, ...f: ["a", "b"]) {
 >'string' : "string"
 }
 
-// https://github.com/microsoft/TypeScript/issues/57947
+// https://github.com/machship/TypeScript/issues/57947
 declare const foobar:
 >foobar : { type: "foo"; foo: number; } | { type: "bar"; bar: string; }
 
@@ -1013,7 +1013,7 @@ if (foobarPred(foobar)) {
 >foo : number
 }
 
-// https://github.com/microsoft/TypeScript/issues/60778
+// https://github.com/machship/TypeScript/issues/60778
 const arrTest: Array<number> = [1, 2, null, 3].filter(
 >arrTest : number[]
 >[1, 2, null, 3].filter(  (x) => (x != null) satisfies boolean,) : number[]

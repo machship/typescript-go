@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/blockScopedBindingCaptureThisInFunction.ts] ////
 
 === blockScopedBindingCaptureThisInFunction.ts ===
-// https://github.com/Microsoft/TypeScript/issues/11038
+// https://github.com/machship/TypeScript/issues/11038
 () => function () {
     for (let someKey in {}) {
 >someKey : Symbol(someKey, Decl(blockScopedBindingCaptureThisInFunction.ts, 2, 12))

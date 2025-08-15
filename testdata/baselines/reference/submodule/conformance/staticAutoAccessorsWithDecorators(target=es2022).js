@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/classes/propertyMemberDeclarations/staticAutoAccessorsWithDecorators.ts] ////
 
 //// [staticAutoAccessorsWithDecorators.ts]
-// https://github.com/microsoft/TypeScript/issues/53752
+// https://github.com/machship/TypeScript/issues/53752
 
 class A {
     // uses class reference
@@ -15,7 +15,7 @@ class A {
 
 
 //// [staticAutoAccessorsWithDecorators.js]
-// https://github.com/microsoft/TypeScript/issues/53752
+// https://github.com/machship/TypeScript/issues/53752
 class A {
     // uses class reference
     @((t, c) => { })

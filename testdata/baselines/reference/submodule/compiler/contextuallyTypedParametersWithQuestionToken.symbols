@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/contextuallyTypedParametersWithQuestionToken.ts] ////
 
 === contextuallyTypedParametersWithQuestionToken.ts ===
-// https://github.com/microsoft/TypeScript/issues/54948
+// https://github.com/machship/TypeScript/issues/54948
 
 function acceptNum(num: number) {}
 >acceptNum : Symbol(acceptNum, Decl(contextuallyTypedParametersWithQuestionToken.ts, 0, 0))

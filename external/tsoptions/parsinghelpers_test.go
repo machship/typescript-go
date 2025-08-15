@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/core"
 )
 
 func TestParseCompilerOptionNoMissingFields(t *testing.T) {

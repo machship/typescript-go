@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/genericCallInferenceConditionalType1.ts] ////
 
 === genericCallInferenceConditionalType1.ts ===
-// https://github.com/microsoft/TypeScript/issues/59108
+// https://github.com/machship/TypeScript/issues/59108
 
 declare const f: <T>(f: (x: T) => unknown) => (x: T) => unknown;
 >f : Symbol(f, Decl(genericCallInferenceConditionalType1.ts, 2, 13))

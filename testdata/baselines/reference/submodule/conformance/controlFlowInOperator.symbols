@@ -63,7 +63,7 @@ if (d in c) {
 >c : Symbol(c, Decl(controlFlowInOperator.ts, 7, 13))
 }
 
-// repro from https://github.com/microsoft/TypeScript/issues/54790
+// repro from https://github.com/machship/TypeScript/issues/54790
 
 function uniqueID_54790(
 >uniqueID_54790 : Symbol(uniqueID_54790, Decl(controlFlowInOperator.ts, 25, 1))

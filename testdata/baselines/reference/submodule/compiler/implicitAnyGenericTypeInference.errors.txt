@@ -47,7 +47,7 @@ implicitAnyGenericTypeInference.ts(29,24): error TS7011: Function expression, wh
        ~~~~~
 !!! error TS7011: Function expression, which lacks return-type annotation, implicitly has an 'any' return type.
     
-    // https://github.com/microsoft/TypeScript/issues/44913
+    // https://github.com/machship/TypeScript/issues/44913
     Promise.resolve().catch(e => null);
                             ~~~~~~~~~
 !!! error TS7011: Function expression, which lacks return-type annotation, implicitly has an 'any' return type.

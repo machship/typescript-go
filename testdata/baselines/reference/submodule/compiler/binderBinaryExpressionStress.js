@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/binderBinaryExpressionStress.ts] ////
 
 //// [binderBinaryExpressionStress.ts]
-// regression test for https://github.com/microsoft/TypeScript/issues/35633
+// regression test for https://github.com/machship/TypeScript/issues/35633
 // If we need to emit comments or subsitutions for a node, we have to skip the trampoline
 // that allows us to handle emitting arbitrarily complex binary expressions
 // so we simplify the emit as much as possible to allow us to emit. In addition,

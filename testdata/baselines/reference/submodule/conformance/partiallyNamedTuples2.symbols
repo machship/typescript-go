@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/tuple/named/partiallyNamedTuples2.ts] ////
 
 === partiallyNamedTuples2.ts ===
-// https://github.com/microsoft/TypeScript/issues/55693
+// https://github.com/machship/TypeScript/issues/55693
 interface MultiKeyMap<Keys extends readonly unknown[], Value> {
 >MultiKeyMap : Symbol(MultiKeyMap, Decl(partiallyNamedTuples2.ts, 0, 0))
 >Keys : Symbol(Keys, Decl(partiallyNamedTuples2.ts, 1, 22))

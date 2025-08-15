@@ -5,13 +5,13 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/packagejson"
-	"github.com/microsoft/typescript-go/external/semver"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/packagejson"
+	"github.com/machship/typescript-go/external/semver"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type resolved struct {
@@ -498,7 +498,7 @@ func (r *resolutionState) loadModuleFromSelfNameReference() *resolved {
 		subpath = "."
 	}
 	// Maybe TODO: splitting extensions into two priorities should be unnecessary, except
-	// https://github.com/microsoft/TypeScript/issues/50762 makes the behavior different.
+	// https://github.com/machship/TypeScript/issues/50762 makes the behavior different.
 	// As long as that bug exists, we need to do two passes here in self-name loading
 	// in order to be consistent with (non-self) library-name loading in
 	// `loadModuleFromNearestNodeModulesDirectoryWorker`, which uses two passes in order
@@ -1639,7 +1639,7 @@ func (r *resolutionState) getPackageJsonInfo(packageDirectory string, onlyRecord
 			if existing.PackageDirectory == packageDirectory {
 				return existing
 			}
-			// https://github.com/microsoft/TypeScript/pull/50740
+			// https://github.com/machship/TypeScript/pull/50740
 			return &packagejson.InfoCacheEntry{
 				PackageDirectory: packageDirectory,
 				DirectoryExists:  true,

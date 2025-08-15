@@ -13,19 +13,19 @@ import (
 	"sync/atomic"
 	"unicode/utf8"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/binder"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/evaluator"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/module"
-	"github.com/microsoft/typescript-go/external/modulespecifiers"
-	"github.com/microsoft/typescript-go/external/scanner"
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/binder"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/evaluator"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/module"
+	"github.com/machship/typescript-go/external/modulespecifiers"
+	"github.com/machship/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 // CheckMode
@@ -14732,7 +14732,7 @@ func (c *Checker) getSuggestedImportSource(moduleReference string, tsExtension s
 	importSourceWithoutExtension := tspath.RemoveExtension(moduleReference, tsExtension)
 
 	// Direct users to import source with .js extension if outputting an ES module.
-	// @see https://github.com/microsoft/TypeScript/issues/42151
+	// @see https://github.com/machship/TypeScript/issues/42151
 	if c.moduleKind.IsNonNodeESM() || mode == core.ModuleKindESNext {
 		preferTs := tspath.IsDeclarationFileName(moduleReference) && c.compilerOptions.GetAllowImportingTsExtensions()
 		var ext string
@@ -17401,7 +17401,7 @@ func (c *Checker) isGlobalSymbolConstructor(node *ast.Node) bool {
 func (c *Checker) widenTypeForVariableLikeDeclaration(t *Type, declaration *ast.Node, reportErrors bool) *Type {
 	if t != nil {
 		// This special case is required for backwards compatibility with libraries that merge a `symbol` property into `SymbolConstructor`.
-		// See https://github.com/microsoft/typescript-go/issues/1212
+		// See https://github.com/machship/typescript-go/issues/1212
 		if t.flags&TypeFlagsESSymbol != 0 && c.isGlobalSymbolConstructor(declaration.Parent) {
 			t = c.getESSymbolLikeTypeForNode(declaration)
 		}

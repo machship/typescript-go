@@ -3,8 +3,8 @@ package module
 import (
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/packagejson"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/packagejson"
 )
 
 type ModeAwareCache[T any] map[ModeAwareCacheKey]T

@@ -3,9 +3,9 @@ package printer
 import (
 	"fmt"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
 )
 
 // Flags enum to track count of temp variables and a few dedicated names

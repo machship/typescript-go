@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/transformNestedGeneratorsWithTry.ts] ////
 
 === main.ts ===
-// https://github.com/Microsoft/TypeScript/issues/11177
+// https://github.com/machship/TypeScript/issues/11177
 import * as Bluebird from 'bluebird';
 >Bluebird : Symbol(Bluebird, Decl(main.ts, 1, 6))
 

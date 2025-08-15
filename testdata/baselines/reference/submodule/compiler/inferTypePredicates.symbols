@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/inferTypePredicates.ts] ////
 
 === inferTypePredicates.ts ===
-// https://github.com/microsoft/TypeScript/issues/16069
+// https://github.com/machship/TypeScript/issues/16069
 
 const numsOrNull = [1, 2, 3, 4, null];
 >numsOrNull : Symbol(numsOrNull, Decl(inferTypePredicates.ts, 2, 5))
@@ -127,7 +127,7 @@ const mySecondGuard = (o: string | undefined) => myGuard(o);
 >myGuard : Symbol(myGuard, Decl(inferTypePredicates.ts, 38, 5))
 >o : Symbol(o, Decl(inferTypePredicates.ts, 39, 23))
 
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1327449914
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1327449914
 // This doesn't work because the false condition prevents type guard inference.
 // Breaking up the filters does work.
 type MyObj = { data?: string };
@@ -222,8 +222,8 @@ const result2 = myArray
   .map((arr) => arr  // should ok
 >map : Symbol(map, Decl(lib.es5.d.ts, --, --))
 >arr : Symbol(arr, Decl(inferTypePredicates.ts, 60, 8))
->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : Symbol(map, Decl(lib.es5.d.ts, --, --))
->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : Symbol(map, Decl(lib.es5.d.ts, --, --))
+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 >arr  // should ok    .filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 >arr : Symbol(arr, Decl(inferTypePredicates.ts, 60, 8))
 
@@ -232,7 +232,7 @@ const result2 = myArray
 >obj : Symbol(obj, Decl(inferTypePredicates.ts, 61, 13))
 >obj : Symbol(obj, Decl(inferTypePredicates.ts, 61, 13))
 
-    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384
+    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384
     .filter(obj => !!obj.data)
 >filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 >obj : Symbol(obj, Decl(inferTypePredicates.ts, 63, 12))
@@ -252,7 +252,7 @@ const result2 = myArray
 
   );
 
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1183547889
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1183547889
 type Foo = {
 >Foo : Symbol(Foo, Decl(inferTypePredicates.ts, 65, 4))
 
@@ -304,7 +304,7 @@ if (isBarNonNull(fooOrBar)) {
 >fooOrBar : Symbol(fooOrBar, Decl(inferTypePredicates.ts, 81, 5))
 }
 
-// https://github.com/microsoft/TypeScript/issues/38390#issuecomment-626019466
+// https://github.com/machship/TypeScript/issues/38390#issuecomment-626019466
 // Ryan's example (currently legal):
 const a = [1, "foo", 2, "bar"].filter(x => typeof x === "string");
 >a : Symbol(a, Decl(inferTypePredicates.ts, 88, 5))
@@ -747,7 +747,7 @@ function inferWithRest(x: string | null, ...f: ["a", "b"]) {
 >x : Symbol(x, Decl(inferTypePredicates.ts, 265, 23))
 }
 
-// https://github.com/microsoft/TypeScript/issues/57947
+// https://github.com/machship/TypeScript/issues/57947
 declare const foobar:
 >foobar : Symbol(foobar, Decl(inferTypePredicates.ts, 270, 13))
 
@@ -777,7 +777,7 @@ if (foobarPred(foobar)) {
 >foo : Symbol(foo, Decl(inferTypePredicates.ts, 271, 18))
 }
 
-// https://github.com/microsoft/TypeScript/issues/60778
+// https://github.com/machship/TypeScript/issues/60778
 const arrTest: Array<number> = [1, 2, null, 3].filter(
 >arrTest : Symbol(arrTest, Decl(inferTypePredicates.ts, 280, 5))
 >Array : Symbol(Array, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))

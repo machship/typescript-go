@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/templateLiteralIntersection.ts] ////
 
 //// [templateLiteralIntersection.ts]
-// https://github.com/microsoft/TypeScript/issues/48034
+// https://github.com/machship/TypeScript/issues/48034
 const a = 'a'
 
 type A = typeof a
@@ -31,5 +31,5 @@ type OriginE = `${MixE}`
 type OriginF = `${A}foo${A}`;
 
 //// [templateLiteralIntersection.js]
-// https://github.com/microsoft/TypeScript/issues/48034
+// https://github.com/machship/TypeScript/issues/48034
 const a = 'a';

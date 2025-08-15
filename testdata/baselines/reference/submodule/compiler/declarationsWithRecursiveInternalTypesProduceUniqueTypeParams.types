@@ -4,7 +4,7 @@
 // Note that both of the following have an `any` in their return type from where we bottom out the type printout
 // for having too many instances of the same symbol nesting.
 
-// Slightly simplified repro from https://github.com/microsoft/TypeScript/issues/30732 so it's easier to read and debug
+// Slightly simplified repro from https://github.com/machship/TypeScript/issues/30732 so it's easier to read and debug
 export type Key<U> = keyof U;
 >Key : keyof U
 
@@ -106,7 +106,7 @@ export const updateIfChanged = <T>(t: T) => {
 
 };
 
-// example from https://github.com/microsoft/TypeScript/issues/31605
+// example from https://github.com/machship/TypeScript/issues/31605
 
 export const testRecFun = <T extends Object>(parent: T) => {
 >testRecFun : <T extends Object>(parent: T) => { result: T; deeper: <U extends Object>(child: U) => { result: T & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U_3 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U_3 & U_4 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U_3 & U_4 & U_5 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U_3 & U_4 & U_5 & U_6 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U_3 & U_4 & U_5 & U_6 & U_7 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U_3 & U_4 & U_5 & U_6 & U_7 & U_8 & U; deeper: <U extends Object>(child: U) => { result: T & U_1 & U_2 & U_3 & U_4 & U_5 & U_6 & U_7 & U_8 & U_9 & U; deeper: <U extends Object>(child: U) => any; }; }; }; }; }; }; }; }; }; }; }

@@ -154,7 +154,7 @@ type TN3<T> = keyof { [P in keyof T as Exclude<Exclude<Exclude<P, 'c'>, 'b'>, 'a
 type TN4<T, U> = keyof { [K in keyof T as (K extends U ? T[K] : never) extends T[K] ? K : never]: string };
 type TN5<T, U> = keyof { [K in keyof T as keyof { [P in K as T[P] extends U ? K : never]: true }]: string };
 
-// repro from https://github.com/microsoft/TypeScript/issues/55129
+// repro from https://github.com/machship/TypeScript/issues/55129
 type Fruit =
   | {
       name: "apple";
@@ -375,7 +375,7 @@ type TN5<T, U> = keyof {
         [P in K as T[P] extends U ? K : never]: true;
     }]: string;
 };
-// repro from https://github.com/microsoft/TypeScript/issues/55129
+// repro from https://github.com/machship/TypeScript/issues/55129
 type Fruit = {
     name: "apple";
     color: "red";

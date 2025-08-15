@@ -17,7 +17,7 @@ awaitInNonAsyncFunction.ts(40,1): error TS1378: Top-level 'await' expressions ar
 
 
 ==== awaitInNonAsyncFunction.ts (16 errors) ====
-    // https://github.com/Microsoft/TypeScript/issues/26586
+    // https://github.com/machship/TypeScript/issues/26586
     
     function normalFunc(p: Promise<number>) {
       for await (const _ of []);

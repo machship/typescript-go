@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/isolatedDeclarationsAddUndefined2.ts] ////
 
 //// [isolatedDeclarationsAddUndefined2.ts]
-// https://github.com/microsoft/TypeScript/issues/60123
+// https://github.com/machship/TypeScript/issues/60123
 
 export class Bar {
     constructor(private x?: Array | undefined) {}
@@ -33,7 +33,7 @@ exports.Bar4 = exports.Bar3 = exports.Bar2 = exports.Bar = void 0;
 exports.test1 = test1;
 exports.test2 = test2;
 exports.test3 = test3;
-// https://github.com/microsoft/TypeScript/issues/60123
+// https://github.com/machship/TypeScript/issues/60123
 class Bar {
     x;
     constructor(x) {
@@ -68,7 +68,7 @@ function test3(x) { }
 
 
 //// [isolatedDeclarationsAddUndefined2.d.ts]
-// https://github.com/microsoft/TypeScript/issues/60123
+// https://github.com/machship/TypeScript/issues/60123
 export declare class Bar {
     private x?;
     constructor(x?: Array | undefined);

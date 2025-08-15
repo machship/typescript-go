@@ -11,8 +11,8 @@ import (
 	"testing/fstest"
 	"unicode/utf16"
 
-	"github.com/microsoft/typescript-go/external/testutil"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/vfs"
 	"gotest.tools/v3/assert"
 )
 

@@ -8,10 +8,10 @@ import (
 	"sync"
 
 	"github.com/dlclark/regexp2"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type FileMatcherPatterns struct {

@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/classes/propertyMemberDeclarations/instanceMemberWithComputedPropertyName2.ts] ////
 
 //// [instanceMemberWithComputedPropertyName2.ts]
-// https://github.com/microsoft/TypeScript/issues/33857
+// https://github.com/machship/TypeScript/issues/33857
 "use strict";
 const x = 1;
 class C {
@@ -10,7 +10,7 @@ class C {
 
 
 //// [instanceMemberWithComputedPropertyName2.js]
-// https://github.com/microsoft/TypeScript/issues/33857
+// https://github.com/machship/TypeScript/issues/33857
 "use strict";
 const x = 1;
 class C {

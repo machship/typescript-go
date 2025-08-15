@@ -1,7 +1,7 @@
 package ast
 
 import (
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/core"
 )
 
 type SubtreeFacts int32

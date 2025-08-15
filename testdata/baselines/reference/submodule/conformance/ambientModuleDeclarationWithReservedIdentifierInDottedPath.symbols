@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/ambient/ambientModuleDeclarationWithReservedIdentifierInDottedPath.ts] ////
 
 === ambientModuleDeclarationWithReservedIdentifierInDottedPath.ts ===
-// https://github.com/microsoft/TypeScript/issues/7840
+// https://github.com/machship/TypeScript/issues/7840
 
 declare module chrome.debugger {
 >chrome : Symbol(chrome, Decl(ambientModuleDeclarationWithReservedIdentifierInDottedPath.ts, 0, 0))

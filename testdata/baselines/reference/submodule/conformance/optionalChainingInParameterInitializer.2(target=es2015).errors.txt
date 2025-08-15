@@ -3,7 +3,7 @@ optionalChainingInParameterInitializer.2.ts(6,19): error TS2373: Parameter 'd' c
 
 
 ==== optionalChainingInParameterInitializer.2.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/36295
+    // https://github.com/machship/TypeScript/issues/36295
     const a = (): { d: string } | undefined => undefined;
     ((b = a()?.d) => { var a; })();
           ~

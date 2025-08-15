@@ -3,11 +3,11 @@ package packagejson
 import (
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/semver"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/semver"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 var typeScriptVersion = semver.MustParse(core.Version())

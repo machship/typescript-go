@@ -28,7 +28,7 @@ class Example2 {
   }
 }
 
-// https://github.com/microsoft/TypeScript/issues/59728
+// https://github.com/machship/TypeScript/issues/59728
 
 class Example3 {
   accessor value;
@@ -82,7 +82,7 @@ class Example2 {
         return 0;
     }
 }
-// https://github.com/microsoft/TypeScript/issues/59728
+// https://github.com/machship/TypeScript/issues/59728
 class Example3 {
     accessor value;
     constructor(n) {
@@ -119,7 +119,7 @@ declare class Example2 {
     constructor(test: number | undefined);
     getTest(): number;
 }
-// https://github.com/microsoft/TypeScript/issues/59728
+// https://github.com/machship/TypeScript/issues/59728
 declare class Example3 {
     accessor value: number | null;
     constructor(n: number);

@@ -3,8 +3,8 @@ package fourslash_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/fourslash"
-	"github.com/microsoft/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/fourslash"
+	"github.com/machship/typescript-go/external/testutil"
 )
 
 func TestQuickInfoFromContextualUnionType1(t *testing.T) {
@@ -12,7 +12,7 @@ func TestQuickInfoFromContextualUnionType1(t *testing.T) {
 
 	defer testutil.RecoverAndFail(t, "Panic on fourslash test")
 	const content = `// @strict: true
-// based on https://github.com/microsoft/TypeScript/issues/55495
+// based on https://github.com/machship/TypeScript/issues/55495
 type X =
   | {
       name: string;

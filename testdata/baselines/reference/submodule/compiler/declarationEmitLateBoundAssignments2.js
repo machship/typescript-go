@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/declarationEmitLateBoundAssignments2.ts] ////
 
 //// [declarationEmitLateBoundAssignments2.ts]
-// https://github.com/microsoft/TypeScript/issues/54811
+// https://github.com/machship/TypeScript/issues/54811
 
 const c = "C"
 const num = 1
@@ -71,7 +71,7 @@ arrow10[emoji] = 0
 
 
 //// [declarationEmitLateBoundAssignments2.js]
-// https://github.com/microsoft/TypeScript/issues/54811
+// https://github.com/machship/TypeScript/issues/54811
 const c = "C";
 const num = 1;
 const numStr = "10";

@@ -1,9 +1,9 @@
 package lsutil
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/astnav"
-	"github.com/microsoft/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/astnav"
+	"github.com/machship/typescript-go/external/scanner"
 )
 
 func PositionIsASICandidate(pos int, context *ast.Node, file *ast.SourceFile) bool {

@@ -3,14 +3,14 @@ package moduletransforms_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/binder"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/testutil/emittestutil"
-	"github.com/microsoft/typescript-go/external/testutil/parsetestutil"
-	"github.com/microsoft/typescript-go/external/transformers/moduletransforms"
-	"github.com/microsoft/typescript-go/external/transformers/tstransforms"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/binder"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/testutil/emittestutil"
+	"github.com/machship/typescript-go/external/testutil/parsetestutil"
+	"github.com/machship/typescript-go/external/transformers/moduletransforms"
+	"github.com/machship/typescript-go/external/transformers/tstransforms"
 )
 
 func fakeGetEmitModuleFormatOfFile(file ast.HasFileName) core.ModuleKind {

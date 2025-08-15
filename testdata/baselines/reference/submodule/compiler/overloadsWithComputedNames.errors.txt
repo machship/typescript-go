@@ -6,7 +6,7 @@ overloadsWithComputedNames.ts(52,5): error TS2391: Function implementation is mi
 
 
 ==== overloadsWithComputedNames.ts (5 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/52329
+    // https://github.com/machship/TypeScript/issues/52329
     class Person {
         ["B"](a: number): string;
         ["A"](a: string|number): number | string {
@@ -19,7 +19,7 @@ overloadsWithComputedNames.ts(52,5): error TS2391: Function implementation is mi
     p.A(0)
     p.B(0)
     
-    // https://github.com/microsoft/TypeScript/issues/17345
+    // https://github.com/machship/TypeScript/issues/17345
     class C {
         ["foo"](): void
         ~~~~~~~

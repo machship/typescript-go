@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/literal/templateLiteralTypes6.ts] ////
 
 === templateLiteralTypes6.ts ===
-// https://github.com/microsoft/TypeScript/issues/56659
+// https://github.com/machship/TypeScript/issues/56659
 
 type Registry = {
 >Registry : Symbol(Registry, Decl(templateLiteralTypes6.ts, 0, 0))

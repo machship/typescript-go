@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/dynamicImportEvaluateSpecifier.ts] ////
 
 //// [dynamicImportEvaluateSpecifier.ts]
-// https://github.com/microsoft/TypeScript/issues/48285
+// https://github.com/machship/TypeScript/issues/48285
 let i = 0;
 
 import(String(i++));
@@ -18,7 +18,7 @@ const someFunction = async () => {
 
 
 //// [dynamicImportEvaluateSpecifier.js]
-// https://github.com/microsoft/TypeScript/issues/48285
+// https://github.com/machship/TypeScript/issues/48285
 let i = 0;
 Promise.resolve(`${String(i++)}`).then(s => require(s));
 Promise.resolve(`${String(i++)}`).then(s => require(s));

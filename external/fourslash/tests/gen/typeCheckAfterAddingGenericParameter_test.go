@@ -3,8 +3,8 @@ package fourslash_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/fourslash"
-	"github.com/microsoft/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/fourslash"
+	"github.com/machship/typescript-go/external/testutil"
 )
 
 func TestTypeCheckAfterAddingGenericParameter(t *testing.T) {

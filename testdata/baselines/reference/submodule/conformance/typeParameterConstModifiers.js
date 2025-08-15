@@ -102,7 +102,7 @@ const thingMapped = <const O extends Record<string, any>>(o: NotEmptyMapped<O>) 
 
 const tMapped = thingMapped({ foo: '' });  // { foo: "" }
 
-// repro from https://github.com/microsoft/TypeScript/issues/55033
+// repro from https://github.com/machship/TypeScript/issues/55033
 
 function factory_55033_minimal<const T extends readonly unknown[]>(cb: (...args: T) => void) {
     return {} as T
@@ -144,7 +144,7 @@ const t2_55033_2 = factory_55033_2((a: { test: number }, b: string) => {})(
     "some string"
 );
 
-// Repro from https://github.com/microsoft/TypeScript/issues/51931
+// Repro from https://github.com/machship/TypeScript/issues/51931
 
 declare function fn<const T extends any[]>(...args: T): T;
 
@@ -222,7 +222,7 @@ const thing = (o) => o;
 const t = thing({ foo: '' }); // readonly { foo: "" }
 const thingMapped = (o) => o;
 const tMapped = thingMapped({ foo: '' }); // { foo: "" }
-// repro from https://github.com/microsoft/TypeScript/issues/55033
+// repro from https://github.com/machship/TypeScript/issues/55033
 function factory_55033_minimal(cb) {
     return {};
 }

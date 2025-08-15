@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/typeRelationships/assignmentCompatibility/intersectionIncludingPropFromGlobalAugmentation.ts] ////
 
 === intersectionIncludingPropFromGlobalAugmentation.ts ===
-// repro from https://github.com/microsoft/TypeScript/issues/54345
+// repro from https://github.com/machship/TypeScript/issues/54345
 
 interface Test1 { toString: null | 'string'; }
 >toString : "string" | null

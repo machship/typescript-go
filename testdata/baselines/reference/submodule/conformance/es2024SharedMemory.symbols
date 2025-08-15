@@ -3,7 +3,7 @@
 === es2024SharedMemory.ts ===
 // ES2024 Atomics.waitAsync was included in the ES2022 type file due to a mistake.
 // This test file checks if it fails successfully.
-// https://github.com/microsoft/TypeScript/pull/58573#issuecomment-2119347142
+// https://github.com/machship/TypeScript/pull/58573#issuecomment-2119347142
 
 const sab = new SharedArrayBuffer(Int32Array.BYTES_PER_ELEMENT * 1024);
 >sab : Symbol(sab, Decl(es2024SharedMemory.ts, 4, 5))

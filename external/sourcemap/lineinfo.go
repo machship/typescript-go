@@ -1,6 +1,6 @@
 package sourcemap
 
-import "github.com/microsoft/typescript-go/external/core"
+import "github.com/machship/typescript-go/external/core"
 
 type LineInfo struct {
 	text       string

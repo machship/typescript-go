@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/typeOfYieldWithUnionInContextualReturnType.ts] ////
 
 === typeOfYieldWithUnionInContextualReturnType.ts ===
-// https://github.com/microsoft/TypeScript/issues/42439
+// https://github.com/machship/TypeScript/issues/42439
 
 type SyncSequenceFactory = () => Generator<string, string, string>;
 >SyncSequenceFactory : Symbol(SyncSequenceFactory, Decl(typeOfYieldWithUnionInContextualReturnType.ts, 0, 0))

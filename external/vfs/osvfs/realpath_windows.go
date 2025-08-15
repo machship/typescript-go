@@ -35,7 +35,7 @@ func realpath(path string) (string, error) {
 
 	const _VOLUME_NAME_DOS = 0
 
-	buf := make([]uint16, 310) // https://github.com/microsoft/go-winio/blob/3c9576c9346a1892dee136329e7e15309e82fb4f/internal/stringbuffer/wstring.go#L13
+	buf := make([]uint16, 310) // https://github.com/machship/go-winio/blob/3c9576c9346a1892dee136329e7e15309e82fb4f/internal/stringbuffer/wstring.go#L13
 	for {
 		n, err := windows.GetFinalPathNameByHandle(h, &buf[0], uint32(len(buf)), _VOLUME_NAME_DOS)
 		if err != nil {
@@ -61,7 +61,7 @@ func realpath(path string) (string, error) {
 }
 
 func openMetadata(path string) (windows.Handle, error) {
-	// based on https://github.com/microsoft/go-winio/blob/3c9576c9346a1892dee136329e7e15309e82fb4f/pkg/fs/resolve.go#L113
+	// based on https://github.com/machship/go-winio/blob/3c9576c9346a1892dee136329e7e15309e82fb4f/pkg/fs/resolve.go#L113
 
 	pathUTF16, err := windows.UTF16PtrFromString(path)
 	if err != nil {

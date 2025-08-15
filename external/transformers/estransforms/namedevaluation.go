@@ -3,8 +3,8 @@ package estransforms
 import (
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/printer"
 )
 
 /**

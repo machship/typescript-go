@@ -8,15 +8,15 @@ import (
 	"strings"
 
 	"github.com/dlclark/regexp2"
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/module"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/module"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type extendsResult struct {

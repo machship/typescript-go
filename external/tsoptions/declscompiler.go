@@ -4,8 +4,8 @@ import (
 	"reflect"
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
 )
 
 var OptionsDeclarations = slices.Concat(commonOptionsWithBuild, optionsForCompiler)

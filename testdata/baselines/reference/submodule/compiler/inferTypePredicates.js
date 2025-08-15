@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/inferTypePredicates.ts] ////
 
 //// [inferTypePredicates.ts]
-// https://github.com/microsoft/TypeScript/issues/16069
+// https://github.com/machship/TypeScript/issues/16069
 
 const numsOrNull = [1, 2, 3, 4, null];
 const filteredNumsTruthy: number[] = numsOrNull.filter(x => !!x);  // should error
@@ -42,7 +42,7 @@ function isNonNullGeneric<T>(x: T) {
 const myGuard = (o: string | undefined): o is string => !!o;
 const mySecondGuard = (o: string | undefined) => myGuard(o);
 
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1327449914
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1327449914
 // This doesn't work because the false condition prevents type guard inference.
 // Breaking up the filters does work.
 type MyObj = { data?: string };
@@ -63,12 +63,12 @@ const result2 = myArray
   .filter(arr => arr.length)
   .map((arr) => arr  // should ok
     .filter((obj) => obj)
-    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384
+    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384
     .filter(obj => !!obj.data)
     .map(obj => JSON.parse(obj.data))
   );
 
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1183547889
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1183547889
 type Foo = {
   foo: string;
 }
@@ -87,7 +87,7 @@ if (isBarNonNull(fooOrBar)) {
   const t: Bar = fooOrBar;  // should ok
 }
 
-// https://github.com/microsoft/TypeScript/issues/38390#issuecomment-626019466
+// https://github.com/machship/TypeScript/issues/38390#issuecomment-626019466
 // Ryan's example (currently legal):
 const a = [1, "foo", 2, "bar"].filter(x => typeof x === "string");
 a.push(10);
@@ -270,7 +270,7 @@ function inferWithRest(x: string | null, ...f: ["a", "b"]) {
   return typeof x === 'string';
 }
 
-// https://github.com/microsoft/TypeScript/issues/57947
+// https://github.com/machship/TypeScript/issues/57947
 declare const foobar:
   | { type: "foo"; foo: number }
   | { type: "bar"; bar: string };
@@ -280,7 +280,7 @@ if (foobarPred(foobar)) {
   foobar.foo;
 }
 
-// https://github.com/microsoft/TypeScript/issues/60778
+// https://github.com/machship/TypeScript/issues/60778
 const arrTest: Array<number> = [1, 2, null, 3].filter(
   (x) => (x != null) satisfies boolean,
 );
@@ -292,7 +292,7 @@ function isEmptyString(x: unknown) {
 
 
 //// [inferTypePredicates.js]
-// https://github.com/microsoft/TypeScript/issues/16069
+// https://github.com/machship/TypeScript/issues/16069
 const numsOrNull = [1, 2, 3, 4, null];
 const filteredNumsTruthy = numsOrNull.filter(x => !!x); // should error
 const filteredNumsNonNullish = numsOrNull.filter(x => x !== null); // should ok
@@ -334,7 +334,7 @@ const result2 = myArray
     .filter(arr => arr.length)
     .map((arr) => arr // should ok
     .filter((obj) => obj)
-    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384
+    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384
     .filter(obj => !!obj.data)
     .map(obj => JSON.parse(obj.data)));
 const list = [];
@@ -346,7 +346,7 @@ const fooOrBar = list[0];
 if (isBarNonNull(fooOrBar)) {
     const t = fooOrBar; // should ok
 }
-// https://github.com/microsoft/TypeScript/issues/38390#issuecomment-626019466
+// https://github.com/machship/TypeScript/issues/38390#issuecomment-626019466
 // Ryan's example (currently legal):
 const a = [1, "foo", 2, "bar"].filter(x => typeof x === "string");
 a.push(10);
@@ -501,7 +501,7 @@ const foobarPred = (fb) => fb.type === "foo";
 if (foobarPred(foobar)) {
     foobar.foo;
 }
-// https://github.com/microsoft/TypeScript/issues/60778
+// https://github.com/machship/TypeScript/issues/60778
 const arrTest = [1, 2, null, 3].filter((x) => (x != null));
 function isEmptyString(x) {
     const rv = x === "";
@@ -510,7 +510,7 @@ function isEmptyString(x) {
 
 
 //// [inferTypePredicates.d.ts]
-// https://github.com/microsoft/TypeScript/issues/16069
+// https://github.com/machship/TypeScript/issues/16069
 declare const numsOrNull: (number | null)[];
 declare const filteredNumsTruthy: number[]; // should error
 declare const filteredNumsNonNullish: number[]; // should ok
@@ -525,7 +525,7 @@ declare function isNonNullGeneric<T>(x: T): x is T & ({} | undefined);
 // Type guards can flow between functions
 declare const myGuard: (o: string | undefined) => o is string;
 declare const mySecondGuard: (o: string | undefined) => o is string;
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1327449914
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1327449914
 // This doesn't work because the false condition prevents type guard inference.
 // Breaking up the filters does work.
 type MyObj = {
@@ -537,7 +537,7 @@ type MyArray = {
 declare const myArray: MyArray;
 declare const result: any[][];
 declare const result2: any[][];
-// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1183547889
+// https://github.com/machship/TypeScript/issues/16069#issuecomment-1183547889
 type Foo = {
     foo: string;
 };
@@ -548,7 +548,7 @@ declare const list: (Foo | Bar)[];
 declare const resultBars: Bar[]; // should ok
 declare function isBarNonNull(x: Foo | Bar | null): x is Bar;
 declare const fooOrBar: Foo | Bar;
-// https://github.com/microsoft/TypeScript/issues/38390#issuecomment-626019466
+// https://github.com/machship/TypeScript/issues/38390#issuecomment-626019466
 // Ryan's example (currently legal):
 declare const a: string[];
 // Defer to explicit type guards, even when they're incorrect.
@@ -611,7 +611,7 @@ declare function narrowFromAny(x: any): x is number;
 declare const noInferenceFromRest: (f_0: "a" | "b") => boolean;
 declare const noInferenceFromImpossibleRest: () => boolean;
 declare function inferWithRest(x: string | null, ...f: ["a", "b"]): x is string;
-// https://github.com/microsoft/TypeScript/issues/57947
+// https://github.com/machship/TypeScript/issues/57947
 declare const foobar: {
     type: "foo";
     foo: number;
@@ -629,6 +629,6 @@ declare const foobarPred: (fb: {
     type: "foo";
     foo: number;
 };
-// https://github.com/microsoft/TypeScript/issues/60778
+// https://github.com/machship/TypeScript/issues/60778
 declare const arrTest: Array<number>;
 declare function isEmptyString(x: unknown): x is "";

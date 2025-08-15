@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/asyncGenerators/asyncGeneratorPromiseNextType.ts] ////
 
 === asyncGeneratorPromiseNextType.ts ===
-// https://github.com/microsoft/TypeScript/issues/44808
+// https://github.com/machship/TypeScript/issues/44808
 
 type Result = {message: string}
 >Result : Symbol(Result, Decl(asyncGeneratorPromiseNextType.ts, 0, 0))

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/nestedTypeVariableInfersLiteral.ts] ////
 
 //// [nestedTypeVariableInfersLiteral.ts]
-// https://github.com/Microsoft/TypeScript/issues/19632
+// https://github.com/machship/TypeScript/issues/19632
 declare function direct<A extends string>(a: A | A[]): Record<A, string>
 declare function nested<A extends string>(a: { fields: A }): Record<A, string>
 declare function nestedUnion<A extends string>(a: { fields: A | A[] }): Record<A, string>

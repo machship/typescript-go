@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/intraBindingPatternReferences.ts] ////
 
 === intraBindingPatternReferences.ts ===
-// https://github.com/microsoft/TypeScript/issues/59177
+// https://github.com/machship/TypeScript/issues/59177
 
 function foo() { return a }
 >foo : Symbol(foo, Decl(intraBindingPatternReferences.ts, 0, 0))

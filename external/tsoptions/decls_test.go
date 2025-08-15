@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/tsoptions"
 )
 
 func TestCompilerOptionsDeclaration(t *testing.T) {

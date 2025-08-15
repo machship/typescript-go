@@ -7,12 +7,12 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"github.com/microsoft/typescript-go/external/bundled"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/fourslash"
-	"github.com/microsoft/typescript-go/external/ls"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/testutil/projecttestutil"
+	"github.com/machship/typescript-go/external/bundled"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/fourslash"
+	"github.com/machship/typescript-go/external/ls"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/testutil/projecttestutil"
 	"gotest.tools/v3/assert"
 )
 

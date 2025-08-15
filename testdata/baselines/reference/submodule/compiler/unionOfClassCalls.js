@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/unionOfClassCalls.ts] ////
 
 //// [unionOfClassCalls.ts]
-// from https://github.com/microsoft/TypeScript/issues/30717
+// from https://github.com/machship/TypeScript/issues/30717
 declare class Test<T> {
     obj: T;
     get<K extends keyof T>(k: K): T[K];
@@ -17,7 +17,7 @@ switch (tmp.get('t')) {
     case 'B': break;
 }
 
-// from https://github.com/microsoft/TypeScript/issues/36390
+// from https://github.com/machship/TypeScript/issues/36390
 
 const arr: number[] | string[] = [];  // Works with Array<number | string>
 const arr1: number[]  = [];
@@ -59,7 +59,7 @@ arr2.forEach((a: string, index: number) => {
     return index
 })
 
-// from https://github.com/microsoft/TypeScript/issues/36307
+// from https://github.com/machship/TypeScript/issues/36307
 
 declare class Foo {
     doThing(): Promise<this>
@@ -84,7 +84,7 @@ switch (tmp.get('t')) {
     case 'A': break;
     case 'B': break;
 }
-// from https://github.com/microsoft/TypeScript/issues/36390
+// from https://github.com/machship/TypeScript/issues/36390
 const arr = []; // Works with Array<number | string>
 const arr1 = [];
 const arr2 = [];

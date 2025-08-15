@@ -52,7 +52,7 @@
 ->div : Symbol(JSX.IntrinsicElements.__index, Decl(file.tsx, 2, 30))
 +>div : Symbol(__index, Decl(file.tsx, 2, 30))
 
- // https://github.com/microsoft/TypeScript/issues/35732
+ // https://github.com/machship/TypeScript/issues/35732
  <div>&#x1F408;&#x1F415;&#128007;&#128017;</div>;
 ->div : Symbol(JSX.IntrinsicElements.__index, Decl(file.tsx, 2, 30))
 ->div : Symbol(JSX.IntrinsicElements.__index, Decl(file.tsx, 2, 30))

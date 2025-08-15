@@ -5,7 +5,7 @@ ambientModuleDeclarationWithReservedIdentifierInDottedPath.ts(11,25): error TS10
 
 
 ==== ambientModuleDeclarationWithReservedIdentifierInDottedPath.ts (4 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/7840
+    // https://github.com/machship/TypeScript/issues/7840
     
     declare module chrome.debugger {
         declare var tabId: number;

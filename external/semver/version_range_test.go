@@ -792,7 +792,7 @@ func TestComparatorsOfVersionRanges(t *testing.T) {
 		{"<=1.0.0-0", "0.0.0", true},
 		{"<=1.0.0-0", "0.0.0-0", true},
 
-		// https://github.com/microsoft/TypeScript/issues/50909
+		// https://github.com/machship/TypeScript/issues/50909
 		{">4.8", "4.9.0-beta", true},
 		{">=4.9", "4.9.0-beta", true},
 		{"<4.9", "4.9.0-beta", false},

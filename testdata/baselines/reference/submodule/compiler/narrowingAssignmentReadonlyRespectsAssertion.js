@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowingAssignmentReadonlyRespectsAssertion.ts] ////
 
 //// [narrowingAssignmentReadonlyRespectsAssertion.ts]
-// https://github.com/microsoft/TypeScript/issues/41984
+// https://github.com/machship/TypeScript/issues/41984
 
 interface TestCase<T extends string | number> {
   readonly val1: T | ReadonlyArray<T>;

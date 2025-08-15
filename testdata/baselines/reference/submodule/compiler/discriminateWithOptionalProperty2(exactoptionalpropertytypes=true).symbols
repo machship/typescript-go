@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/discriminateWithOptionalProperty2.ts] ////
 
 === discriminateWithOptionalProperty2.ts ===
-// https://github.com/microsoft/TypeScript/issues/55532#issuecomment-1694744665
+// https://github.com/machship/TypeScript/issues/55532#issuecomment-1694744665
 
 type PromiseOrValue<T> = Promise<T> | T;
 >PromiseOrValue : Symbol(PromiseOrValue, Decl(discriminateWithOptionalProperty2.ts, 0, 0))

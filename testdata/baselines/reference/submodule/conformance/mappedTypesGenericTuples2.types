@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/mapped/mappedTypesGenericTuples2.ts] ////
 
 === mappedTypesGenericTuples2.ts ===
-// https://github.com/microsoft/TypeScript/issues/57389
+// https://github.com/machship/TypeScript/issues/57389
 
 declare function getT<T>(): T;
 >getT : <T>() => T

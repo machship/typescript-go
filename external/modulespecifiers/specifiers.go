@@ -5,14 +5,14 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/module"
-	"github.com/microsoft/typescript-go/external/outputpaths"
-	"github.com/microsoft/typescript-go/external/packagejson"
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/module"
+	"github.com/machship/typescript-go/external/outputpaths"
+	"github.com/machship/typescript-go/external/packagejson"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 func GetModuleSpecifiers(
@@ -993,7 +993,7 @@ func tryGetModuleNameFromPaths(
 			// import "@app/foo"    -> "@app/*": ["./src/app/*.ts"] -> "./src/app/foo.ts" -> tryFile("./src/app/foo.ts") || [continue resolution algorithm]
 			// import "@app/foo.ts" -> "@app/*": ["./src/app/*"]    -> "./src/app/foo.ts" -> [continue resolution algorithm]
 			//
-			// (https://github.com/microsoft/TypeScript/blob/ad4ded80e1d58f0bf36ac16bea71bc10d9f09895/src/compiler/moduleNameResolver.ts#L2509-L2516)
+			// (https://github.com/machship/TypeScript/blob/ad4ded80e1d58f0bf36ac16bea71bc10d9f09895/src/compiler/moduleNameResolver.ts#L2509-L2516)
 			//
 			// The interpolation produced by both scenarios is identical, but only in the former, where the extension is encoded in
 			// the path mapping rather than in the module specifier, will we prioritize a file lookup on the interpolation result.

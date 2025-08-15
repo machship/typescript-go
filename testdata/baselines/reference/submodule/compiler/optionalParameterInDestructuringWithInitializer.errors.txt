@@ -12,7 +12,7 @@ optionalParameterInDestructuringWithInitializer.ts(52,24): error TS2322: Type 'n
 
 
 ==== optionalParameterInDestructuringWithInitializer.ts (6 errors) ====
-    // https://github.com/Microsoft/TypeScript/issues/17080
+    // https://github.com/machship/TypeScript/issues/17080
     
     declare function f(a:number,b:number): void;
     

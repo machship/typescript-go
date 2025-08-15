@@ -1,8 +1,8 @@
 package compiler
 
 import (
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type knownDirectoryLink struct {

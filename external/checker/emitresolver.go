@@ -5,13 +5,13 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/binder"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/evaluator"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/nodebuilder"
-	"github.com/microsoft/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/binder"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/evaluator"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/nodebuilder"
+	"github.com/machship/typescript-go/external/printer"
 )
 
 var _ printer.EmitResolver = (*emitResolver)(nil)

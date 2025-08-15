@@ -2,8 +2,8 @@
 package nodebuilder
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/modulespecifiers"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/modulespecifiers"
 )
 
 // TODO: previously all symboltracker methods were optional, but now they're required.

@@ -3,7 +3,7 @@ package packagejson
 import (
 	"github.com/go-json-experiment/json"
 	"github.com/go-json-experiment/json/jsontext"
-	"github.com/microsoft/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/collections"
 )
 
 type objectKind int8

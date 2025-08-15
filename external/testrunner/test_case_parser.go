@@ -5,14 +5,14 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/scanner"
-	"github.com/microsoft/typescript-go/external/testutil/harnessutil"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tsoptions/tsoptionstest"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/testutil/harnessutil"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tsoptions/tsoptionstest"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 var lineDelimiter = regexp.MustCompile("\r?\n")

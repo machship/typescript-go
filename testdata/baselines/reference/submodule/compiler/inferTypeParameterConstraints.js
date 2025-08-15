@@ -19,7 +19,7 @@ type Foo<A> = A extends Constrain<infer X, A> ? X : never;
 
 type T0 = Foo<string>;  // string
 
-// https://github.com/microsoft/TypeScript/issues/57286#issuecomment-1927920336
+// https://github.com/machship/TypeScript/issues/57286#issuecomment-1927920336
 
 class BaseClass<V> {
   protected fake(): V {
@@ -41,7 +41,7 @@ m.child; // ok
 
 
 //// [inferTypeParameterConstraints.js]
-// https://github.com/microsoft/TypeScript/issues/57286#issuecomment-1927920336
+// https://github.com/machship/TypeScript/issues/57286#issuecomment-1927920336
 class BaseClass {
     fake() {
         throw new Error("");

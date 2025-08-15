@@ -1,6 +1,6 @@
 package core
 
-import "github.com/microsoft/typescript-go/external/tspath"
+import "github.com/machship/typescript-go/external/tspath"
 
 type ProjectReference struct {
 	Path         string

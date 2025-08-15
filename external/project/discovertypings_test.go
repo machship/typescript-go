@@ -4,12 +4,12 @@ import (
 	"maps"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/project"
-	"github.com/microsoft/typescript-go/external/semver"
-	"github.com/microsoft/typescript-go/external/testutil/projecttestutil"
-	"github.com/microsoft/typescript-go/external/vfs/vfstest"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/project"
+	"github.com/machship/typescript-go/external/semver"
+	"github.com/machship/typescript-go/external/testutil/projecttestutil"
+	"github.com/machship/typescript-go/external/vfs/vfstest"
 	"gotest.tools/v3/assert"
 )
 

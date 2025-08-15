@@ -5,7 +5,7 @@ parserForInStatement8.ts(4,11): error TS2339: Property 'x' does not exist on typ
 
 
 ==== parserForInStatement8.ts (4 errors) ====
-    // repro from https://github.com/microsoft/TypeScript/issues/54769
+    // repro from https://github.com/machship/TypeScript/issues/54769
     
     for (let [x = 'a' in {}] in { '': 0 }) console.log(x)
              ~~~~~~~~~~~~~~~

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/parameterDecoratorsEmitCrash.ts] ////
 
 //// [parameterDecoratorsEmitCrash.ts]
-// https://github.com/microsoft/TypeScript/issues/58269
+// https://github.com/machship/TypeScript/issues/58269
 declare var dec: any;
 
 export class C {

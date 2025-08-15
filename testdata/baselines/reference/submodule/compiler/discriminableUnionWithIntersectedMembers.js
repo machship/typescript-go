@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/discriminableUnionWithIntersectedMembers.ts] ////
 
 //// [discriminableUnionWithIntersectedMembers.ts]
-// regression test for https://github.com/microsoft/TypeScript/issues/33243
+// regression test for https://github.com/machship/TypeScript/issues/33243
 type X = 
  | { x: 'x', y: number } & { y: number } 
  | { x: 'y', y: number, z?: boolean } & { y: number }

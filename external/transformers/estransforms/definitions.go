@@ -1,9 +1,9 @@
 package estransforms
 
 import (
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/transformers"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/transformers"
 )
 
 // !!! TODO: This fixed layering scheme assumes you can't swap out the es decorator transform for the legacy one,

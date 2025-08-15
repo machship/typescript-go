@@ -5,7 +5,7 @@ typeInterfaceDeclarationsInBlockStatements1.ts(29,21): error TS2304: Cannot find
 
 
 ==== typeInterfaceDeclarationsInBlockStatements1.ts (4 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/60175
+    // https://github.com/machship/TypeScript/issues/60175
     
     function f1() {
       if (true) type s = string;

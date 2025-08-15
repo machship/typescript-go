@@ -1,6 +1,6 @@
 package vfsmock
 
-import "github.com/microsoft/typescript-go/external/vfs"
+import "github.com/machship/typescript-go/external/vfs"
 
 // Wrap wraps a vfs.FS and returns a FSMock which calls it.
 func Wrap(fs vfs.FS) *FSMock {

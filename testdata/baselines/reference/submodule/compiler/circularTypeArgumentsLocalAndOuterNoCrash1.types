@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/circularTypeArgumentsLocalAndOuterNoCrash1.ts] ////
 
 === circularTypeArgumentsLocalAndOuterNoCrash1.ts ===
-// https://github.com/microsoft/TypeScript/issues/59062
+// https://github.com/machship/TypeScript/issues/59062
 
 function f<_T, _S>() {
 >f : <_T, _S>() => void

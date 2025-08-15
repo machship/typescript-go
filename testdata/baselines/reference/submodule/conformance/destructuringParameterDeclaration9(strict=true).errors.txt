@@ -35,7 +35,7 @@ index.js(15,9): error TS7031: Binding element 'json' implicitly has an 'any[]' t
         json // string[]
     }
     
-    // Additional repros from https://github.com/microsoft/TypeScript/issues/59936
+    // Additional repros from https://github.com/machship/TypeScript/issues/59936
     
     /**
      * @param {{ a?: { json?: string[] }}} [config]

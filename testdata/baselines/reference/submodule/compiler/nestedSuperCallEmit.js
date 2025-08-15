@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/nestedSuperCallEmit.ts] ////
 
 //// [nestedSuperCallEmit.ts]
-// https://github.com/microsoft/TypeScript/issues/55646
+// https://github.com/machship/TypeScript/issues/55646
 abstract class Foo {
     constructor(shouldThrow: boolean) {
         if (shouldThrow) {
@@ -28,7 +28,7 @@ new Bar();
 
 
 //// [nestedSuperCallEmit.js]
-// https://github.com/microsoft/TypeScript/issues/55646
+// https://github.com/machship/TypeScript/issues/55646
 class Foo {
     constructor(shouldThrow) {
         if (shouldThrow) {

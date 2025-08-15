@@ -4,7 +4,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/microsoft/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/stringutil"
 )
 
 // Tries to find the sourceMappingURL comment at the end of a file.

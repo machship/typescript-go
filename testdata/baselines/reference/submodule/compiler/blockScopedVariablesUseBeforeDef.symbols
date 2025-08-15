@@ -218,7 +218,7 @@ function foo14() {
 function foo15() {
 >foo15 : Symbol(foo15, Decl(blockScopedVariablesUseBeforeDef.ts, 102, 1))
 
-    // https://github.com/microsoft/TypeScript/issues/42678
+    // https://github.com/machship/TypeScript/issues/42678
     const [
         a,
 >a : Symbol(a, Decl(blockScopedVariablesUseBeforeDef.ts, 106, 11))

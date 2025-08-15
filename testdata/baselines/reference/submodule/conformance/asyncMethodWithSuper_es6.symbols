@@ -378,7 +378,7 @@ class B extends A {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/46828
+// https://github.com/machship/TypeScript/issues/46828
 class Base {
 >Base : Symbol(Base, Decl(asyncMethodWithSuper_es6.ts, 185, 1))
 

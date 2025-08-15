@@ -1,6 +1,6 @@
 package checker
 
-import "github.com/microsoft/typescript-go/external/core"
+import "github.com/machship/typescript-go/external/core"
 
 // TypeMapperKind
 

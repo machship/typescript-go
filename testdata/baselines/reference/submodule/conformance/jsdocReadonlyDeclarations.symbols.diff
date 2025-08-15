@@ -49,4 +49,4 @@
 ->z : Symbol(F.z, Decl(jsdocReadonlyDeclarations.js, 15, 14))
  }
 
- // https://github.com/microsoft/TypeScript/issues/38401
+ // https://github.com/machship/TypeScript/issues/38401

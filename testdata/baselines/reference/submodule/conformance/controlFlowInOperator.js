@@ -28,7 +28,7 @@ if (d in c) {
     c; // never
 }
 
-// repro from https://github.com/microsoft/TypeScript/issues/54790
+// repro from https://github.com/machship/TypeScript/issues/54790
 
 function uniqueID_54790(
   id: string | undefined,
@@ -86,7 +86,7 @@ if (a in c) {
 if (d in c) {
     c; // never
 }
-// repro from https://github.com/microsoft/TypeScript/issues/54790
+// repro from https://github.com/machship/TypeScript/issues/54790
 function uniqueID_54790(id, seenIDs) {
     if (id === undefined) {
         id = "1";

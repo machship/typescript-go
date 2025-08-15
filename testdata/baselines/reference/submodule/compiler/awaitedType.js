@@ -28,10 +28,10 @@ interface BadPromise1 { then(cb: (value: BadPromise2) => void): void; }
 interface BadPromise2 { then(cb: (value: BadPromise1) => void): void; }
 type T17 = Awaited<BadPromise1>; // error
 
-// https://github.com/microsoft/TypeScript/issues/46934
+// https://github.com/machship/TypeScript/issues/46934
 type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 
-// https://github.com/microsoft/TypeScript/issues/33562
+// https://github.com/machship/TypeScript/issues/33562
 type MaybePromise<T> = T | Promise<T> | PromiseLike<T>
 declare function MaybePromise<T>(value: T): MaybePromise<T>;
 
@@ -167,7 +167,7 @@ async function f16<T extends number & { then(): void }>(x: T) {
 // helps with tests where '.types' just prints out the type alias name
 type _Expect<TActual extends TExpected, TExpected> = TActual;
 
-// https://github.com/microsoft/TypeScript/issues/48320
+// https://github.com/machship/TypeScript/issues/48320
 async function f17<T extends (...args: any[]) => Promise<any>>(fn: T) {
     const ret: Awaited<ReturnType<T>> = await fn(1, 2, 3);
     return ret;
@@ -177,7 +177,7 @@ async function f17_usage() {
     return { x };
 }
 
-// https://github.com/microsoft/TypeScript/issues/47144
+// https://github.com/machship/TypeScript/issues/47144
 type GenericStructure<
   AcceptableKeyType extends string = string
 > = Record<AcceptableKeyType, number>;
@@ -355,7 +355,7 @@ async function f16(x) {
     // y: T
     const y = await x;
 }
-// https://github.com/microsoft/TypeScript/issues/48320
+// https://github.com/machship/TypeScript/issues/48320
 async function f17(fn) {
     const ret = await fn(1, 2, 3);
     return ret;

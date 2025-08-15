@@ -37,7 +37,7 @@
 
 
  //// [inferTypePredicates.d.ts]
-+// https://github.com/microsoft/TypeScript/issues/16069
++// https://github.com/machship/TypeScript/issues/16069
  declare const numsOrNull: (number | null)[];
 -declare const filteredNumsTruthy: number[];
 -declare const filteredNumsNonNullish: number[];
@@ -55,7 +55,7 @@
 +// Type guards can flow between functions
  declare const myGuard: (o: string | undefined) => o is string;
  declare const mySecondGuard: (o: string | undefined) => o is string;
-+// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1327449914
++// https://github.com/machship/TypeScript/issues/16069#issuecomment-1327449914
 +// This doesn't work because the false condition prevents type guard inference.
 +// Breaking up the filters does work.
  type MyObj = {
@@ -65,7 +65,7 @@
  declare const myArray: MyArray;
  declare const result: any[][];
  declare const result2: any[][];
-+// https://github.com/microsoft/TypeScript/issues/16069#issuecomment-1183547889
++// https://github.com/machship/TypeScript/issues/16069#issuecomment-1183547889
  type Foo = {
      foo: string;
  };
@@ -77,7 +77,7 @@
 +declare const resultBars: Bar[]; // should ok
  declare function isBarNonNull(x: Foo | Bar | null): x is Bar;
  declare const fooOrBar: Foo | Bar;
-+// https://github.com/microsoft/TypeScript/issues/38390#issuecomment-626019466
++// https://github.com/machship/TypeScript/issues/38390#issuecomment-626019466
 +// Ryan's example (currently legal):
  declare const a: string[];
 +// Defer to explicit type guards, even when they're incorrect.
@@ -137,7 +137,7 @@
 +declare const noInferenceFromRest: (f_0: "a" | "b") => boolean;
 +declare const noInferenceFromImpossibleRest: () => boolean;
  declare function inferWithRest(x: string | null, ...f: ["a", "b"]): x is string;
-+// https://github.com/microsoft/TypeScript/issues/57947
++// https://github.com/machship/TypeScript/issues/57947
  declare const foobar: {
      type: "foo";
      foo: number;
@@ -156,6 +156,6 @@
      type: "foo";
      foo: number;
  };
-+// https://github.com/microsoft/TypeScript/issues/60778
++// https://github.com/machship/TypeScript/issues/60778
  declare const arrTest: Array<number>;
  declare function isEmptyString(x: unknown): x is "";

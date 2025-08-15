@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/execute"
-	"github.com/microsoft/typescript-go/external/testutil/baseline"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/execute"
+	"github.com/machship/typescript-go/external/testutil/baseline"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type tscEdit struct {

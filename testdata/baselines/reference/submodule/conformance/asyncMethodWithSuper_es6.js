@@ -188,7 +188,7 @@ class B extends A {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/46828
+// https://github.com/machship/TypeScript/issues/46828
 class Base {
     set setter(x: any) {}
     get getter(): any { return; }
@@ -349,7 +349,7 @@ class B extends A {
         (async () => super["x"] = f);
     }
 }
-// https://github.com/microsoft/TypeScript/issues/46828
+// https://github.com/machship/TypeScript/issues/46828
 class Base {
     set setter(x) { }
     get getter() { return; }

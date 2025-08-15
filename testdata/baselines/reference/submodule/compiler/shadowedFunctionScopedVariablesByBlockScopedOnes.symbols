@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/shadowedFunctionScopedVariablesByBlockScopedOnes.ts] ////
 
 === shadowedFunctionScopedVariablesByBlockScopedOnes.ts ===
-// https://github.com/microsoft/TypeScript/issues/2185
+// https://github.com/machship/TypeScript/issues/2185
 
 function test1() {
 >test1 : Symbol(test1, Decl(shadowedFunctionScopedVariablesByBlockScopedOnes.ts, 0, 0))

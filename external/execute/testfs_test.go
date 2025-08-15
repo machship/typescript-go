@@ -1,8 +1,8 @@
 package execute_test
 
 import (
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type testFs struct {

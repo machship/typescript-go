@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/nonNullFullInference.ts] ////
 
 //// [nonNullFullInference.ts]
-// https://github.com/microsoft/TypeScript/issues/19577
+// https://github.com/machship/TypeScript/issues/19577
 
 function testNonNullInference(numbers: number[]) {
     let last;
@@ -36,7 +36,7 @@ function testNonNullInferenceWithArrays(numbers: number[]) {
 }
 
 //// [nonNullFullInference.js]
-// https://github.com/microsoft/TypeScript/issues/19577
+// https://github.com/machship/TypeScript/issues/19577
 function testNonNullInference(numbers) {
     let last;
     for (const n of numbers) {

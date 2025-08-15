@@ -3,7 +3,7 @@ package project_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/project"
+	"github.com/machship/typescript-go/external/project"
 	"gotest.tools/v3/assert"
 )
 

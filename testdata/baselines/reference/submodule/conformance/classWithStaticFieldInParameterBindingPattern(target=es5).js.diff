@@ -3,7 +3,7 @@
 @@= skipped -5, +5 lines =@@
 
  //// [classWithStaticFieldInParameterBindingPattern.js]
- // https://github.com/microsoft/TypeScript/issues/36295
+ // https://github.com/machship/TypeScript/issues/36295
 -(({ [(_a = class {
 -    },
 -    _a.x = 1,

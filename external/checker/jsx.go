@@ -5,12 +5,12 @@ import (
 	"math"
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/scanner"
 )
 
 type JsxFlags uint32

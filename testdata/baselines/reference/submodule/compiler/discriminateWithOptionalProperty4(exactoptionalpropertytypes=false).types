@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/discriminateWithOptionalProperty4.ts] ////
 
 === discriminateWithOptionalProperty4.ts ===
-// https://github.com/microsoft/TypeScript/issues/55566
+// https://github.com/machship/TypeScript/issues/55566
 
 export function main(a: string[] | undefined) {
 >main : (a: string[] | undefined) => void

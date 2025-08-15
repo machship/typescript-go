@@ -740,7 +740,7 @@ reducer("concat", { firstArr: [1, 2], secondArr: [3, 4] });
 >3 : 3
 >4 : 4
 
-// repro from https://github.com/microsoft/TypeScript/pull/47190#issuecomment-1057603588
+// repro from https://github.com/machship/TypeScript/pull/47190#issuecomment-1057603588
 
 type FooMethod = {
 >FooMethod : FooMethod
@@ -1263,7 +1263,7 @@ function tooNarrow([x, y]: [1, 1] | [1, 2] | [1]) {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/56312
+// https://github.com/machship/TypeScript/issues/56312
 
 function parameterReassigned1([x, y]: [1, 2] | [3, 4]) {
 >parameterReassigned1 : ([x, y]: [1, 2] | [3, 4]) => void
@@ -1317,7 +1317,7 @@ function parameterReassigned2([x, y]: [1, 2] | [3, 4]) {
   }
 }
 
-// https://github.com/microsoft/TypeScript/pull/56313#discussion_r1416482490
+// https://github.com/machship/TypeScript/pull/56313#discussion_r1416482490
 
 const parameterReassignedContextualRest1: (...args: [1, 2] | [3, 4]) => void = (x, y) => {
 >parameterReassignedContextualRest1 : (...args: [1, 2] | [3, 4]) => void

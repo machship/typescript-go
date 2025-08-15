@@ -7,7 +7,7 @@ declare var dec: any;
 class A {}
 >A : Symbol(A, Decl(decoratorOnClass9.ts, 0, 21))
 
-// https://github.com/Microsoft/TypeScript/issues/16417
+// https://github.com/machship/TypeScript/issues/16417
 @dec
 >dec : Symbol(dec, Decl(decoratorOnClass9.ts, 0, 11))
 

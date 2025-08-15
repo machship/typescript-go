@@ -5,7 +5,7 @@ await_incorrectThisType.ts(43,5): error TS1320: Type of 'await' operand must eit
 
 
 ==== await_incorrectThisType.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/47711
+    // https://github.com/machship/TypeScript/issues/47711
     type Either<E, A> = Left<E> | Right<A>;
     type Left<E> = { tag: 'Left', e: E };
     type Right<A> = { tag: 'Right', a: A };

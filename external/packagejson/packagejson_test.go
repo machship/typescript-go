@@ -6,13 +6,13 @@ import (
 
 	"github.com/go-json-experiment/json"
 	"github.com/google/go-cmp/cmp/cmpopts"
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/packagejson"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/testutil/filefixture"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/packagejson"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/testutil/filefixture"
+	"github.com/machship/typescript-go/external/tspath"
 	"gotest.tools/v3/assert"
 )
 

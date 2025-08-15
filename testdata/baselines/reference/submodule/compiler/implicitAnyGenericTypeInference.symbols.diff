@@ -23,7 +23,7 @@
  >f1 : Symbol(f1, Decl(implicitAnyGenericTypeInference.ts, 6, 27))
 @@= skipped -65, +65 lines =@@
 
- // https://github.com/microsoft/TypeScript/issues/44913
+ // https://github.com/machship/TypeScript/issues/44913
  Promise.resolve().catch(e => null);
 ->Promise.resolve().catch : Symbol(Promise.catch, Decl(lib.es5.d.ts, --, --))
 ->Promise.resolve : Symbol(PromiseConstructor.resolve, Decl(lib.es2015.promise.d.ts, --, --), Decl(lib.es2015.promise.d.ts, --, --), Decl(lib.es2015.promise.d.ts, --, --))

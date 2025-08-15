@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/contextualSignatureInArrayElementLibEs5.ts] ////
 
 === contextualSignatureInArrayElementLibEs5.ts ===
-// See: https://github.com/microsoft/TypeScript/pull/53280#discussion_r1138684984
+// See: https://github.com/machship/TypeScript/pull/53280#discussion_r1138684984
 
 declare function test(
 >test : Symbol(test, Decl(contextualSignatureInArrayElementLibEs5.ts, 0, 0))

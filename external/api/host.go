@@ -1,6 +1,6 @@
 package api
 
-import "github.com/microsoft/typescript-go/external/vfs"
+import "github.com/machship/typescript-go/external/vfs"
 
 type APIHost interface {
 	FS() vfs.FS

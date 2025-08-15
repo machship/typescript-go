@@ -84,7 +84,7 @@ const constInitToConstDeclAmbientWithTypeQuery: typeof constType = constType;
 >constType : Symbol(constType, Decl(uniqueSymbols.ts, 6, 13))
 
 // assignment from any
-// https://github.com/Microsoft/TypeScript/issues/29108
+// https://github.com/machship/TypeScript/issues/29108
 const fromAny: unique symbol = {} as any;
 >fromAny : Symbol(fromAny, Decl(uniqueSymbols.ts, 31, 5))
 

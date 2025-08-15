@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/enums/enumShadowedInfinityNaN.ts] ////
 
 //// [enumShadowedInfinityNaN.ts]
-// https://github.com/microsoft/TypeScript/issues/54981
+// https://github.com/machship/TypeScript/issues/54981
 
 {
   let Infinity = {};
@@ -19,7 +19,7 @@
 
 
 //// [enumShadowedInfinityNaN.js]
-// https://github.com/microsoft/TypeScript/issues/54981
+// https://github.com/machship/TypeScript/issues/54981
 {
     let Infinity = {};
     let En;

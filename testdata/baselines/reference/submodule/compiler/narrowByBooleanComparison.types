@@ -119,7 +119,7 @@ function test1(x: MyUnion) {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/53093
+// https://github.com/machship/TypeScript/issues/53093
 function test2(x: unknown) {
 >test2 : (x: unknown) => void
 >x : unknown
@@ -137,7 +137,7 @@ function test2(x: unknown) {
 >x : Error
 }
 
-// https://github.com/microsoft/TypeScript/issues/50712
+// https://github.com/machship/TypeScript/issues/50712
 function test3(foo: unknown) {
 >test3 : (foo: unknown) => void
 >foo : unknown
@@ -165,7 +165,7 @@ function test3(foo: unknown) {
 >foo : string | any[]
 }
 
-// https://github.com/microsoft/TypeScript/issues/55395
+// https://github.com/machship/TypeScript/issues/55395
 class WebError extends URIError {
 >WebError : WebError
 >URIError : URIError
@@ -204,7 +204,7 @@ function test4() {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/44366
+// https://github.com/machship/TypeScript/issues/44366
 interface Entity {
     type: string;
 >type : string
@@ -268,7 +268,7 @@ function test6(bin: Entity) {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/53005
+// https://github.com/machship/TypeScript/issues/53005
 function isFunction(x: unknown): x is Function {
 >isFunction : (x: unknown) => x is Function
 >x : unknown

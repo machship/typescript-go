@@ -97,7 +97,7 @@ const result6 = obj[key]
 >obj : { a: string; b: number; }
 >key : never
 
-// Expanded examples from https://github.com/Microsoft/TypeScript/issues/21988
+// Expanded examples from https://github.com/machship/TypeScript/issues/21988
 type RequiredPropNames<T> = {
 >RequiredPropNames : RequiredPropNames<T>
 

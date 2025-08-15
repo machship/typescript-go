@@ -1223,18 +1223,18 @@ function generateGoTest(failingTests: Set<string>, test: GoTest): string {
     const testName = (test.name[0].toUpperCase() + test.name.substring(1)).replaceAll("-", "_");
     const content = test.content;
     const commands = test.commands.map(cmd => generateCmd(cmd)).join("\n");
-    const imports = [`"github.com/microsoft/typescript-go/external/fourslash"`];
+    const imports = [`"github.com/machship/typescript-go/external/fourslash"`];
     // Only include these imports if the commands use them to avoid unused import errors.
     if (commands.includes("ls.")) {
-        imports.push(`"github.com/microsoft/typescript-go/external/ls"`);
+        imports.push(`"github.com/machship/typescript-go/external/ls"`);
     }
     if (commands.includes("lsproto.")) {
-        imports.push(`"github.com/microsoft/typescript-go/external/lsp/lsproto"`);
+        imports.push(`"github.com/machship/typescript-go/external/lsp/lsproto"`);
     }
     if (usesHelper(commands)) {
-        imports.push(`. "github.com/microsoft/typescript-go/external/fourslash/tests/util"`);
+        imports.push(`. "github.com/machship/typescript-go/external/fourslash/tests/util"`);
     }
-    imports.push(`"github.com/microsoft/typescript-go/external/testutil"`);
+    imports.push(`"github.com/machship/typescript-go/external/testutil"`);
     const template = `package fourslash_test
 
 import (

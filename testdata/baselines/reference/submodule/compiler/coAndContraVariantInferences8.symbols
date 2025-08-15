@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/coAndContraVariantInferences8.ts] ////
 
 === coAndContraVariantInferences8.ts ===
-// https://github.com/microsoft/TypeScript/issues/58468
+// https://github.com/machship/TypeScript/issues/58468
 
 declare const fn: (() => void) | ((a: number) => void);
 >fn : Symbol(fn, Decl(coAndContraVariantInferences8.ts, 2, 13))

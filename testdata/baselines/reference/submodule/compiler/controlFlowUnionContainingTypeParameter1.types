@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/controlFlowUnionContainingTypeParameter1.ts] ////
 
 === controlFlowUnionContainingTypeParameter1.ts ===
-// https://github.com/microsoft/TypeScript/issues/44814
+// https://github.com/machship/TypeScript/issues/44814
 
 class TestClass<T> {
 >TestClass : TestClass<T>

@@ -8,9 +8,9 @@ import (
 	"unicode/utf16"
 	"unicode/utf8"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type Converters struct {
@@ -125,7 +125,7 @@ func splitVolumePath(path string) (volume string, rest string, ok bool) {
 	return "", path, false
 }
 
-// https://github.com/microsoft/vscode-uri/blob/edfdccd976efaf4bb8fdeca87e97c47257721729/src/uri.ts#L455
+// https://github.com/machship/vscode-uri/blob/edfdccd976efaf4bb8fdeca87e97c47257721729/src/uri.ts#L455
 var extraEscapeReplacer = strings.NewReplacer(
 	":", "%3A",
 	"/", "%2F",

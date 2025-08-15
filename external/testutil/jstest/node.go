@@ -9,8 +9,8 @@ import (
 	"testing"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 const loaderScript = `import script from "./script.mjs";

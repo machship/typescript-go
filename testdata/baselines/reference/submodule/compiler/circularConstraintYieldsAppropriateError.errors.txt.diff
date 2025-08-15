@@ -9,7 +9,7 @@
 +
 +
 +==== circularConstraintYieldsAppropriateError.ts (2 errors) ====
-     // https://github.com/Microsoft/TypeScript/issues/16861
+     // https://github.com/machship/TypeScript/issues/16861
      class BaseType<T> {
          bar: T
 @@= skipped -20, +21 lines =@@

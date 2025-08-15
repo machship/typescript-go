@@ -3,15 +3,15 @@ package compiler
 import (
 	"context"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/module"
-	"github.com/microsoft/typescript-go/external/modulespecifiers"
-	"github.com/microsoft/typescript-go/external/outputpaths"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/transformers/declarations"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/module"
+	"github.com/machship/typescript-go/external/modulespecifiers"
+	"github.com/machship/typescript-go/external/outputpaths"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/transformers/declarations"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 // NOTE: EmitHost operations must be thread-safe

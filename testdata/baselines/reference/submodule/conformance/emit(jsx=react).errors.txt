@@ -112,5 +112,5 @@ no.ts(11,8): error TS2307: Cannot find module 'node:path' or its corresponding t
     require("node:path");
     
 ==== lol.ts (0 errors) ====
-    // Sad face https://github.com/microsoft/TypeScript/blob/6b04f5039429b9d412696fe2febe39ecc69ad365/src/testRunner/compilerRunner.ts#L207
+    // Sad face https://github.com/machship/TypeScript/blob/6b04f5039429b9d412696fe2febe39ecc69ad365/src/testRunner/compilerRunner.ts#L207
     

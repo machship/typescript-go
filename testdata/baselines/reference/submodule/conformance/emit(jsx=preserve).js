@@ -52,7 +52,7 @@ import("node:path");
 require("node:path");
 
 //// [lol.ts]
-// Sad face https://github.com/microsoft/TypeScript/blob/6b04f5039429b9d412696fe2febe39ecc69ad365/src/testRunner/compilerRunner.ts#L207
+// Sad face https://github.com/machship/TypeScript/blob/6b04f5039429b9d412696fe2febe39ecc69ad365/src/testRunner/compilerRunner.ts#L207
 
 
 //// [main.js]
@@ -118,4 +118,4 @@ import {} from "node:foo.ts";
 import("node:path");
 require("node:path");
 //// [lol.js]
-// Sad face https://github.com/microsoft/TypeScript/blob/6b04f5039429b9d412696fe2febe39ecc69ad365/src/testRunner/compilerRunner.ts#L207
+// Sad face https://github.com/machship/TypeScript/blob/6b04f5039429b9d412696fe2febe39ecc69ad365/src/testRunner/compilerRunner.ts#L207

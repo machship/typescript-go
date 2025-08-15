@@ -3,7 +3,7 @@
 === controlFlowOptionalChain3.tsx ===
 /// <reference path="react16.d.ts" />
 
-// https://github.com/microsoft/TypeScript/issues/56482
+// https://github.com/machship/TypeScript/issues/56482
 
 import React from "react";
 >React : typeof React

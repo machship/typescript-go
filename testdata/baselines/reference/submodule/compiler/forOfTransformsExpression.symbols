@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/forOfTransformsExpression.ts] ////
 
 === forOfTransformsExpression.ts ===
-// https://github.com/Microsoft/TypeScript/issues/11024
+// https://github.com/machship/TypeScript/issues/11024
 let items = [{ name: "A" }, { name: "C" }, { name: "B" }];
 >items : Symbol(items, Decl(forOfTransformsExpression.ts, 1, 3))
 >name : Symbol(name, Decl(forOfTransformsExpression.ts, 1, 14))

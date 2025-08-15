@@ -96,7 +96,7 @@ const c2: CommonWithDisjointOverlappingOptionals = {
     b: 1  // excess property
 }
 
-// Repro from https://github.com/microsoft/TypeScript/pull/51884#issuecomment-1472736068
+// Repro from https://github.com/machship/TypeScript/pull/51884#issuecomment-1472736068
 
 export type BaseAttribute<T> = {
     type?: string | undefined;

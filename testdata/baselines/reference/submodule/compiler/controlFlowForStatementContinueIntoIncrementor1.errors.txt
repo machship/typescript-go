@@ -5,7 +5,7 @@ controlFlowForStatementContinueIntoIncrementor1.ts(23,5): error TS2322: Type 'st
 
 
 ==== controlFlowForStatementContinueIntoIncrementor1.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/60945
+    // https://github.com/machship/TypeScript/issues/60945
     
     {
       let iNext;

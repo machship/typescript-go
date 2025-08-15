@@ -25,7 +25,7 @@ asyncFunctionDeclarationParameterEvaluation.ts(24,28): error TS2304: Cannot find
 
 
 ==== asyncFunctionDeclarationParameterEvaluation.ts (24 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/40410
+    // https://github.com/machship/TypeScript/issues/40410
     async function f1(x, y = z) {}
                              ~
 !!! error TS2304: Cannot find name 'z'.

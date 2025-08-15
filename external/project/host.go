@@ -3,8 +3,8 @@ package project
 import (
 	"context"
 
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type WatcherHandle string

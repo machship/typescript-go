@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/nonNullFullInference.ts] ////
 
 === nonNullFullInference.ts ===
-// https://github.com/microsoft/TypeScript/issues/19577
+// https://github.com/machship/TypeScript/issues/19577
 
 function testNonNullInference(numbers: number[]) {
 >testNonNullInference : (numbers: number[]) => number

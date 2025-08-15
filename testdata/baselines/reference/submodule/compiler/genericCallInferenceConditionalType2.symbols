@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/genericCallInferenceConditionalType2.ts] ////
 
 === genericCallInferenceConditionalType2.ts ===
-// https://github.com/microsoft/TypeScript/issues/59490
+// https://github.com/machship/TypeScript/issues/59490
 
 type ComponentProps<T> = T extends (props: infer P) => unknown ? P : never;
 >ComponentProps : Symbol(ComponentProps, Decl(genericCallInferenceConditionalType2.ts, 0, 0))

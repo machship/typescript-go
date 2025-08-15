@@ -215,7 +215,7 @@ const c2: CommonWithDisjointOverlappingOptionals = {
 >1 : 1
 }
 
-// Repro from https://github.com/microsoft/TypeScript/pull/51884#issuecomment-1472736068
+// Repro from https://github.com/machship/TypeScript/pull/51884#issuecomment-1472736068
 
 export type BaseAttribute<T> = {
 >BaseAttribute : BaseAttribute<T>

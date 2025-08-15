@@ -82,7 +82,7 @@ interface BadPromise2 { then(cb: (value: BadPromise1) => void): void; }
 type T17 = Awaited<BadPromise1>; // error
 >T17 : any
 
-// https://github.com/microsoft/TypeScript/issues/46934
+// https://github.com/machship/TypeScript/issues/46934
 type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >T18 : number
 >then : (cb: (value: number, other: {}) => void) => any
@@ -90,7 +90,7 @@ type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >value : number
 >other : {}
 
-// https://github.com/microsoft/TypeScript/issues/33562
+// https://github.com/machship/TypeScript/issues/33562
 type MaybePromise<T> = T | Promise<T> | PromiseLike<T>
 >MaybePromise : MaybePromise<T>
 
@@ -365,7 +365,7 @@ async function f16<T extends number & { then(): void }>(x: T) {
 type _Expect<TActual extends TExpected, TExpected> = TActual;
 >_Expect : TActual
 
-// https://github.com/microsoft/TypeScript/issues/48320
+// https://github.com/machship/TypeScript/issues/48320
 async function f17<T extends (...args: any[]) => Promise<any>>(fn: T) {
 >f17 : <T extends (...args: any[]) => Promise<any>>(fn: T) => Promise<ReturnType<T>>
 >args : any[]
@@ -400,7 +400,7 @@ async function f17_usage() {
 >x : 123
 }
 
-// https://github.com/microsoft/TypeScript/issues/47144
+// https://github.com/machship/TypeScript/issues/47144
 type GenericStructure<
 >GenericStructure : GenericStructure<AcceptableKeyType>
 

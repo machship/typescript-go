@@ -5,7 +5,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/microsoft/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/stringutil"
 )
 
 type Path string

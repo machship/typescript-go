@@ -11,7 +11,7 @@ async function fAsyncExplicit(): Promise<[number, boolean]> {
     return [1, true];
 }
 
-// https://github.com/Microsoft/TypeScript/issues/13128
+// https://github.com/machship/TypeScript/issues/13128
 interface Obj {
     stringProp: string;
     anyProp: any;

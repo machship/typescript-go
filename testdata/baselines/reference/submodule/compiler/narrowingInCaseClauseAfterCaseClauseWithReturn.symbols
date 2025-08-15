@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowingInCaseClauseAfterCaseClauseWithReturn.ts] ////
 
 === narrowingInCaseClauseAfterCaseClauseWithReturn.ts ===
-// https://github.com/microsoft/TypeScript/issues/56352
+// https://github.com/machship/TypeScript/issues/56352
 
 function test1(arg: string | undefined) {
 >test1 : Symbol(test1, Decl(narrowingInCaseClauseAfterCaseClauseWithReturn.ts, 0, 0))

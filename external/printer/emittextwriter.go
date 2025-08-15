@@ -1,6 +1,6 @@
 package printer
 
-import "github.com/microsoft/typescript-go/external/ast"
+import "github.com/machship/typescript-go/external/ast"
 
 // Externally opaque interface for printing text
 type EmitTextWriter interface {

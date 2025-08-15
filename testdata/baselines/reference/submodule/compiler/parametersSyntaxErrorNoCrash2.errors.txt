@@ -10,7 +10,7 @@ parametersSyntaxErrorNoCrash2.ts(3,54): error TS1005: ')' expected.
 
 
 ==== parametersSyntaxErrorNoCrash2.ts (9 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/59353
+    // https://github.com/machship/TypeScript/issues/59353
     
     export default function getThing( { return 'thing'; }
                             ~~~~~~~~

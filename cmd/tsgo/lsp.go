@@ -6,12 +6,12 @@ import (
 	"os"
 	"runtime"
 
-	"github.com/microsoft/typescript-go/external/bundled"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/lsp"
-	"github.com/microsoft/typescript-go/external/pprof"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs/osvfs"
+	"github.com/machship/typescript-go/external/bundled"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/lsp"
+	"github.com/machship/typescript-go/external/pprof"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs/osvfs"
 )
 
 func runLSP(args []string) int {

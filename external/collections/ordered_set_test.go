@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/collections"
 	"gotest.tools/v3/assert"
 )
 

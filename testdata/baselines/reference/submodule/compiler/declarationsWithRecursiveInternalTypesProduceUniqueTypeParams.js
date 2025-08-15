@@ -4,7 +4,7 @@
 // Note that both of the following have an `any` in their return type from where we bottom out the type printout
 // for having too many instances of the same symbol nesting.
 
-// Slightly simplified repro from https://github.com/microsoft/TypeScript/issues/30732 so it's easier to read and debug
+// Slightly simplified repro from https://github.com/machship/TypeScript/issues/30732 so it's easier to read and debug
 export type Key<U> = keyof U;
 export type Value<K extends Key<U>, U> = U[K];
 export const updateIfChanged = <T>(t: T) => {
@@ -20,7 +20,7 @@ export const updateIfChanged = <T>(t: T) => {
     return reduce<T>(t, (t: T) => t);
 };
 
-// example from https://github.com/microsoft/TypeScript/issues/31605
+// example from https://github.com/machship/TypeScript/issues/31605
 
 export const testRecFun = <T extends Object>(parent: T) => {
     return {
@@ -56,7 +56,7 @@ const updateIfChanged = (t) => {
     return reduce(t, (t) => t);
 };
 exports.updateIfChanged = updateIfChanged;
-// example from https://github.com/microsoft/TypeScript/issues/31605
+// example from https://github.com/machship/TypeScript/issues/31605
 const testRecFun = (parent) => {
     return {
         result: parent,
@@ -78,7 +78,7 @@ void p3.result.three;
 //// [declarationsWithRecursiveInternalTypesProduceUniqueTypeParams.d.ts]
 // Note that both of the following have an `any` in their return type from where we bottom out the type printout
 // for having too many instances of the same symbol nesting.
-// Slightly simplified repro from https://github.com/microsoft/TypeScript/issues/30732 so it's easier to read and debug
+// Slightly simplified repro from https://github.com/machship/TypeScript/issues/30732 so it's easier to read and debug
 export type Key<U> = keyof U;
 export type Value<K extends Key<U>, U> = U[K];
 export declare const updateIfChanged: <T>(t: T) => (<K extends keyof T>(key: K) => (<K extends keyof Value<K_1, T>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, T>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, T>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, T>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, T>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, T>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, T>>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, Value<K_8, T>>>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, Value<K_8, Value<K_9, T>>>>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, Value<K_8, Value<K_9, Value<K_10, T>>>>>>>>>>>(key: K) => any & {
@@ -118,7 +118,7 @@ export declare const updateIfChanged: <T>(t: T) => (<K extends keyof T>(key: K) 
     map: (updater: (u: T) => T) => T;
     set: (newU: T) => T;
 };
-// example from https://github.com/microsoft/TypeScript/issues/31605
+// example from https://github.com/machship/TypeScript/issues/31605
 export declare const testRecFun: <T extends Object>(parent: T) => {
     result: T;
     deeper: <U extends Object>(child: U) => {
@@ -428,7 +428,7 @@ declarationsWithRecursiveInternalTypesProduceUniqueTypeParams.d.ts(65,105): erro
 ==== declarationsWithRecursiveInternalTypesProduceUniqueTypeParams.d.ts (265 errors) ====
     // Note that both of the following have an `any` in their return type from where we bottom out the type printout
     // for having too many instances of the same symbol nesting.
-    // Slightly simplified repro from https://github.com/microsoft/TypeScript/issues/30732 so it's easier to read and debug
+    // Slightly simplified repro from https://github.com/machship/TypeScript/issues/30732 so it's easier to read and debug
     export type Key<U> = keyof U;
     export type Value<K extends Key<U>, U> = U[K];
     export declare const updateIfChanged: <T>(t: T) => (<K extends keyof T>(key: K) => (<K extends keyof Value<K_1, T>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, T>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, T>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, T>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, T>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, T>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, T>>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, Value<K_8, T>>>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, Value<K_8, Value<K_9, T>>>>>>>>>>(key: K) => (<K extends keyof Value<K_1, Value<K_2, Value<K_3, Value<K_4, Value<K_5, Value<K_6, Value<K_7, Value<K_8, Value<K_9, Value<K_10, T>>>>>>>>>>>(key: K) => any & {
@@ -908,7 +908,7 @@ declarationsWithRecursiveInternalTypesProduceUniqueTypeParams.d.ts(65,105): erro
         map: (updater: (u: T) => T) => T;
         set: (newU: T) => T;
     };
-    // example from https://github.com/microsoft/TypeScript/issues/31605
+    // example from https://github.com/machship/TypeScript/issues/31605
     export declare const testRecFun: <T extends Object>(parent: T) => {
         result: T;
         deeper: <U extends Object>(child: U) => {

@@ -30,7 +30,7 @@ type MustBeKey<K extends keyof any> = K;
 >K : Symbol(K, Decl(intersectionConstraintReduction.ts, 6, 15))
 >K : Symbol(K, Decl(intersectionConstraintReduction.ts, 6, 15))
 
-// https://github.com/microsoft/TypeScript/issues/58370
+// https://github.com/machship/TypeScript/issues/58370
 
 type AnyKey = number | string | symbol;
 >AnyKey : Symbol(AnyKey, Decl(intersectionConstraintReduction.ts, 6, 40))

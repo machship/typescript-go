@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/declarationEmitLateBoundAssignments2.ts] ////
 
 === declarationEmitLateBoundAssignments2.ts ===
-// https://github.com/microsoft/TypeScript/issues/54811
+// https://github.com/machship/TypeScript/issues/54811
 
 const c = "C"
 >c : Symbol(c, Decl(declarationEmitLateBoundAssignments2.ts, 2, 5))

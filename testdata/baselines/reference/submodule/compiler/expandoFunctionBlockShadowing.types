@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/expandoFunctionBlockShadowing.ts] ////
 
 === expandoFunctionBlockShadowing.ts ===
-// https://github.com/microsoft/TypeScript/issues/56538
+// https://github.com/machship/TypeScript/issues/56538
 
 export function X() {}
 >X : () => void

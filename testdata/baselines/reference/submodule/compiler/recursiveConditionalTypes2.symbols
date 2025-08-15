@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/recursiveConditionalTypes2.ts] ////
 
 === recursiveConditionalTypes2.ts ===
-// repro from https://github.com/microsoft/TypeScript/issues/43877
+// repro from https://github.com/machship/TypeScript/issues/43877
 
 type UnionToIntersection<U> = (
 >UnionToIntersection : Symbol(UnionToIntersection, Decl(recursiveConditionalTypes2.ts, 0, 0))
@@ -128,7 +128,7 @@ export type SimplifyPrivateSpec<T extends ClassSpec> = MaybeMergePrivateSpecs<
 
 >;
 
-// repro from https://github.com/microsoft/TypeScript/issues/43877#issuecomment-866146516
+// repro from https://github.com/machship/TypeScript/issues/43877#issuecomment-866146516
 
 type Converted<T> = {
 >Converted : Symbol(Converted, Decl(recursiveConditionalTypes2.ts, 38, 2))

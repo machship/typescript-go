@@ -1,6 +1,6 @@
 package format
 
-import "github.com/microsoft/typescript-go/external/ast"
+import "github.com/machship/typescript-go/external/ast"
 
 type ruleImpl struct {
 	debugName string

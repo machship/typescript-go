@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowingPlainJsNoCrash1.ts] ////
 
 //// [index.js]
-// https://github.com/microsoft/TypeScript/issues/59594
+// https://github.com/machship/TypeScript/issues/59594
 
 var a$b = {};
 var c, d;
@@ -11,7 +11,7 @@ while ((c = a$b != a$b)) c.e;
 
 
 //// [index.js]
-// https://github.com/microsoft/TypeScript/issues/59594
+// https://github.com/machship/TypeScript/issues/59594
 var a$b = {};
 var c, d;
 d = a$b;

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/destructureOfVariableSameAsShorthand.ts] ////
 
 //// [destructureOfVariableSameAsShorthand.ts]
-// https://github.com/microsoft/TypeScript/issues/38969
+// https://github.com/machship/TypeScript/issues/38969
 interface AxiosResponse<T = never> {
     data: T;
 }

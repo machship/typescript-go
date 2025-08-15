@@ -4,7 +4,7 @@ exportNonInitializedVariablesInIfThenStatementNoCrash1.ts(4,26): error TS2304: C
 
 
 ==== exportNonInitializedVariablesInIfThenStatementNoCrash1.ts (3 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/59373
+    // https://github.com/machship/TypeScript/issues/59373
     
     if (true)
     export const cssExports: CssExports;

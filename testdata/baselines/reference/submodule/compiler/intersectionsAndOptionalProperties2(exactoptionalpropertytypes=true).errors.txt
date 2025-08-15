@@ -5,7 +5,7 @@ intersectionsAndOptionalProperties2.ts(47,1): error TS2412: Type 'undefined' is 
 
 
 ==== intersectionsAndOptionalProperties2.ts (4 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/58174
+    // https://github.com/machship/TypeScript/issues/58174
     
     type A_Primitive = {
       disabled?: boolean;

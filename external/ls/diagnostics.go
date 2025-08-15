@@ -4,10 +4,10 @@ import (
 	"context"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/diagnosticwriter"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/diagnosticwriter"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
 )
 
 func (l *LanguageService) ProvideDiagnostics(ctx context.Context, uri lsproto.DocumentUri) (lsproto.DocumentDiagnosticResponse, error) {
@@ -19,7 +19,7 @@ func (l *LanguageService) ProvideDiagnostics(ctx context.Context, uri lsproto.Do
 	} else {
 		diagnostics = append(diagnostics, program.GetSemanticDiagnostics(ctx, file))
 		// !!! user preference for suggestion diagnostics; keep only unnecessary/deprecated?
-		// See: https://github.com/microsoft/vscode/blob/3dbc74129aaae102e5cb485b958fa5360e8d3e7a/extensions/typescript-language-features/src/languageFeatures/diagnostics.ts#L114
+		// See: https://github.com/machship/vscode/blob/3dbc74129aaae102e5cb485b958fa5360e8d3e7a/extensions/typescript-language-features/src/languageFeatures/diagnostics.ts#L114
 		diagnostics = append(diagnostics, program.GetSuggestionDiagnostics(ctx, file))
 		if program.Options().GetEmitDeclarations() {
 			diagnostics = append(diagnostics, program.GetDeclarationDiagnostics(ctx, file))

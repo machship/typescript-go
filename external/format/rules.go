@@ -3,7 +3,7 @@ package format
 import (
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/ast"
 )
 
 func getAllRules() []ruleSpec {

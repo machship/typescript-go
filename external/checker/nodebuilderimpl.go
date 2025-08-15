@@ -6,17 +6,17 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/module"
-	"github.com/microsoft/typescript-go/external/modulespecifiers"
-	"github.com/microsoft/typescript-go/external/nodebuilder"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/scanner"
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/module"
+	"github.com/machship/typescript-go/external/modulespecifiers"
+	"github.com/machship/typescript-go/external/nodebuilder"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type CompositeSymbolIdentity struct {

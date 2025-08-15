@@ -248,7 +248,7 @@ const reducer: (...args: ReducerArgs) => void = (op, args) => {
 reducer("add", { a: 1, b: 3 });
 reducer("concat", { firstArr: [1, 2], secondArr: [3, 4] });
 
-// repro from https://github.com/microsoft/TypeScript/pull/47190#issuecomment-1057603588
+// repro from https://github.com/machship/TypeScript/pull/47190#issuecomment-1057603588
 
 type FooMethod = {
   method(...args:
@@ -435,7 +435,7 @@ function tooNarrow([x, y]: [1, 1] | [1, 2] | [1]) {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/56312
+// https://github.com/machship/TypeScript/issues/56312
 
 function parameterReassigned1([x, y]: [1, 2] | [3, 4]) {
   if (Math.random()) {
@@ -455,7 +455,7 @@ function parameterReassigned2([x, y]: [1, 2] | [3, 4]) {
   }
 }
 
-// https://github.com/microsoft/TypeScript/pull/56313#discussion_r1416482490
+// https://github.com/machship/TypeScript/pull/56313#discussion_r1416482490
 
 const parameterReassignedContextualRest1: (...args: [1, 2] | [3, 4]) => void = (x, y) => {
   if (Math.random()) {
@@ -770,7 +770,7 @@ function tooNarrow([x, y]) {
         const shouldNotBeOk = x; // Error
     }
 }
-// https://github.com/microsoft/TypeScript/issues/56312
+// https://github.com/machship/TypeScript/issues/56312
 function parameterReassigned1([x, y]) {
     if (Math.random()) {
         x = 1;
@@ -787,7 +787,7 @@ function parameterReassigned2([x, y]) {
         x; // 1 | 3
     }
 }
-// https://github.com/microsoft/TypeScript/pull/56313#discussion_r1416482490
+// https://github.com/machship/TypeScript/pull/56313#discussion_r1416482490
 const parameterReassignedContextualRest1 = (x, y) => {
     if (Math.random()) {
         y = 2;
@@ -878,7 +878,7 @@ type ReducerArgs = ["add", {
     secondArr: any[];
 }];
 declare const reducer: (...args: ReducerArgs) => void;
-// repro from https://github.com/microsoft/TypeScript/pull/47190#issuecomment-1057603588
+// repro from https://github.com/machship/TypeScript/pull/47190#issuecomment-1057603588
 type FooMethod = {
     method(...args: [
         type: "str",
@@ -958,8 +958,8 @@ declare const bot: Client;
 declare function fz1([x, y]: [1, 2] | [3, 4] | [5]): void;
 // Repro from #55661
 declare function tooNarrow([x, y]: [1, 1] | [1, 2] | [1]): void;
-// https://github.com/microsoft/TypeScript/issues/56312
+// https://github.com/machship/TypeScript/issues/56312
 declare function parameterReassigned1([x, y]: [1, 2] | [3, 4]): void;
 declare function parameterReassigned2([x, y]: [1, 2] | [3, 4]): void;
-// https://github.com/microsoft/TypeScript/pull/56313#discussion_r1416482490
+// https://github.com/machship/TypeScript/pull/56313#discussion_r1416482490
 declare const parameterReassignedContextualRest1: (...args: [1, 2] | [3, 4]) => void;

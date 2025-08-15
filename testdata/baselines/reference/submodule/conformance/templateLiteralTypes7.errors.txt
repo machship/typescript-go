@@ -6,7 +6,7 @@ templateLiteralTypes7.ts(16,7): error TS2322: Type '<T extends 1 | 2 | 3>(x: `${
 
 
 ==== templateLiteralTypes7.ts (1 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/57807
+    // https://github.com/machship/TypeScript/issues/57807
     
     interface NMap {
       1: 'A'

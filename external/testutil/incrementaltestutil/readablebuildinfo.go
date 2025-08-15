@@ -5,11 +5,11 @@ import (
 	"strings"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/incremental"
-	"github.com/microsoft/typescript-go/external/jsonutil"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/incremental"
+	"github.com/machship/typescript-go/external/jsonutil"
 )
 
 type readableBuildInfo struct {

@@ -24,7 +24,7 @@ doubles.return();
 // based on: https://github.com/backstage/backstage/blob/85d9346ef11c1c20e4405102b4f5d93afb1292c1/packages/core-app-api/src/routing/RouteTracker.tsx#L62
 const r3: number | undefined = set.values().next().value;
 
-// based on: https://github.com/microsoft/TypeScript/blob/15f67e0b482faf9f6a3ab9965f3c11196bf3e99b/src/harness/compilerImpl.ts#L77
+// based on: https://github.com/machship/TypeScript/blob/15f67e0b482faf9f6a3ab9965f3c11196bf3e99b/src/harness/compilerImpl.ts#L77
 class MyMap implements Map<string, number> {
     declare private _keys: string[];
     declare private _values: number[];
@@ -60,7 +60,7 @@ const doubles = source();
 doubles.return();
 // based on: https://github.com/backstage/backstage/blob/85d9346ef11c1c20e4405102b4f5d93afb1292c1/packages/core-app-api/src/routing/RouteTracker.tsx#L62
 const r3 = set.values().next().value;
-// based on: https://github.com/microsoft/TypeScript/blob/15f67e0b482faf9f6a3ab9965f3c11196bf3e99b/src/harness/compilerImpl.ts#L77
+// based on: https://github.com/machship/TypeScript/blob/15f67e0b482faf9f6a3ab9965f3c11196bf3e99b/src/harness/compilerImpl.ts#L77
 class MyMap {
     clear() { }
     delete(key) { return false; }

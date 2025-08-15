@@ -3,7 +3,7 @@ optionalChainingInParameterBindingPattern.2.ts(6,24): error TS2373: Parameter 'd
 
 
 ==== optionalChainingInParameterBindingPattern.2.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/36295
+    // https://github.com/machship/TypeScript/issues/36295
     const a = (): { d: string } | undefined => undefined;
     (({ [a()?.d]: c = "" }) => { var a; })();
          ~

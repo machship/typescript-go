@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/fourslash"
-	"github.com/microsoft/typescript-go/external/ls"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/fourslash"
+	"github.com/machship/typescript-go/external/ls"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
 	"golang.org/x/text/collate"
 	"golang.org/x/text/language"
 )

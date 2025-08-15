@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/classFieldSuperNotAccessibleJs.ts] ////
 
 === index.js ===
-// https://github.com/microsoft/TypeScript/issues/55884
+// https://github.com/machship/TypeScript/issues/55884
 
 class YaddaBase {
 >YaddaBase : Symbol(YaddaBase, Decl(index.js, 0, 0))

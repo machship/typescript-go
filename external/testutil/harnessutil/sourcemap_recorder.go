@@ -7,9 +7,9 @@ import (
 	"strings"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/sourcemap"
-	"github.com/microsoft/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/sourcemap"
+	"github.com/machship/typescript-go/external/stringutil"
 )
 
 type writerAggregator struct {

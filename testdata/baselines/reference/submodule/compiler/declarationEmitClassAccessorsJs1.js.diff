@@ -9,7 +9,7 @@
 -     * @param {URL | string} path
 -     */
 -    set path(path: URL | string);
-+// https://github.com/microsoft/TypeScript/issues/58167
++// https://github.com/machship/TypeScript/issues/58167
 +export declare class VFile {
      /**
       * @returns {string}

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/nestedObjectRest.ts] ////
 
 === nestedObjectRest.ts ===
-// https://github.com/microsoft/TypeScript/issues/43400
+// https://github.com/machship/TypeScript/issues/43400
 var x, y;
 >x : Symbol(x, Decl(nestedObjectRest.ts, 1, 3))
 >y : Symbol(y, Decl(nestedObjectRest.ts, 1, 6))

@@ -1,7 +1,7 @@
 --- old.crashInGetTextOfComputedPropertyName.symbols
 +++ new.crashInGetTextOfComputedPropertyName.symbols
 @@= skipped -3, +3 lines =@@
- // https://github.com/Microsoft/TypeScript/issues/29006
+ // https://github.com/machship/TypeScript/issues/29006
  export interface A { type: 'a' }
  >A : Symbol(A, Decl(crashInGetTextOfComputedPropertyName.ts, 0, 0))
 ->type : Symbol(A.type, Decl(crashInGetTextOfComputedPropertyName.ts, 1, 20))

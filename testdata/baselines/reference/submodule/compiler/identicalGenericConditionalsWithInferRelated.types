@@ -30,7 +30,7 @@ function f<X>(arg: X) {
 >x : X extends [infer A] ? A : never
 }
 
-// repro from https://github.com/microsoft/TypeScript/issues/26627
+// repro from https://github.com/machship/TypeScript/issues/26627
 export type Constructor<T> = new (...args: any[]) => T
 >Constructor : Constructor<T>
 >args : any[]

@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/literal/stringMappingDeferralInConditionalTypes.ts] ////
 
 === stringMappingDeferralInConditionalTypes.ts ===
-// https://github.com/microsoft/TypeScript/issues/55847
+// https://github.com/machship/TypeScript/issues/55847
 
 type A<S> = Lowercase<S & string> extends "foo" ? 1 : 0;
 >A : Symbol(A, Decl(stringMappingDeferralInConditionalTypes.ts, 0, 0))

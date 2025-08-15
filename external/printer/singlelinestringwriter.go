@@ -5,8 +5,8 @@ import (
 	"sync"
 	"unicode/utf8"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/stringutil"
 )
 
 var singleLineStringWriterPool sync.Pool = sync.Pool{

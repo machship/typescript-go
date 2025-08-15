@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/statements/VariableStatements/usingDeclarations/awaitUsingDeclarationsInForOf.5.ts] ////
 
 //// [awaitUsingDeclarationsInForOf.5.ts]
-// https://github.com/microsoft/TypeScript/pull/55558#issuecomment-1817595357
+// https://github.com/machship/TypeScript/pull/55558#issuecomment-1817595357
 
 declare const x: any[]
 

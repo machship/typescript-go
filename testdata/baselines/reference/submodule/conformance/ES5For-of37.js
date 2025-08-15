@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/statements/for-ofStatements/ES5For-of37.ts] ////
 
 //// [ES5For-of37.ts]
-// https://github.com/microsoft/TypeScript/issues/30083
+// https://github.com/machship/TypeScript/issues/30083
 
 for (const i of [0, 1, 2, 3, 4]) {
     try {
@@ -18,7 +18,7 @@ for (const i of [0, 1, 2, 3, 4]) {
 }
 
 //// [ES5For-of37.js]
-// https://github.com/microsoft/TypeScript/issues/30083
+// https://github.com/machship/TypeScript/issues/30083
 for (const i of [0, 1, 2, 3, 4]) {
     try {
         // Ensure catch binding for the following loop is reset per iteration:

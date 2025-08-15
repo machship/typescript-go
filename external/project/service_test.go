@@ -5,11 +5,11 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/bundled"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/project"
-	"github.com/microsoft/typescript-go/external/testutil/projecttestutil"
+	"github.com/machship/typescript-go/external/bundled"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/project"
+	"github.com/machship/typescript-go/external/testutil/projecttestutil"
 	"gotest.tools/v3/assert"
 )
 

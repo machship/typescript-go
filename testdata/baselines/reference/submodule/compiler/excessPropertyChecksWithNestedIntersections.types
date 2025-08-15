@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/excessPropertyChecksWithNestedIntersections.ts] ////
 
 === excessPropertyChecksWithNestedIntersections.ts ===
-// https://github.com/Microsoft/TypeScript/issues/13813
+// https://github.com/machship/TypeScript/issues/13813
 
 interface A {
     x: string
@@ -79,7 +79,7 @@ let f: D = { a: { x: 'hello', y: 2 }, c: 5 }; // error - y does not exist in typ
 >c : number
 >5 : 5
 
-// https://github.com/Microsoft/TypeScript/issues/18075
+// https://github.com/machship/TypeScript/issues/18075
 
 export type MyType = { id: number; } & { name: string; } & { photo: { id: number; } & { url: string; } }
 >MyType : MyType
@@ -143,7 +143,7 @@ export const myInstance: MyType = {
     }
 };
 
-// https://github.com/Microsoft/TypeScript/issues/28616
+// https://github.com/machship/TypeScript/issues/28616
 
 export type View<T> = { [K in keyof T]: T[K] extends object ? boolean | View<T[K]> : boolean };
 >View : View<T>

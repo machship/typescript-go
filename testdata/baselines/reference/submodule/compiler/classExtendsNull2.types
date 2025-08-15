@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/classExtendsNull2.ts] ////
 
 === classExtendsNull2.ts ===
-// https://github.com/microsoft/TypeScript/issues/55499
+// https://github.com/machship/TypeScript/issues/55499
 
 interface Base {}
 

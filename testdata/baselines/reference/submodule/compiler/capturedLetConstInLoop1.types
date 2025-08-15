@@ -511,7 +511,7 @@ for (const y = 0; y < 1;) {
 >y : 0
 }
 
-// https://github.com/Microsoft/TypeScript/issues/20594
+// https://github.com/machship/TypeScript/issues/20594
 declare const sobj: { [x: string]: any };
 >sobj : { [x: string]: any; }
 >x : string

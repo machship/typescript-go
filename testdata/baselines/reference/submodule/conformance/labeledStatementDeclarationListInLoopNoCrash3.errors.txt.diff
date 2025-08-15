@@ -14,7 +14,7 @@
 
 -==== labeledStatementDeclarationListInLoopNoCrash3.ts (17 errors) ====
 +==== labeledStatementDeclarationListInLoopNoCrash3.ts (18 errors) ====
-     // https://github.com/microsoft/TypeScript/issues/59345
+     // https://github.com/machship/TypeScript/issues/59345
      
      export class ParseThemeData {
 @@= skipped -39, +39 lines =@@

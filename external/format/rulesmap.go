@@ -4,7 +4,7 @@ import (
 	"slices"
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/ast"
 )
 
 func getRules(context *formattingContext, rules []*ruleImpl) []*ruleImpl {

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/reverseMappedTupleContext.ts] ////
 
 === reverseMappedTupleContext.ts ===
-// https://github.com/microsoft/TypeScript/issues/55382
+// https://github.com/machship/TypeScript/issues/55382
 
 declare function test1<T>(arg: {
 >test1 : Symbol(test1, Decl(reverseMappedTupleContext.ts, 0, 0))

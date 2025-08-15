@@ -9,11 +9,11 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/stringutil"
 )
 
 type EscapeSequenceScanningFlags int32
@@ -1005,7 +1005,7 @@ func (s *Scanner) ReScanAsteriskEqualsToken() ast.Kind {
 	return s.token
 }
 
-// !!! https://github.com/microsoft/TypeScript/pull/55600
+// !!! https://github.com/machship/TypeScript/pull/55600
 func (s *Scanner) ReScanSlashToken() ast.Kind {
 	if s.token == ast.KindSlashToken || s.token == ast.KindSlashEqualsToken {
 		s.pos = s.tokenStart + 1

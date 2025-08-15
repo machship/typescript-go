@@ -46,7 +46,7 @@ function foo(this: Object | undefined) {
     return this ?? 0;
 }
 
-// https://github.com/microsoft/TypeScript/issues/60401
+// https://github.com/machship/TypeScript/issues/60401
 {
   const maybe = null as true | null;
   let i = 0;
@@ -55,14 +55,14 @@ function foo(this: Object | undefined) {
   const f = (maybe, i++) ?? true; // error
 }
 
-// https://github.com/microsoft/TypeScript/issues/60439
+// https://github.com/machship/TypeScript/issues/60439
 class X {
   constructor() {
     const p = new.target ?? 32;
   }
 }
 
-// https://github.com/microsoft/TypeScript/issues/60614
+// https://github.com/machship/TypeScript/issues/60614
 declare function tag<T>(
   strings: TemplateStringsArray,
   ...values: number[]
@@ -110,7 +110,7 @@ function foo() {
     // Should be OK
     return this !== null && this !== void 0 ? this : 0;
 }
-// https://github.com/microsoft/TypeScript/issues/60401
+// https://github.com/machship/TypeScript/issues/60401
 {
     const maybe = null;
     let i = 0;
@@ -118,7 +118,7 @@ function foo() {
     const e = (_h = (i++, i++)) !== null && _h !== void 0 ? _h : true; // error
     const f = (_j = (maybe, i++)) !== null && _j !== void 0 ? _j : true; // error
 }
-// https://github.com/microsoft/TypeScript/issues/60439
+// https://github.com/machship/TypeScript/issues/60439
 class X {
     constructor() {
         var _a;

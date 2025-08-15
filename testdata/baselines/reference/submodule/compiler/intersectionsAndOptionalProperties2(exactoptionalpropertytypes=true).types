@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/intersectionsAndOptionalProperties2.ts] ////
 
 === intersectionsAndOptionalProperties2.ts ===
-// https://github.com/microsoft/TypeScript/issues/58174
+// https://github.com/machship/TypeScript/issues/58174
 
 type A_Primitive = {
 >A_Primitive : A_Primitive

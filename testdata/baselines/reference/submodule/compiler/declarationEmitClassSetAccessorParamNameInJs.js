@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/declarationEmitClassSetAccessorParamNameInJs.ts] ////
 
 //// [foo.js]
-// https://github.com/microsoft/TypeScript/issues/55391
+// https://github.com/machship/TypeScript/issues/55391
 
 export class Foo {
     /**
@@ -16,7 +16,7 @@ export class Foo {
 
 
 //// [foo.d.ts]
-// https://github.com/microsoft/TypeScript/issues/55391
+// https://github.com/machship/TypeScript/issues/55391
 export declare class Foo {
     /**
      * Bar.

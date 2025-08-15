@@ -12,7 +12,7 @@
 -};
  class A {
  }
- // https://github.com/Microsoft/TypeScript/issues/16417
+ // https://github.com/machship/TypeScript/issues/16417
 -let B = (() => {
 -    var B_1;
 -    let B = B_1 = class B extends A {

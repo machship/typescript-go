@@ -2,7 +2,7 @@ circularTypeArgumentsLocalAndOuterNoCrash1.ts(5,12): error TS4109: Type argument
 
 
 ==== circularTypeArgumentsLocalAndOuterNoCrash1.ts (1 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/59062
+    // https://github.com/machship/TypeScript/issues/59062
     
     function f<_T, _S>() {
       interface NumArray<T extends number> extends Array<T> {}

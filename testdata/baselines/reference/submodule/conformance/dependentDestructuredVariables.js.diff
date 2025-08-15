@@ -115,7 +115,7 @@
      secondArr: any[];
  }];
  declare const reducer: (...args: ReducerArgs) => void;
-+// repro from https://github.com/microsoft/TypeScript/pull/47190#issuecomment-1057603588
++// repro from https://github.com/machship/TypeScript/pull/47190#issuecomment-1057603588
  type FooMethod = {
      method(...args: [
          type: "str",
@@ -154,8 +154,8 @@
  declare function fz1([x, y]: [1, 2] | [3, 4] | [5]): void;
 +// Repro from #55661
  declare function tooNarrow([x, y]: [1, 1] | [1, 2] | [1]): void;
-+// https://github.com/microsoft/TypeScript/issues/56312
++// https://github.com/machship/TypeScript/issues/56312
  declare function parameterReassigned1([x, y]: [1, 2] | [3, 4]): void;
  declare function parameterReassigned2([x, y]: [1, 2] | [3, 4]): void;
-+// https://github.com/microsoft/TypeScript/pull/56313#discussion_r1416482490
++// https://github.com/machship/TypeScript/pull/56313#discussion_r1416482490
  declare const parameterReassignedContextualRest1: (...args: [1, 2] | [3, 4]) => void;

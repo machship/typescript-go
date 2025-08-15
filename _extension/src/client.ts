@@ -66,7 +66,7 @@ export class Client {
 
                             if (selector.pattern !== undefined) {
                                 // VS Code's glob matcher is not available via the API;
-                                // see: https://github.com/microsoft/vscode/issues/237304
+                                // see: https://github.com/machship/vscode/issues/237304
                                 // But, we're only called on selectors passed above, so just ignore this for now.
                                 throw new Error("Not implemented");
                             }

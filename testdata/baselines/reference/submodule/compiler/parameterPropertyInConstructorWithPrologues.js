@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/parameterPropertyInConstructorWithPrologues.ts] ////
 
 //// [parameterPropertyInConstructorWithPrologues.ts]
-// https://github.com/microsoft/TypeScript/issues/48671
+// https://github.com/machship/TypeScript/issues/48671
 
 class C {}
 
@@ -85,7 +85,7 @@ class Foo9 extends C {
 
 
 //// [parameterPropertyInConstructorWithPrologues.js]
-// https://github.com/microsoft/TypeScript/issues/48671
+// https://github.com/machship/TypeScript/issues/48671
 class C {
 }
 class Foo1 {

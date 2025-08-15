@@ -3,7 +3,7 @@ package execute_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/testutil/stringtestutil"
+	"github.com/machship/typescript-go/external/testutil/stringtestutil"
 )
 
 func TestIncremental(t *testing.T) {

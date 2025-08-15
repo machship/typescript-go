@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/simplifyingConditionalWithInteriorConditionalIsRelated.ts] ////
 
 === simplifyingConditionalWithInteriorConditionalIsRelated.ts ===
-// from https://github.com/microsoft/TypeScript/issues/30706
+// from https://github.com/machship/TypeScript/issues/30706
 type ConditionalType<T> = T extends string ? string : number;
 >ConditionalType : ConditionalType<T>
 

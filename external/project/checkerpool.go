@@ -6,10 +6,10 @@ import (
 	"iter"
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/core"
 )
 
 type checkerPool struct {

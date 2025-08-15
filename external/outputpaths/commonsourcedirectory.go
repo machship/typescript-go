@@ -1,8 +1,8 @@
 package outputpaths
 
 import (
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 func computeCommonSourceDirectoryOfFilenames(fileNames []string, currentDirectory string, useCaseSensitiveFileNames bool) string {

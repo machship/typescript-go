@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/transformArrowInBlockScopedLoopVarInitializer.ts] ////
 
 === transformArrowInBlockScopedLoopVarInitializer.ts ===
-// https://github.com/Microsoft/TypeScript/issues/11236
+// https://github.com/machship/TypeScript/issues/11236
 while (true)
 {
     let local = null;

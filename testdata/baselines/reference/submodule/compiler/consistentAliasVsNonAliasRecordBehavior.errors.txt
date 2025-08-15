@@ -7,7 +7,7 @@ consistentAliasVsNonAliasRecordBehavior.ts(38,5): error TS2741: Property 'a' is 
 ==== consistentAliasVsNonAliasRecordBehavior.ts (4 errors) ====
     // TODO: FIXME: All the below cases labeled `no error` _should be an error_, and are only prevented from so being
     // by incorrect variance-based relationships
-    // Ref: https://github.com/Microsoft/TypeScript/issues/29698
+    // Ref: https://github.com/machship/TypeScript/issues/29698
     
     type Record2<K extends keyof any, T> = {
         [P in K]: T;

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/noImplicitAnyUnionNormalizedObjectLiteral1.ts] ////
 
 === noImplicitAnyUnionNormalizedObjectLiteral1.ts ===
-// https://github.com/microsoft/TypeScript/issues/58150
+// https://github.com/machship/TypeScript/issues/58150
 
 function doSthWithParams(params: unknown) {
 >doSthWithParams : Symbol(doSthWithParams, Decl(noImplicitAnyUnionNormalizedObjectLiteral1.ts, 0, 0))

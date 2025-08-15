@@ -8,7 +8,7 @@ emptyTypeArgumentList.ts(6,9): error TS1099: Type argument list cannot be empty.
        ~~
 !!! error TS1099: Type argument list cannot be empty.
     
-    // https://github.com/microsoft/TypeScript/issues/33041
+    // https://github.com/machship/TypeScript/issues/33041
     function noParams() {}
     noParams<>();
             ~~

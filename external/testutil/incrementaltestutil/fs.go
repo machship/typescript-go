@@ -4,11 +4,11 @@ import (
 	"fmt"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/incremental"
-	"github.com/microsoft/typescript-go/external/testutil/harnessutil"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/incremental"
+	"github.com/machship/typescript-go/external/testutil/harnessutil"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 type FsHandlingBuildInfo struct {

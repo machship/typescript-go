@@ -1,9 +1,9 @@
 package checker
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/nodebuilder"
-	"github.com/microsoft/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/nodebuilder"
+	"github.com/machship/typescript-go/external/printer"
 )
 
 type NodeBuilder struct {

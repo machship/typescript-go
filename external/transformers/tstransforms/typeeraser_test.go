@@ -3,11 +3,11 @@ package tstransforms_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/testutil/emittestutil"
-	"github.com/microsoft/typescript-go/external/testutil/parsetestutil"
-	"github.com/microsoft/typescript-go/external/transformers/tstransforms"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/testutil/emittestutil"
+	"github.com/machship/typescript-go/external/testutil/parsetestutil"
+	"github.com/machship/typescript-go/external/transformers/tstransforms"
 )
 
 func TestTypeEraser(t *testing.T) {

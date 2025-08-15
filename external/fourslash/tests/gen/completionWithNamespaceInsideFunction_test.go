@@ -3,10 +3,10 @@ package fourslash_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/fourslash"
-	. "github.com/microsoft/typescript-go/external/fourslash/tests/util"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/fourslash"
+	. "github.com/machship/typescript-go/external/fourslash/tests/util"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/testutil"
 )
 
 func TestCompletionWithNamespaceInsideFunction(t *testing.T) {

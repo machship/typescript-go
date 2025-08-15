@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/expressions/optionalChaining/optionalChainingInLoop.ts] ////
 
 //// [optionalChainingInLoop.ts]
-// https://github.com/microsoft/TypeScript/issues/40643
+// https://github.com/machship/TypeScript/issues/40643
 const list: any[] = []
 for (const comp of list) {
     comp.sp.y = comp.sp.r.find((k: any) => k.c == (comp.xp ? '1' : '0'))
@@ -12,7 +12,7 @@ for (const comp of list) {
 
 //// [optionalChainingInLoop.js]
 var _a;
-// https://github.com/microsoft/TypeScript/issues/40643
+// https://github.com/machship/TypeScript/issues/40643
 const list = [];
 for (const comp of list) {
     comp.sp.y = comp.sp.r.find((k) => k.c == (comp.xp ? '1' : '0'));

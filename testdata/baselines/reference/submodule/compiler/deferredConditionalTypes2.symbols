@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/deferredConditionalTypes2.ts] ////
 
 === deferredConditionalTypes2.ts ===
-// https://github.com/microsoft/TypeScript/issues/56270
+// https://github.com/machship/TypeScript/issues/56270
 
 type PositiveInfinity = 1e999;
 >PositiveInfinity : Symbol(PositiveInfinity, Decl(deferredConditionalTypes2.ts, 0, 0))

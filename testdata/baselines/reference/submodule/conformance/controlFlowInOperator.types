@@ -72,7 +72,7 @@ if (d in c) {
 >c : (A | B) & Record<"d", unknown>
 }
 
-// repro from https://github.com/microsoft/TypeScript/issues/54790
+// repro from https://github.com/machship/TypeScript/issues/54790
 
 function uniqueID_54790(
 >uniqueID_54790 : (id: string, seenIDs: { [key: string]: string; }) => string

@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/classes/propertyMemberDeclarations/autoAccessorNoUseDefineForClassFields.ts] ////
 
 === file1.ts ===
-// https://github.com/microsoft/TypeScript/issues/51528
+// https://github.com/machship/TypeScript/issues/51528
 class C1 {
 >C1 : Symbol(C1, Decl(file1.ts, 0, 0))
 

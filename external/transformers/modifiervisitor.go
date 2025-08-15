@@ -1,8 +1,8 @@
 package transformers
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/printer"
 )
 
 type modifierVisitor struct {

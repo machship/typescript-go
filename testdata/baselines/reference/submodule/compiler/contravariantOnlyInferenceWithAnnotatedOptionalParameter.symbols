@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/contravariantOnlyInferenceWithAnnotatedOptionalParameter.ts] ////
 
 === contravariantOnlyInferenceWithAnnotatedOptionalParameter.ts ===
-// repro https://github.com/microsoft/TypeScript/issues/55394
+// repro https://github.com/machship/TypeScript/issues/55394
 
 declare function filter<T>(predicate: (value: T, index: number) => boolean): T;
 >filter : Symbol(filter, Decl(contravariantOnlyInferenceWithAnnotatedOptionalParameter.ts, 0, 0))

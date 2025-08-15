@@ -86,7 +86,7 @@ declare const invalidUnion: unique symbol | unique symbol;
 declare const invalidIntersection: unique symbol | unique symbol;
 
 // initializer assignability
-// https://github.com/Microsoft/TypeScript/issues/21584
+// https://github.com/machship/TypeScript/issues/21584
 const shouldNotBeAssignable: string = Symbol();
 
 //// [uniqueSymbolsErrors.js]
@@ -116,5 +116,5 @@ class InvalidClass {
     static set invalidStaticSetter(arg) { return; }
 }
 // initializer assignability
-// https://github.com/Microsoft/TypeScript/issues/21584
+// https://github.com/machship/TypeScript/issues/21584
 const shouldNotBeAssignable = Symbol();

@@ -106,7 +106,7 @@ function foo14() {
 }
 
 function foo15() {
-    // https://github.com/microsoft/TypeScript/issues/42678
+    // https://github.com/machship/TypeScript/issues/42678
     const [
         a,
         b,
@@ -244,7 +244,7 @@ function foo14() {
     let x;
 }
 function foo15() {
-    // https://github.com/microsoft/TypeScript/issues/42678
+    // https://github.com/machship/TypeScript/issues/42678
     const [a, b,] = (() => {
         (() => console.log(a))(); // should error
         console.log(a); // should error

@@ -82,7 +82,7 @@ interface BadPromise2 { then(cb: (value: BadPromise1) => void): void; }
 type T17 = Awaited<BadPromise1>; // error
 >T17 : any
 
-// https://github.com/microsoft/TypeScript/issues/46934
+// https://github.com/machship/TypeScript/issues/46934
 type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >T18 : number
 >then : (cb: (value: number, other: {}) => void) => any
@@ -90,7 +90,7 @@ type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >value : number
 >other : {}
 
-// https://github.com/microsoft/TypeScript/issues/33562
+// https://github.com/machship/TypeScript/issues/33562
 type MaybePromise<T> = T | Promise<T> | PromiseLike<T>
 >MaybePromise : MaybePromise<T>
 
@@ -143,7 +143,7 @@ async function main() {
     ])
 }
 
-// https://github.com/microsoft/TypeScript/issues/45924
+// https://github.com/machship/TypeScript/issues/45924
 class Api<D = {}> {
 >Api : Api<D>
 

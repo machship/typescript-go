@@ -99,7 +99,7 @@ function test1(x: MyUnion) {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/53093
+// https://github.com/machship/TypeScript/issues/53093
 function test2(x: unknown) {
 >test2 : Symbol(test2, Decl(narrowByBooleanComparison.ts, 39, 1))
 >x : Symbol(x, Decl(narrowByBooleanComparison.ts, 42, 15))
@@ -114,7 +114,7 @@ function test2(x: unknown) {
 >x : Symbol(x, Decl(narrowByBooleanComparison.ts, 42, 15))
 }
 
-// https://github.com/microsoft/TypeScript/issues/50712
+// https://github.com/machship/TypeScript/issues/50712
 function test3(foo: unknown) {
 >test3 : Symbol(test3, Decl(narrowByBooleanComparison.ts, 47, 1))
 >foo : Symbol(foo, Decl(narrowByBooleanComparison.ts, 50, 15))
@@ -133,7 +133,7 @@ function test3(foo: unknown) {
 >foo : Symbol(foo, Decl(narrowByBooleanComparison.ts, 50, 15))
 }
 
-// https://github.com/microsoft/TypeScript/issues/55395
+// https://github.com/machship/TypeScript/issues/55395
 class WebError extends URIError {
 >WebError : Symbol(WebError, Decl(narrowByBooleanComparison.ts, 55, 1))
 >URIError : Symbol(URIError, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
@@ -165,7 +165,7 @@ function test4() {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/44366
+// https://github.com/machship/TypeScript/issues/44366
 interface Entity {
 >Entity : Symbol(Entity, Decl(narrowByBooleanComparison.ts, 69, 1))
 
@@ -231,7 +231,7 @@ function test6(bin: Entity) {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/53005
+// https://github.com/machship/TypeScript/issues/53005
 function isFunction(x: unknown): x is Function {
 >isFunction : Symbol(isFunction, Decl(narrowByBooleanComparison.ts, 95, 1))
 >x : Symbol(x, Decl(narrowByBooleanComparison.ts, 98, 20))

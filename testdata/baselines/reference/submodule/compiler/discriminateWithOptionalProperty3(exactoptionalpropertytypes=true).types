@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/discriminateWithOptionalProperty3.ts] ////
 
 === discriminateWithOptionalProperty3.ts ===
-// https://github.com/microsoft/TypeScript/issues/55532#issuecomment-1694744665
+// https://github.com/machship/TypeScript/issues/55532#issuecomment-1694744665
 
 type Maybe<T> = null | undefined | T;
 >Maybe : Maybe<T>

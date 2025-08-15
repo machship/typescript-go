@@ -225,7 +225,7 @@ namespace Example5 {
 >s : S
 }
 
-// https://github.com/Microsoft/TypeScript/issues/14865
+// https://github.com/machship/TypeScript/issues/14865
 namespace GH14865 {
 >GH14865 : typeof GH14865
 
@@ -284,7 +284,7 @@ namespace GH14865 {
 >a : Style2
 }
 
-// https://github.com/Microsoft/TypeScript/issues/30170
+// https://github.com/machship/TypeScript/issues/30170
 namespace GH30170 {
 >GH30170 : typeof GH30170
 
@@ -313,7 +313,7 @@ namespace GH30170 {
     }
 }
 
-// https://github.com/Microsoft/TypeScript/issues/12052
+// https://github.com/machship/TypeScript/issues/12052
 namespace GH12052 {
 >GH12052 : typeof GH12052
 
@@ -368,7 +368,7 @@ namespace GH12052 {
 >getAxisType : () => IAxisType
 }
 
-// https://github.com/Microsoft/TypeScript/issues/18421
+// https://github.com/machship/TypeScript/issues/18421
 namespace GH18421 {
 >GH18421 : typeof GH18421
 
@@ -403,7 +403,7 @@ namespace GH18421 {
     }
 }
 
-// https://github.com/Microsoft/TypeScript/issues/15907
+// https://github.com/machship/TypeScript/issues/15907
 namespace GH15907 {
 >GH15907 : typeof GH15907
 
@@ -434,7 +434,7 @@ namespace GH15907 {
 >'activate' : "activate"
 }
 
-// https://github.com/Microsoft/TypeScript/issues/20889
+// https://github.com/machship/TypeScript/issues/20889
 namespace GH20889 {
 >GH20889 : typeof GH20889
 
@@ -467,7 +467,7 @@ namespace GH20889 {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/39357
+// https://github.com/machship/TypeScript/issues/39357
 namespace GH39357 {
 >GH39357 : typeof GH39357
 
@@ -498,7 +498,7 @@ namespace GH39357 {
 >"" : ""
 }
 
-// https://github.com/microsoft/TypeScript/issues/58603
+// https://github.com/machship/TypeScript/issues/58603
 namespace GH58603 {
 >GH58603 : typeof GH58603
 

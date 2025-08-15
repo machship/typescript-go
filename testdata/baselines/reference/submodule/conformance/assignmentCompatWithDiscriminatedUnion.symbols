@@ -249,7 +249,7 @@ namespace Example5 {
 >s : Symbol(s, Decl(assignmentCompatWithDiscriminatedUnion.ts, 76, 15))
 }
 
-// https://github.com/Microsoft/TypeScript/issues/14865
+// https://github.com/machship/TypeScript/issues/14865
 namespace GH14865 {
 >GH14865 : Symbol(GH14865, Decl(assignmentCompatWithDiscriminatedUnion.ts, 82, 1))
 
@@ -306,7 +306,7 @@ namespace GH14865 {
 >a : Symbol(a, Decl(assignmentCompatWithDiscriminatedUnion.ts, 99, 9))
 }
 
-// https://github.com/Microsoft/TypeScript/issues/30170
+// https://github.com/machship/TypeScript/issues/30170
 namespace GH30170 {
 >GH30170 : Symbol(GH30170, Decl(assignmentCompatWithDiscriminatedUnion.ts, 104, 1))
 
@@ -339,7 +339,7 @@ namespace GH30170 {
     }
 }
 
-// https://github.com/Microsoft/TypeScript/issues/12052
+// https://github.com/machship/TypeScript/issues/12052
 namespace GH12052 {
 >GH12052 : Symbol(GH12052, Decl(assignmentCompatWithDiscriminatedUnion.ts, 119, 1))
 
@@ -389,7 +389,7 @@ namespace GH12052 {
 >getAxisType : Symbol(getAxisType, Decl(assignmentCompatWithDiscriminatedUnion.ts, 128, 46))
 }
 
-// https://github.com/Microsoft/TypeScript/issues/18421
+// https://github.com/machship/TypeScript/issues/18421
 namespace GH18421 {
 >GH18421 : Symbol(GH18421, Decl(assignmentCompatWithDiscriminatedUnion.ts, 141, 1))
 
@@ -430,7 +430,7 @@ namespace GH18421 {
     }
 }
 
-// https://github.com/Microsoft/TypeScript/issues/15907
+// https://github.com/machship/TypeScript/issues/15907
 namespace GH15907 {
 >GH15907 : Symbol(GH15907, Decl(assignmentCompatWithDiscriminatedUnion.ts, 162, 1))
 
@@ -455,7 +455,7 @@ namespace GH15907 {
 >active : Symbol(active, Decl(assignmentCompatWithDiscriminatedUnion.ts, 172, 9))
 }
 
-// https://github.com/Microsoft/TypeScript/issues/20889
+// https://github.com/machship/TypeScript/issues/20889
 namespace GH20889 {
 >GH20889 : Symbol(GH20889, Decl(assignmentCompatWithDiscriminatedUnion.ts, 175, 1))
 
@@ -495,7 +495,7 @@ namespace GH20889 {
     }
 }
 
-// https://github.com/microsoft/TypeScript/issues/39357
+// https://github.com/machship/TypeScript/issues/39357
 namespace GH39357 {
 >GH39357 : Symbol(GH39357, Decl(assignmentCompatWithDiscriminatedUnion.ts, 192, 1))
 
@@ -517,7 +517,7 @@ namespace GH39357 {
 >b : Symbol(b, Decl(assignmentCompatWithDiscriminatedUnion.ts, 198, 17))
 }
 
-// https://github.com/microsoft/TypeScript/issues/58603
+// https://github.com/machship/TypeScript/issues/58603
 namespace GH58603 {
 >GH58603 : Symbol(GH58603, Decl(assignmentCompatWithDiscriminatedUnion.ts, 200, 1))
 

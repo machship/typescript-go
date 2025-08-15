@@ -6,7 +6,7 @@
 import React from 'react';
 >React : Symbol(React, Decl(contextuallyTypedJsxChildren.tsx, 2, 6))
 
-// repro from https://github.com/microsoft/TypeScript/issues/53941
+// repro from https://github.com/machship/TypeScript/issues/53941
 declare namespace DropdownMenu {
 >DropdownMenu : Symbol(DropdownMenu, Decl(contextuallyTypedJsxChildren.tsx, 2, 26), Decl(contextuallyTypedJsxChildren.tsx, 23, 13))
 

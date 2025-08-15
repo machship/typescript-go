@@ -33,7 +33,7 @@ x = true;
 x; // number
 >x : Symbol(x, Decl(controlFlowAssignmentExpression.ts, 0, 3))
 
-// https://github.com/microsoft/TypeScript/issues/35484
+// https://github.com/machship/TypeScript/issues/35484
 type D = { done: true, value: 1 } | { done: false, value: 2 };
 >D : Symbol(D, Decl(controlFlowAssignmentExpression.ts, 9, 2))
 >done : Symbol(done, Decl(controlFlowAssignmentExpression.ts, 12, 10))

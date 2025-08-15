@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/autoTypeAssignedUsingDestructuringFromNeverNoCrash.ts] ////
 
 === autoTypeAssignedUsingDestructuringFromNeverNoCrash.ts ===
-// https://github.com/microsoft/TypeScript/issues/57582
+// https://github.com/machship/TypeScript/issues/57582
 
 declare const b: null;
 >b : Symbol(b, Decl(autoTypeAssignedUsingDestructuringFromNeverNoCrash.ts, 2, 13))

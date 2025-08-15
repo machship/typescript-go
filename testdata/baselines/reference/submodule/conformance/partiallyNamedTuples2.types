@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/tuple/named/partiallyNamedTuples2.ts] ////
 
 === partiallyNamedTuples2.ts ===
-// https://github.com/microsoft/TypeScript/issues/55693
+// https://github.com/machship/TypeScript/issues/55693
 interface MultiKeyMap<Keys extends readonly unknown[], Value> {
   get<Key extends GetKeys<Keys>>(...key: Key): GetResult<Keys, Key, Value>;
 >get : <Key extends GetKeys<Keys>>(...key: Key) => GetResult<Keys, Key, Value>

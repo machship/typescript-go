@@ -9,10 +9,10 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/diagnostics"
-	"github.com/microsoft/typescript-go/external/scanner"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/diagnostics"
+	"github.com/machship/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type FormattingOptions struct {

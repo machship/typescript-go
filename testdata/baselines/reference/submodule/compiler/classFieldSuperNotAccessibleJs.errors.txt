@@ -6,7 +6,7 @@ index.js(29,22): error TS2339: Property 'literalElementAccess' does not exist on
 
 
 ==== index.js (4 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/55884
+    // https://github.com/machship/TypeScript/issues/55884
     
     class YaddaBase {
         constructor() {

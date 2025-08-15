@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/esDecoratorsClassFieldsCrash.ts] ////
 
 //// [esDecoratorsClassFieldsCrash.ts]
-// https://github.com/microsoft/TypeScript/issues/58436
+// https://github.com/machship/TypeScript/issues/58436
 const dec = (x: number, y: number, z: number, t: number) => (_: any, ctx: DecoratorContext): any => { };
 const Foo = class {
     @dec(1, 3, 3, 1) field: undefined
@@ -18,7 +18,7 @@ const Foo = class {
 
 
 //// [esDecoratorsClassFieldsCrash.js]
-// https://github.com/microsoft/TypeScript/issues/58436
+// https://github.com/machship/TypeScript/issues/58436
 const dec = (x, y, z, t) => (_, ctx) => { };
 const Foo = class {
     @dec(1, 3, 3, 1)

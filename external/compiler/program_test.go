@@ -6,14 +6,14 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/bundled"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/tsoptions"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs/osvfs"
-	"github.com/microsoft/typescript-go/external/vfs/vfstest"
+	"github.com/machship/typescript-go/external/bundled"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs/osvfs"
+	"github.com/machship/typescript-go/external/vfs/vfstest"
 	"gotest.tools/v3/assert"
 )
 

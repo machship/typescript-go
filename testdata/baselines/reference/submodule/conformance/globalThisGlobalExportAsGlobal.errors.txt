@@ -3,7 +3,7 @@ globalThisGlobalExportAsGlobal.ts(3,14): error TS2661: Cannot export 'globalThis
 
 
 ==== globalThisGlobalExportAsGlobal.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/33754
+    // https://github.com/machship/TypeScript/issues/33754
     declare global {
             ~~~~~~
 !!! error TS2669: Augmentations for the global scope can only be directly nested in external modules or ambient module declarations.

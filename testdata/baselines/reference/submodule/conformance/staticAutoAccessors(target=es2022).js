@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/classes/propertyMemberDeclarations/staticAutoAccessors.ts] ////
 
 //// [staticAutoAccessors.ts]
-// https://github.com/microsoft/TypeScript/issues/53752
+// https://github.com/machship/TypeScript/issues/53752
 
 class A {
     // uses class reference
@@ -14,7 +14,7 @@ class A {
 
 
 //// [staticAutoAccessors.js]
-// https://github.com/microsoft/TypeScript/issues/53752
+// https://github.com/machship/TypeScript/issues/53752
 class A {
     // uses class reference
     static accessor x = 1;

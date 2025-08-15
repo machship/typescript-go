@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/es6/Symbols/symbolProperty60.ts] ////
 
 //// [symbolProperty60.ts]
-// https://github.com/Microsoft/TypeScript/issues/20146
+// https://github.com/machship/TypeScript/issues/20146
 interface I1 {
     [Symbol.toStringTag]: string;
     [key: string]: number;

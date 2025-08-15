@@ -3,9 +3,9 @@ package tsoptions
 import (
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 var libMap = collections.NewOrderedMapFromList([]collections.MapEntry[string, any]{

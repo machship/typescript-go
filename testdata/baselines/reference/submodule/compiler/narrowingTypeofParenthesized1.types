@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowingTypeofParenthesized1.ts] ////
 
 === narrowingTypeofParenthesized1.ts ===
-// https://github.com/microsoft/TypeScript/issues/42203
+// https://github.com/machship/TypeScript/issues/42203
 
 declare const foo: string;
 >foo : string

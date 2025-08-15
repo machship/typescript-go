@@ -58,7 +58,7 @@ function f3<T, K extends keyof T>(t: T[K], p1: Partial<T>[K] & {}, p2: Partial<T
 >p2 : Partial<T>[K] & ({} | null)
 }
 
-// https://github.com/microsoft/TypeScript/issues/57693
+// https://github.com/machship/TypeScript/issues/57693
 
 type AnyObject = Record<string, any>;
 >AnyObject : AnyObject

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/expandoFunctionNullishProperty.ts] ////
 
 //// [expandoFunctionNullishProperty.ts]
-// mentioned in https://github.com/microsoft/TypeScript/issues/54220
+// mentioned in https://github.com/machship/TypeScript/issues/54220
 
 interface TestNull {
   (): void;
@@ -56,7 +56,7 @@ export function testUndefined() {
 
 
 //// [expandoFunctionNullishProperty.d.ts]
-// mentioned in https://github.com/microsoft/TypeScript/issues/54220
+// mentioned in https://github.com/machship/TypeScript/issues/54220
 interface TestNull {
     (): void;
     readonly prop: null;

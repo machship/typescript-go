@@ -60,7 +60,7 @@ test2({ type: "foo" });
 >type : "foo"
 >"foo" : "foo"
 
-// https://github.com/microsoft/TypeScript/issues/59473
+// https://github.com/machship/TypeScript/issues/59473
 
 const x: { ml: any } & { ml: 'edge' } = { ml: 'edge' };
 >x : { ml: any; } & { ml: "edge"; }

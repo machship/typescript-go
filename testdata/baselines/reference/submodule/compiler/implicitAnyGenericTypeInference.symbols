@@ -91,7 +91,7 @@ declare function f6<T>(cb: () => AsyncGenerator<unknown, T>): void;
 f6(async function* () { return null; });
 >f6 : Symbol(f6, Decl(implicitAnyGenericTypeInference.ts, 21, 39))
 
-// https://github.com/microsoft/TypeScript/issues/44913
+// https://github.com/machship/TypeScript/issues/44913
 Promise.resolve().catch(e => null);
 >Promise.resolve().catch : Symbol(catch, Decl(lib.es5.d.ts, --, --))
 >Promise.resolve : Symbol(resolve, Decl(lib.es2015.promise.d.ts, --, --), Decl(lib.es2015.promise.d.ts, --, --), Decl(lib.es2015.promise.d.ts, --, --))

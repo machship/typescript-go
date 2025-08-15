@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/expressions/nullishCoalescingOperator/nullishCoalescingOperatorInAsyncGenerator.ts] ////
 
 //// [nullishCoalescingOperatorInAsyncGenerator.ts]
-// https://github.com/microsoft/TypeScript/issues/37686
+// https://github.com/machship/TypeScript/issues/37686
 async function* f(a: { b?: number }) {
     let c = a.b ?? 10;
     while (c) {
@@ -11,7 +11,7 @@ async function* f(a: { b?: number }) {
 
 
 //// [nullishCoalescingOperatorInAsyncGenerator.js]
-// https://github.com/microsoft/TypeScript/issues/37686
+// https://github.com/machship/TypeScript/issues/37686
 async function* f(a) {
     let c = a.b ?? 10;
     while (c) {

@@ -130,7 +130,7 @@ for (const y = 0; y < 1;) {
     (() => x + y);
 }
 
-// https://github.com/Microsoft/TypeScript/issues/20594
+// https://github.com/machship/TypeScript/issues/20594
 declare const sobj: { [x: string]: any };
 for (let sx in sobj) {
     (() => sobj[sx]);

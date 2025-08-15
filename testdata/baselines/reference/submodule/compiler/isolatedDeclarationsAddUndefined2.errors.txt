@@ -8,7 +8,7 @@ isolatedDeclarationsAddUndefined2.ts(23,27): error TS2304: Cannot find name 'Unr
 
 
 ==== isolatedDeclarationsAddUndefined2.ts (7 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/60123
+    // https://github.com/machship/TypeScript/issues/60123
     
     export class Bar {
         constructor(private x?: Array | undefined) {}

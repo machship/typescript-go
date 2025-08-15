@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/expandoFunctionSymbolProperty.ts] ////
 
 === expandoFunctionSymbolProperty.ts ===
-// repro from https://github.com/microsoft/TypeScript/issues/54220
+// repro from https://github.com/machship/TypeScript/issues/54220
 
 const symb = Symbol();
 >symb : Symbol(symb, Decl(expandoFunctionSymbolProperty.ts, 2, 5))

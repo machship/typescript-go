@@ -35,7 +35,7 @@
 ->B : Symbol(Person["B"], Decl(overloadsWithComputedNames.ts, 1, 14))
 +>B : Symbol(["B"], Decl(overloadsWithComputedNames.ts, 1, 14))
 
- // https://github.com/microsoft/TypeScript/issues/17345
+ // https://github.com/machship/TypeScript/issues/17345
  class C {
  >C : Symbol(C, Decl(overloadsWithComputedNames.ts, 9, 6))
 

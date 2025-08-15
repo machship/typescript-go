@@ -10,11 +10,11 @@ import (
 	"sync"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/bundled"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/project"
-	"github.com/microsoft/typescript-go/external/vfs"
-	"github.com/microsoft/typescript-go/external/vfs/osvfs"
+	"github.com/machship/typescript-go/external/bundled"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/project"
+	"github.com/machship/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs/osvfs"
 )
 
 //go:generate go tool golang.org/x/tools/cmd/stringer -type=MessageType -output=stringer_generated.go

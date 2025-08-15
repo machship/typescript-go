@@ -2,8 +2,8 @@ package incremental
 
 import (
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/tsoptions"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/tsoptions"
 )
 
 type BuildInfoReader interface {

@@ -3,7 +3,7 @@ package tsbaseline
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/testutil/baseline"
+	"github.com/machship/typescript-go/external/testutil/baseline"
 )
 
 func DoModuleResolutionBaseline(t *testing.T, baselinePath string, trace string, opts baseline.Options) {

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 const embedded = true

@@ -1,8 +1,8 @@
 package estransforms
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/printer"
 )
 
 // Gets whether a node is a `static {}` block containing only a single assignment of the static `this` to the `_classThis`

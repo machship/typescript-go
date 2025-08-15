@@ -6,7 +6,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/core"
 )
 
 type LineMap struct {

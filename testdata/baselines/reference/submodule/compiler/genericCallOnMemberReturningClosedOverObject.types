@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/genericCallOnMemberReturningClosedOverObject.ts] ////
 
 === genericCallOnMemberReturningClosedOverObject.ts ===
-// https://github.com/microsoft/TypeScript/issues/11584
+// https://github.com/machship/TypeScript/issues/11584
 
 function example<T1>() {
 >example : <T1>() => { foo: <T2>(t2: T2) => any; bar: (t1: T1) => any; }

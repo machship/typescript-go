@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/declarationEmitComputedPropertyName1.ts] ////
 
 === declarationEmitComputedPropertyName1.ts ===
-// https://github.com/microsoft/TypeScript/issues/59107
+// https://github.com/machship/TypeScript/issues/59107
 
 declare function create<T extends {}>(): T;
 >create : <T extends {}>() => T

@@ -51,7 +51,7 @@ type T0 = Foo<string>;  // string
 >T0 : Symbol(T0, Decl(inferTypeParameterConstraints.ts, 14, 58))
 >Foo : Symbol(Foo, Decl(inferTypeParameterConstraints.ts, 12, 41))
 
-// https://github.com/microsoft/TypeScript/issues/57286#issuecomment-1927920336
+// https://github.com/machship/TypeScript/issues/57286#issuecomment-1927920336
 
 class BaseClass<V> {
 >BaseClass : Symbol(BaseClass, Decl(inferTypeParameterConstraints.ts, 16, 22))

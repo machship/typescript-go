@@ -3,9 +3,9 @@ package fourslash_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/fourslash"
-	. "github.com/microsoft/typescript-go/external/fourslash/tests/util"
-	"github.com/microsoft/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/fourslash"
+	. "github.com/machship/typescript-go/external/fourslash/tests/util"
+	"github.com/machship/typescript-go/external/testutil"
 )
 
 func TestJsdocTemplatePrototypeCompletions(t *testing.T) {
@@ -14,7 +14,7 @@ func TestJsdocTemplatePrototypeCompletions(t *testing.T) {
 	defer testutil.RecoverAndFail(t, "Panic on fourslash test")
 	const content = `// @checkJs: true
 // @filename: index.js
-https://github.com/microsoft/TypeScript/issues/11492
+https://github.com/machship/TypeScript/issues/11492
 /** @constructor */
 function Foo() {}
 /**

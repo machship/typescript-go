@@ -12,7 +12,7 @@ parametersSyntaxErrorNoCrash1.ts(5,2): error TS1005: ')' expected.
 
 
 ==== parametersSyntaxErrorNoCrash1.ts (11 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/59422
+    // https://github.com/machship/TypeScript/issues/59422
     
     function identity<T>(arg: T: T {
              ~~~~~~~~

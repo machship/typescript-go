@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/statements/labeledStatements/labeledStatementDeclarationListInLoopNoCrash3.ts] ////
 
 //// [labeledStatementDeclarationListInLoopNoCrash3.ts]
-// https://github.com/microsoft/TypeScript/issues/59345
+// https://github.com/machship/TypeScript/issues/59345
 
 export class ParseThemeData {
   parseButton(button: any) {
@@ -28,7 +28,7 @@ export class ParseThemeData {
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.ParseThemeData = void 0;
-// https://github.com/microsoft/TypeScript/issues/59345
+// https://github.com/machship/TypeScript/issues/59345
 class ParseThemeData {
     parseButton(button) {
         const { type, size } = button;

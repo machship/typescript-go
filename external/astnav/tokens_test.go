@@ -9,13 +9,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/astnav"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/testutil/baseline"
-	"github.com/microsoft/typescript-go/external/testutil/jstest"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/astnav"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/testutil/baseline"
+	"github.com/machship/typescript-go/external/testutil/jstest"
 	"gotest.tools/v3/assert"
 )
 

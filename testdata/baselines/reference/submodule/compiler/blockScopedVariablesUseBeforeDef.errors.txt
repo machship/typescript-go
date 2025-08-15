@@ -125,7 +125,7 @@ blockScopedVariablesUseBeforeDef.ts(122,22): error TS2448: Block-scoped variable
     }
     
     function foo15() {
-        // https://github.com/microsoft/TypeScript/issues/42678
+        // https://github.com/machship/TypeScript/issues/42678
         const [
             a,
             b,

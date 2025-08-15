@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
 	"gotest.tools/v3/assert"
 )
 

@@ -3,7 +3,7 @@
 //// [generatorImplicitAny.ts]
 function* g() {}
 
-// https://github.com/microsoft/TypeScript/issues/35105
+// https://github.com/machship/TypeScript/issues/35105
 declare function noop(): void;
 declare function f<T>(value: T): void;
 

@@ -3,7 +3,7 @@ classWithStaticFieldInParameterBindingPattern.2.ts(6,57): error TS2373: Paramete
 
 
 ==== classWithStaticFieldInParameterBindingPattern.2.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/36295
+    // https://github.com/machship/TypeScript/issues/36295
     class C {}
     (({ [class extends C { static x = 1 }.x]: b = "" }) => { var C; })();
                        ~

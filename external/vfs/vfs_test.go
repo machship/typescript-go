@@ -4,11 +4,11 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs"
-	"github.com/microsoft/typescript-go/external/vfs/osvfs"
-	"github.com/microsoft/typescript-go/external/vfs/vfstest"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs/osvfs"
+	"github.com/machship/typescript-go/external/vfs/vfstest"
 	"gotest.tools/v3/assert"
 )
 

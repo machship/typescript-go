@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/tspath"
-	"github.com/microsoft/typescript-go/external/vfs/osvfs"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/vfs/osvfs"
 	"gotest.tools/v3/assert"
 )
 

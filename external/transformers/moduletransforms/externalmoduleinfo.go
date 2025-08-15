@@ -3,13 +3,13 @@ package moduletransforms
 import (
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/binder"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/stringutil"
-	"github.com/microsoft/typescript-go/external/transformers"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/binder"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/transformers"
 )
 
 type externalModuleInfo struct {

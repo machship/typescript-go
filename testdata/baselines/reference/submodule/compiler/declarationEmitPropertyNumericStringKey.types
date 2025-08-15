@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/declarationEmitPropertyNumericStringKey.ts] ////
 
 === declarationEmitPropertyNumericStringKey.ts ===
-// https://github.com/microsoft/TypeScript/issues/55292
+// https://github.com/machship/TypeScript/issues/55292
 
 const STATUS = {
 >STATUS : { readonly "404": "not found"; }

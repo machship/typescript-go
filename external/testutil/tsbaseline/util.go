@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 var (

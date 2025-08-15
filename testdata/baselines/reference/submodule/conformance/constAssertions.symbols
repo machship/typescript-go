@@ -389,7 +389,7 @@ const ns1 = accessorNames('foo');
 >ns1 : Symbol(ns1, Decl(constAssertions.ts, 107, 5))
 >accessorNames : Symbol(accessorNames, Decl(constAssertions.ts, 101, 1))
 
-// repro from https://github.com/microsoft/TypeScript/issues/54374
+// repro from https://github.com/machship/TypeScript/issues/54374
 interface Foo54374 {
 >Foo54374 : Symbol(Foo54374, Decl(constAssertions.ts, 107, 33))
 

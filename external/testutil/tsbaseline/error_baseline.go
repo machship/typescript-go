@@ -9,12 +9,12 @@ import (
 	"testing"
 	"unicode/utf8"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/diagnosticwriter"
-	"github.com/microsoft/typescript-go/external/testutil/baseline"
-	"github.com/microsoft/typescript-go/external/testutil/harnessutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/diagnosticwriter"
+	"github.com/machship/typescript-go/external/testutil/baseline"
+	"github.com/machship/typescript-go/external/testutil/harnessutil"
+	"github.com/machship/typescript-go/external/tspath"
 	"gotest.tools/v3/assert"
 	"gotest.tools/v3/assert/cmp"
 )

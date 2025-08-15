@@ -11,7 +11,7 @@ function f<X>(arg: X) {
     y = x; // is err, should be ok
 }
 
-// repro from https://github.com/microsoft/TypeScript/issues/26627
+// repro from https://github.com/machship/TypeScript/issues/26627
 export type Constructor<T> = new (...args: any[]) => T
 export type MappedResult<T> =
     T extends Boolean ? boolean :

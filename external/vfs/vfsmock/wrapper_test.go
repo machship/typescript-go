@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/vfs/vfstest"
+	"github.com/machship/typescript-go/external/vfs/vfstest"
 	"gotest.tools/v3/assert"
 )
 

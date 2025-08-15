@@ -15,7 +15,7 @@ templateLiteralTypes5.ts(14,11): error TS2322: Type '`${T3}`' is not assignable 
 
 
 ==== templateLiteralTypes5.ts (3 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/55364
+    // https://github.com/machship/TypeScript/issues/55364
     interface TypeMap {
       a: "A";
       b: "B";

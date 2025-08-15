@@ -548,7 +548,7 @@ type TN5<T, U> = keyof { [K in keyof T as keyof { [P in K as T[P] extends U ? K 
 >U : Symbol(U, Decl(mappedTypeAsClauses.ts, 151, 11))
 >K : Symbol(K, Decl(mappedTypeAsClauses.ts, 151, 26))
 
-// repro from https://github.com/microsoft/TypeScript/issues/55129
+// repro from https://github.com/machship/TypeScript/issues/55129
 type Fruit =
 >Fruit : Symbol(Fruit, Decl(mappedTypeAsClauses.ts, 151, 108))
 

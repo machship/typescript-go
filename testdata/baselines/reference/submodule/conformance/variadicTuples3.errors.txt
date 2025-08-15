@@ -7,7 +7,7 @@ variadicTuples3.ts(15,3): error TS2322: Type '[any, any, any]' is not assignable
 
 
 ==== variadicTuples3.ts (3 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/58697
+    // https://github.com/machship/TypeScript/issues/58697
     
     function test1<T extends any[], P extends any[]>(): [...T, ...P] {
       let x: any[] = [];

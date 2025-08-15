@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/classes/members/privateNames/privateNameComputedPropertyName4.ts] ////
 
 //// [privateNameComputedPropertyName4.ts]
-// https://github.com/microsoft/TypeScript/issues/44113
+// https://github.com/machship/TypeScript/issues/44113
 class C1 {
     static #qux = 42;
     ["bar"] () {}
@@ -17,7 +17,7 @@ class C3 {
 
 
 //// [privateNameComputedPropertyName4.js]
-// https://github.com/microsoft/TypeScript/issues/44113
+// https://github.com/machship/TypeScript/issues/44113
 class C1 {
     static #qux = 42;
     ["bar"]() { }

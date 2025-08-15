@@ -3,7 +3,7 @@ jsxIntrinsicDeclaredUsingTemplateLiteralTypeSignatures.tsx(14,12): error TS2322:
 
 
 ==== jsxIntrinsicDeclaredUsingTemplateLiteralTypeSignatures.tsx (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/55240
+    // https://github.com/machship/TypeScript/issues/55240
     
     declare namespace JSX {
       interface IntrinsicElements {

@@ -6,7 +6,7 @@ package vfsmock
 import (
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs"
 )
 
 // Ensure, that FSMock does implement vfs.FS.

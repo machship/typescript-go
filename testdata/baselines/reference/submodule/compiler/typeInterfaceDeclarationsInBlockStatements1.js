@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/typeInterfaceDeclarationsInBlockStatements1.ts] ////
 
 //// [typeInterfaceDeclarationsInBlockStatements1.ts]
-// https://github.com/microsoft/TypeScript/issues/60175
+// https://github.com/machship/TypeScript/issues/60175
 
 function f1() {
   if (true) type s = string;
@@ -34,7 +34,7 @@ function f4() {
 
 
 //// [typeInterfaceDeclarationsInBlockStatements1.js]
-// https://github.com/microsoft/TypeScript/issues/60175
+// https://github.com/machship/TypeScript/issues/60175
 function f1() {
     if (true)
     console.log("");
@@ -56,7 +56,7 @@ function f4() {
 
 
 //// [typeInterfaceDeclarationsInBlockStatements1.d.ts]
-// https://github.com/microsoft/TypeScript/issues/60175
+// https://github.com/machship/TypeScript/issues/60175
 declare function f1(): void;
 declare function f2(): void;
 declare function f3(): void;

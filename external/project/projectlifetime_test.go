@@ -3,10 +3,10 @@ package project_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/bundled"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/testutil/projecttestutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/bundled"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/testutil/projecttestutil"
+	"github.com/machship/typescript-go/external/tspath"
 	"gotest.tools/v3/assert"
 )
 

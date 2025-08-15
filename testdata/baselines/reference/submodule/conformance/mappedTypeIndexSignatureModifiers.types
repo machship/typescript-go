@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/mapped/mappedTypeIndexSignatureModifiers.ts] ////
 
 === mappedTypeIndexSignatureModifiers.ts ===
-// https://github.com/microsoft/TypeScript/issues/14295
+// https://github.com/machship/TypeScript/issues/14295
 
 interface Obj1 {
     readonly [key: string]: string;

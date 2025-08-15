@@ -28,10 +28,10 @@ interface BadPromise1 { then(cb: (value: BadPromise2) => void): void; }
 interface BadPromise2 { then(cb: (value: BadPromise1) => void): void; }
 type T17 = Awaited<BadPromise1>; // error
 
-// https://github.com/microsoft/TypeScript/issues/46934
+// https://github.com/machship/TypeScript/issues/46934
 type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 
-// https://github.com/microsoft/TypeScript/issues/33562
+// https://github.com/machship/TypeScript/issues/33562
 type MaybePromise<T> = T | Promise<T> | PromiseLike<T>
 declare function MaybePromise<T>(value: T): MaybePromise<T>;
 
@@ -48,7 +48,7 @@ async function main() {
     ])
 }
 
-// https://github.com/microsoft/TypeScript/issues/45924
+// https://github.com/machship/TypeScript/issues/45924
 class Api<D = {}> {
 	// Should result in `Promise<T>` instead of `Promise<Awaited<T>>`.
 	async post<T = D>() { return this.request<T>(); }
@@ -81,7 +81,7 @@ async function main() {
         MaybePromise(true),
     ]);
 }
-// https://github.com/microsoft/TypeScript/issues/45924
+// https://github.com/machship/TypeScript/issues/45924
 class Api {
     // Should result in `Promise<T>` instead of `Promise<Awaited<T>>`.
     async post() { return this.request(); }

@@ -40,7 +40,7 @@ const res3 = fn3()(() => res3);
 >fn3 : Symbol(fn3, Decl(circularReferenceInReturnType.ts, 5, 31))
 >res3 : Symbol(res3, Decl(circularReferenceInReturnType.ts, 8, 5))
 
-// https://github.com/microsoft/TypeScript/issues/58616
+// https://github.com/machship/TypeScript/issues/58616
 
 function foo(arg: Parameters<typeof bar>[0]) {
 >foo : Symbol(foo, Decl(circularReferenceInReturnType.ts, 8, 31))

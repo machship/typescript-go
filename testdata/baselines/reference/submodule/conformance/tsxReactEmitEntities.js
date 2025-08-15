@@ -21,7 +21,7 @@ declare var React: any;
 <div attr={"&#0123;&hellip;&#x7D;\""}></div>;
 // Preserves single quotes
 <div attr='"'></div>;
-// https://github.com/microsoft/TypeScript/issues/35732
+// https://github.com/machship/TypeScript/issues/35732
 <div>&#x1F408;&#x1F415;&#128007;&#128017;</div>;
 
 //// [file.js]
@@ -36,5 +36,5 @@ React.createElement("div", { attr: "{&hellip;&#x7D;\\" });
 React.createElement("div", { attr: "&#0123;&hellip;&#x7D;\"" });
 // Preserves single quotes
 React.createElement("div", { attr: "\"" });
-// https://github.com/microsoft/TypeScript/issues/35732
+// https://github.com/machship/TypeScript/issues/35732
 React.createElement("div", null, "&#x1F408;&#x1F415;\uD83D\uDC07\uD83D\uDC11");

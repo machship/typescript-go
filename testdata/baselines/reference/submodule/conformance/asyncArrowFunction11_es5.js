@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/async/es5/asyncArrowFunction/asyncArrowFunction11_es5.ts] ////
 
 //// [asyncArrowFunction11_es5.ts]
-// https://github.com/Microsoft/TypeScript/issues/24722
+// https://github.com/machship/TypeScript/issues/24722
 class A {
     b = async (...args: any[]) => {
         await Promise.resolve();
@@ -10,7 +10,7 @@ class A {
 }
 
 //// [asyncArrowFunction11_es5.js]
-// https://github.com/Microsoft/TypeScript/issues/24722
+// https://github.com/machship/TypeScript/issues/24722
 class A {
     b = async (...args) => {
         await Promise.resolve();

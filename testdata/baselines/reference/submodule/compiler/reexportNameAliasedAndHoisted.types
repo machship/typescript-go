@@ -8,7 +8,7 @@ export const Sizing = null;
 >Sizing : any
 
 === index.ts ===
-// https://github.com/microsoft/TypeScript/issues/39195
+// https://github.com/machship/TypeScript/issues/39195
 export { Sizing as GridViewSizing } from './gridview';
 >Sizing : any
 >GridViewSizing : any

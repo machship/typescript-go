@@ -124,7 +124,7 @@ type T17 = Awaited<BadPromise1>; // error
 >Awaited : Symbol(Awaited, Decl(lib.es5.d.ts, --, --))
 >BadPromise1 : Symbol(BadPromise1, Decl(awaitedTypeStrictNull.ts, 21, 31))
 
-// https://github.com/microsoft/TypeScript/issues/46934
+// https://github.com/machship/TypeScript/issues/46934
 type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >T18 : Symbol(T18, Decl(awaitedTypeStrictNull.ts, 25, 32))
 >Awaited : Symbol(Awaited, Decl(lib.es5.d.ts, --, --))
@@ -133,7 +133,7 @@ type T18 = Awaited<{ then(cb: (value: number, other: { }) => void)}>; // number
 >value : Symbol(value, Decl(awaitedTypeStrictNull.ts, 28, 31))
 >other : Symbol(other, Decl(awaitedTypeStrictNull.ts, 28, 45))
 
-// https://github.com/microsoft/TypeScript/issues/33562
+// https://github.com/machship/TypeScript/issues/33562
 type MaybePromise<T> = T | Promise<T> | PromiseLike<T>
 >MaybePromise : Symbol(MaybePromise, Decl(awaitedTypeStrictNull.ts, 31, 54), Decl(awaitedTypeStrictNull.ts, 28, 69))
 >T : Symbol(T, Decl(awaitedTypeStrictNull.ts, 31, 18))
@@ -184,7 +184,7 @@ async function main() {
     ])
 }
 
-// https://github.com/microsoft/TypeScript/issues/45924
+// https://github.com/machship/TypeScript/issues/45924
 class Api<D = {}> {
 >Api : Symbol(Api, Decl(awaitedTypeStrictNull.ts, 45, 1))
 >D : Symbol(D, Decl(awaitedTypeStrictNull.ts, 48, 10))

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/overloadsWithComputedNames.ts] ////
 
 //// [overloadsWithComputedNames.ts]
-// https://github.com/microsoft/TypeScript/issues/52329
+// https://github.com/machship/TypeScript/issues/52329
 class Person {
     ["B"](a: number): string;
     ["A"](a: string|number): number | string {
@@ -12,7 +12,7 @@ let p = new Person();
 p.A(0)
 p.B(0)
 
-// https://github.com/microsoft/TypeScript/issues/17345
+// https://github.com/machship/TypeScript/issues/17345
 class C {
     ["foo"](): void
     ["bar"](): void;
@@ -64,7 +64,7 @@ interface I3 {
 }
 
 //// [overloadsWithComputedNames.js]
-// https://github.com/microsoft/TypeScript/issues/52329
+// https://github.com/machship/TypeScript/issues/52329
 class Person {
     ["A"](a) {
         return 0;
@@ -73,7 +73,7 @@ class Person {
 let p = new Person();
 p.A(0);
 p.B(0);
-// https://github.com/microsoft/TypeScript/issues/17345
+// https://github.com/machship/TypeScript/issues/17345
 class C {
     ["foo"]() {
         return 0;

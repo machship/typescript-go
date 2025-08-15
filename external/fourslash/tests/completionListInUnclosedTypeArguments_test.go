@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/fourslash"
-	. "github.com/microsoft/typescript-go/external/fourslash/tests/util"
-	"github.com/microsoft/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/fourslash"
+	. "github.com/machship/typescript-go/external/fourslash/tests/util"
+	"github.com/machship/typescript-go/external/testutil"
 )
 
 func TestCompletionListInUnclosedTypeArguments(t *testing.T) {

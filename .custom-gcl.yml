@@ -5,6 +5,6 @@ version: v2.4.0
 destination: ./_tools
 
 plugins:
-  - module: 'github.com/microsoft/typescript-go/_tools'
-    import: 'github.com/microsoft/typescript-go/_tools/customlint'
+  - module: 'github.com/machship/typescript-go/_tools'
+    import: 'github.com/machship/typescript-go/_tools/customlint'
     path: ./_tools

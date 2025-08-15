@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/noRepeatedPropertyNames.ts] ////
 
 === noRepeatedPropertyNames.ts ===
-// https://github.com/microsoft/TypeScript/issues/46815
+// https://github.com/machship/TypeScript/issues/46815
 const first = { a: 1, a: 2 };
 >first : Symbol(first, Decl(noRepeatedPropertyNames.ts, 1, 5))
 >a : Symbol(a, Decl(noRepeatedPropertyNames.ts, 1, 15), Decl(noRepeatedPropertyNames.ts, 1, 21))

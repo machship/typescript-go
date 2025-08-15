@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/controlFlowForStatementContinueIntoIncrementor1.ts] ////
 
 === controlFlowForStatementContinueIntoIncrementor1.ts ===
-// https://github.com/microsoft/TypeScript/issues/60945
+// https://github.com/machship/TypeScript/issues/60945
 
 {
   let iNext;

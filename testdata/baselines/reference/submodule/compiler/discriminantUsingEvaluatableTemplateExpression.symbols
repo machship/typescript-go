@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/discriminantUsingEvaluatableTemplateExpression.ts] ////
 
 === discriminantUsingEvaluatableTemplateExpression.ts ===
-// repro from https://github.com/microsoft/TypeScript/issues/53888
+// repro from https://github.com/machship/TypeScript/issues/53888
 
 type S = { d: "s"; cb: (x: string) => void };
 >S : Symbol(S, Decl(discriminantUsingEvaluatableTemplateExpression.ts, 0, 0))

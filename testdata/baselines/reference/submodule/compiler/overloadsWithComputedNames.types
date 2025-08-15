@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/overloadsWithComputedNames.ts] ////
 
 === overloadsWithComputedNames.ts ===
-// https://github.com/microsoft/TypeScript/issues/52329
+// https://github.com/machship/TypeScript/issues/52329
 class Person {
 >Person : Person
 
@@ -38,7 +38,7 @@ p.B(0)
 >B : (a: number) => string
 >0 : 0
 
-// https://github.com/microsoft/TypeScript/issues/17345
+// https://github.com/machship/TypeScript/issues/17345
 class C {
 >C : C
 

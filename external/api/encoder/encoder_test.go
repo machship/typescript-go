@@ -8,12 +8,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/api/encoder"
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/parser"
-	"github.com/microsoft/typescript-go/external/repo"
-	"github.com/microsoft/typescript-go/external/testutil/baseline"
+	"github.com/machship/typescript-go/external/api/encoder"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/parser"
+	"github.com/machship/typescript-go/external/repo"
+	"github.com/machship/typescript-go/external/testutil/baseline"
 	"gotest.tools/v3/assert"
 )
 

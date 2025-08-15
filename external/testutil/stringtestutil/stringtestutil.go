@@ -3,7 +3,7 @@ package stringtestutil
 import (
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/stringutil"
 )
 
 func Dedent(text string) string {

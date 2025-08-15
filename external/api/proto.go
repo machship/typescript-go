@@ -8,10 +8,10 @@ import (
 
 	"github.com/go-json-experiment/json"
 	"github.com/go-json-experiment/json/jsontext"
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/project"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/project"
 )
 
 var (

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowingInCaseClauseAfterCaseClauseWithReturn.ts] ////
 
 === narrowingInCaseClauseAfterCaseClauseWithReturn.ts ===
-// https://github.com/microsoft/TypeScript/issues/56352
+// https://github.com/machship/TypeScript/issues/56352
 
 function test1(arg: string | undefined) {
 >test1 : (arg: string | undefined) => "A" | "B, C or D" | "Not A, B, C or D"

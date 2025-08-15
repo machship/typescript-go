@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/narrowingNoInfer1.ts] ////
 
 === narrowingNoInfer1.ts ===
-// https://github.com/microsoft/TypeScript/issues/58266
+// https://github.com/machship/TypeScript/issues/58266
 
 type TaggedA = { _tag: "a" };
 >TaggedA : TaggedA

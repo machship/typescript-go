@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/tspath"
 	"gotest.tools/v3/assert"
 	"gotest.tools/v3/assert/cmp"
 )

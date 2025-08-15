@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/customAsyncIterator.ts] ////
 
 //// [customAsyncIterator.ts]
-// GH: https://github.com/microsoft/TypeScript/issues/33239
+// GH: https://github.com/machship/TypeScript/issues/33239
 class ConstantIterator<T> implements AsyncIterator<T, void, T | undefined> {
     constructor(private constant: T) {
     }
@@ -14,7 +14,7 @@ class ConstantIterator<T> implements AsyncIterator<T, void, T | undefined> {
 }
 
 //// [customAsyncIterator.js]
-// GH: https://github.com/microsoft/TypeScript/issues/33239
+// GH: https://github.com/machship/TypeScript/issues/33239
 class ConstantIterator {
     constant;
     constructor(constant) {

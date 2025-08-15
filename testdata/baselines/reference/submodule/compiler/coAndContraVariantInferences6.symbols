@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/coAndContraVariantInferences6.ts] ////
 
 === coAndContraVariantInferences6.ts ===
-// https://github.com/microsoft/TypeScript/issues/57911
+// https://github.com/machship/TypeScript/issues/57911
 
 interface ExactProps {
 >ExactProps : Symbol(ExactProps, Decl(coAndContraVariantInferences6.ts, 0, 0))

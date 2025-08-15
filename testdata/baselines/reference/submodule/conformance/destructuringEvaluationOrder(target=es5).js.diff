@@ -15,7 +15,7 @@
 -        }
 -    return t;
 -};
- // https://github.com/microsoft/TypeScript/issues/39205
+ // https://github.com/machship/TypeScript/issues/39205
  let trace = [];
  let order = (n) => trace.push(n);
 @@= skipped -21, +10 lines =@@
@@ -24,7 +24,7 @@
  // order(2) should evaluate last (evaluate object binding pattern from initializer)
 -let _a = {}, _b = order(0), _c = _a[_b], _d = _c === void 0 ? order(1) : _c, _e = order(2), z = _d[_e], w = __rest(_a, [typeof _b === "symbol" ? _b : _b + ""]);
 +let { [order(0)]: { [order(2)]: z } = order(1), ...w } = {};
- // https://github.com/microsoft/TypeScript/issues/39181
+ // https://github.com/machship/TypeScript/issues/39181
  // b = a must occur *after* 'a' has been assigned
 -let [_f, _g] = [{ x: 1 }], a = __rest(_f, []), b = _g === void 0 ? a : _g;
 +let [{ ...a }, b = a] = [{ x: 1 }];

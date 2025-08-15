@@ -267,7 +267,7 @@ uniqueSymbolsErrors.ts(87,7): error TS2322: Type 'typeof shouldNotBeAssignable' 
 !!! error TS1335: 'unique symbol' types are not allowed here.
     
     // initializer assignability
-    // https://github.com/Microsoft/TypeScript/issues/21584
+    // https://github.com/machship/TypeScript/issues/21584
     const shouldNotBeAssignable: string = Symbol();
           ~~~~~~~~~~~~~~~~~~~~~
 !!! error TS2322: Type 'typeof shouldNotBeAssignable' is not assignable to type 'string'.

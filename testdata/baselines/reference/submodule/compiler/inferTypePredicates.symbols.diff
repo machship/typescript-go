@@ -199,11 +199,11 @@
 ->map : Symbol(Array.map, Decl(lib.es5.d.ts, --, --))
 +>map : Symbol(map, Decl(lib.es5.d.ts, --, --))
  >arr : Symbol(arr, Decl(inferTypePredicates.ts, 60, 8))
-->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : Symbol(Array.map, Decl(lib.es5.d.ts, --, --))
-->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter : Symbol(Array.filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
+->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : Symbol(Array.map, Decl(lib.es5.d.ts, --, --))
+->arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter : Symbol(Array.filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 ->arr  // should ok    .filter : Symbol(Array.filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
-+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : Symbol(map, Decl(lib.es5.d.ts, --, --))
-+>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384    .filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
++>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter(obj => !!obj.data)    .map : Symbol(map, Decl(lib.es5.d.ts, --, --))
++>arr  // should ok    .filter((obj) => obj)    // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384    .filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 +>arr  // should ok    .filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
  >arr : Symbol(arr, Decl(inferTypePredicates.ts, 60, 8))
 
@@ -213,7 +213,7 @@
  >obj : Symbol(obj, Decl(inferTypePredicates.ts, 61, 13))
  >obj : Symbol(obj, Decl(inferTypePredicates.ts, 61, 13))
 
-     // inferring a guard here would require https://github.com/microsoft/TypeScript/issues/42384
+     // inferring a guard here would require https://github.com/machship/TypeScript/issues/42384
      .filter(obj => !!obj.data)
 ->filter : Symbol(Array.filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))
 +>filter : Symbol(filter, Decl(lib.es5.d.ts, --, --), Decl(lib.es5.d.ts, --, --))

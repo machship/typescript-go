@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/crashInYieldStarInAsyncFunction.ts] ////
 
 //// [crashInYieldStarInAsyncFunction.ts]
-// https://github.com/microsoft/TypeScript/issues/53145
+// https://github.com/machship/TypeScript/issues/53145
 var obj = {
     [Symbol.asyncIterator]() {
         return {
@@ -17,7 +17,7 @@ async function* g() {
 }
 
 //// [crashInYieldStarInAsyncFunction.js]
-// https://github.com/microsoft/TypeScript/issues/53145
+// https://github.com/machship/TypeScript/issues/53145
 var obj = {
     [Symbol.asyncIterator]() {
         return {

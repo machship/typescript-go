@@ -115,7 +115,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
 !!! error TS2322:         Type '0' is not assignable to type '2'.
     }
     
-    // https://github.com/Microsoft/TypeScript/issues/14865
+    // https://github.com/machship/TypeScript/issues/14865
     namespace GH14865 {
         type Style1 = {
             type: "A";
@@ -137,7 +137,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         b = a; // should be assignable
     }
     
-    // https://github.com/Microsoft/TypeScript/issues/30170
+    // https://github.com/machship/TypeScript/issues/30170
     namespace GH30170 {
         interface Blue {
             color: 'blue'
@@ -152,7 +152,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         }
     }
     
-    // https://github.com/Microsoft/TypeScript/issues/12052
+    // https://github.com/machship/TypeScript/issues/12052
     namespace GH12052 {
         interface ILinearAxis { type: "linear"; }
     
@@ -174,7 +174,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         good.type = getAxisType();
     }
     
-    // https://github.com/Microsoft/TypeScript/issues/18421
+    // https://github.com/machship/TypeScript/issues/18421
     namespace GH18421 {
         interface ThingTypeOne {
             type: 'one';
@@ -195,7 +195,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         }
     }
     
-    // https://github.com/Microsoft/TypeScript/issues/15907
+    // https://github.com/machship/TypeScript/issues/15907
     namespace GH15907 {
         type Action = { type: 'activate' } | { type: 'disactivate' };
     
@@ -208,7 +208,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         dispatchAction({ type : (active? 'disactivate' : 'activate') });
     }
     
-    // https://github.com/Microsoft/TypeScript/issues/20889
+    // https://github.com/machship/TypeScript/issues/20889
     namespace GH20889 {
         interface A1 {
             type: "A1";
@@ -225,7 +225,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         }
     }
     
-    // https://github.com/microsoft/TypeScript/issues/39357
+    // https://github.com/machship/TypeScript/issues/39357
     namespace GH39357 {
         type A = ["a", number] | ["b", number] | ["c", string];
         type B = "a" | "b" | "c";
@@ -233,7 +233,7 @@ assignmentCompatWithDiscriminatedUnion.ts(82,5): error TS2322: Type 'S' is not a
         const a: A = b === "a" || b === "b" ? [b, 1] : ["c", ""];
     }
     
-    // https://github.com/microsoft/TypeScript/issues/58603
+    // https://github.com/machship/TypeScript/issues/58603
     namespace GH58603 {
         enum MyEnum { A = 1, B = 2 }
     

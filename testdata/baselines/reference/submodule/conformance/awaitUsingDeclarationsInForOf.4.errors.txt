@@ -3,7 +3,7 @@ awaitUsingDeclarationsInForOf.4.ts(4,26): error TS2448: Block-scoped variable 'o
 
 
 ==== awaitUsingDeclarationsInForOf.4.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/55555
+    // https://github.com/machship/TypeScript/issues/55555
     
     {
       for (await using of of of) {};

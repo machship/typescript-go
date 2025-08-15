@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/unionCallMixedTypeParameterPresence.ts] ////
 
 === unionCallMixedTypeParameterPresence.ts ===
-// https://github.com/microsoft/TypeScript/issues/57356
+// https://github.com/machship/TypeScript/issues/57356
 
 interface Err<T> {
   f<U>(a: (err: T) => U): Err<U>;

@@ -25,7 +25,7 @@ async function* f4() {
     }
 }
 //// [file5.ts]
-// https://github.com/Microsoft/TypeScript/issues/21363
+// https://github.com/machship/TypeScript/issues/21363
 async function f5() {
     let y: any;
     outer: for await (const x of y) {
@@ -33,7 +33,7 @@ async function f5() {
     }
 }
 //// [file6.ts]
-// https://github.com/Microsoft/TypeScript/issues/21363
+// https://github.com/machship/TypeScript/issues/21363
 async function* f6() {
     let y: any;
     outer: for await (const x of y) {
@@ -41,7 +41,7 @@ async function* f6() {
     }
 }
 //// [file7.ts]
-// https://github.com/microsoft/TypeScript/issues/36166
+// https://github.com/machship/TypeScript/issues/36166
 async function* f7() {
     let y: any;
     for (;;) {
@@ -75,7 +75,7 @@ async function* f4() {
     }
 }
 //// [file5.js]
-// https://github.com/Microsoft/TypeScript/issues/21363
+// https://github.com/machship/TypeScript/issues/21363
 async function f5() {
     let y;
     outer: for await (const x of y) {
@@ -83,7 +83,7 @@ async function f5() {
     }
 }
 //// [file6.js]
-// https://github.com/Microsoft/TypeScript/issues/21363
+// https://github.com/machship/TypeScript/issues/21363
 async function* f6() {
     let y;
     outer: for await (const x of y) {
@@ -91,7 +91,7 @@ async function* f6() {
     }
 }
 //// [file7.js]
-// https://github.com/microsoft/TypeScript/issues/36166
+// https://github.com/machship/TypeScript/issues/36166
 async function* f7() {
     let y;
     for (;;) {

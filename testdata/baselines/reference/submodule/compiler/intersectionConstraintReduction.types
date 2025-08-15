@@ -14,7 +14,7 @@ type Test2<K1 extends keyof any, K2 extends keyof any> =
 type MustBeKey<K extends keyof any> = K;
 >MustBeKey : K
 
-// https://github.com/microsoft/TypeScript/issues/58370
+// https://github.com/machship/TypeScript/issues/58370
 
 type AnyKey = number | string | symbol;
 >AnyKey : AnyKey

@@ -3,10 +3,10 @@ package cachedvfs_test
 import (
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/vfs"
-	"github.com/microsoft/typescript-go/external/vfs/cachedvfs"
-	"github.com/microsoft/typescript-go/external/vfs/vfsmock"
-	"github.com/microsoft/typescript-go/external/vfs/vfstest"
+	"github.com/machship/typescript-go/external/vfs"
+	"github.com/machship/typescript-go/external/vfs/cachedvfs"
+	"github.com/machship/typescript-go/external/vfs/vfsmock"
+	"github.com/machship/typescript-go/external/vfs/vfstest"
 	"gotest.tools/v3/assert"
 )
 

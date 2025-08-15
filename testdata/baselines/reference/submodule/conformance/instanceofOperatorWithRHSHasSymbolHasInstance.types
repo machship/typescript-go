@@ -611,7 +611,7 @@ if (obj instanceof B) {
 }
 
 // intersections
-// https://github.com/microsoft/TypeScript/issues/56536
+// https://github.com/machship/TypeScript/issues/56536
 
 interface HasInstanceOf { [Symbol.hasInstance](x: unknown): boolean }
 >[Symbol.hasInstance] : (x: unknown) => boolean

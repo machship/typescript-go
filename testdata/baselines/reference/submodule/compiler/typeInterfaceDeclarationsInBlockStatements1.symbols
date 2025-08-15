@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/typeInterfaceDeclarationsInBlockStatements1.ts] ////
 
 === typeInterfaceDeclarationsInBlockStatements1.ts ===
-// https://github.com/microsoft/TypeScript/issues/60175
+// https://github.com/machship/TypeScript/issues/60175
 
 function f1() {
 >f1 : Symbol(f1, Decl(typeInterfaceDeclarationsInBlockStatements1.ts, 0, 0))

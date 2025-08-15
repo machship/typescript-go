@@ -4,7 +4,7 @@ parameterInitializersForwardReferencing.2.ts(11,35): error TS2373: Parameter 'd'
 
 
 ==== parameterInitializersForwardReferencing.2.ts (3 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/36295
+    // https://github.com/machship/TypeScript/issues/36295
     
     function a(): any {}
     

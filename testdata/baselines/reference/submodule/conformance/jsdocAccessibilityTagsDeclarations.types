@@ -85,7 +85,7 @@ class Private {
 >value : any
 }
 
-// https://github.com/microsoft/TypeScript/issues/38401
+// https://github.com/machship/TypeScript/issues/38401
 class C {
 >C : C
 

@@ -31,7 +31,7 @@ const constInitToConstCallWithTypeQuery: typeof constCall = constCall;
 const constInitToConstDeclAmbientWithTypeQuery: typeof constType = constType;
 
 // assignment from any
-// https://github.com/Microsoft/TypeScript/issues/29108
+// https://github.com/machship/TypeScript/issues/29108
 const fromAny: unique symbol = {} as any;
 
 // function return inference
@@ -293,7 +293,7 @@ var varInitToConstDeclAmbient = constType;
 const constInitToConstCallWithTypeQuery = constCall;
 const constInitToConstDeclAmbientWithTypeQuery = constType;
 // assignment from any
-// https://github.com/Microsoft/TypeScript/issues/29108
+// https://github.com/machship/TypeScript/issues/29108
 const fromAny = {};
 // function return inference
 function funcReturnConstCall() { return constCall; }

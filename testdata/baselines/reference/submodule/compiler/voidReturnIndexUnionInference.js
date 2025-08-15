@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/voidReturnIndexUnionInference.ts] ////
 
 //// [voidReturnIndexUnionInference.ts]
-// repro from https://github.com/Microsoft/TypeScript/issues/25274
+// repro from https://github.com/machship/TypeScript/issues/25274
 export function safeInvoke<A1, R>(
     func: ((arg1: A1) => R) | null | undefined,
     arg1: A1
@@ -30,7 +30,7 @@ function bad<P extends Props>(props: Readonly<P>) {
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.safeInvoke = safeInvoke;
-// repro from https://github.com/Microsoft/TypeScript/issues/25274
+// repro from https://github.com/machship/TypeScript/issues/25274
 function safeInvoke(func, arg1) {
     if (func) {
         return func(arg1);

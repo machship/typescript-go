@@ -2,7 +2,7 @@ coAndContraVariantInferences6.ts(34,42): error TS2322: Type '"C"' is not assigna
 
 
 ==== coAndContraVariantInferences6.ts (1 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/57911
+    // https://github.com/machship/TypeScript/issues/57911
     
     interface ExactProps {
       value: "A" | "B";

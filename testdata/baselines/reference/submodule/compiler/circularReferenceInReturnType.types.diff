@@ -1,7 +1,7 @@
 --- old.circularReferenceInReturnType.types
 +++ new.circularReferenceInReturnType.types
 @@= skipped -42, +42 lines =@@
- // https://github.com/microsoft/TypeScript/issues/58616
+ // https://github.com/machship/TypeScript/issues/58616
 
  function foo(arg: Parameters<typeof bar>[0]) {
 ->foo : (arg: Parameters<typeof bar>[0]) => string

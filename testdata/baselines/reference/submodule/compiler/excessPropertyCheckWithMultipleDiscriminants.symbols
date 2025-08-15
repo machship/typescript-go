@@ -223,7 +223,7 @@ const c2: CommonWithDisjointOverlappingOptionals = {
 >b : Symbol(b, Decl(excessPropertyCheckWithMultipleDiscriminants.ts, 91, 9))
 }
 
-// Repro from https://github.com/microsoft/TypeScript/pull/51884#issuecomment-1472736068
+// Repro from https://github.com/machship/TypeScript/pull/51884#issuecomment-1472736068
 
 export type BaseAttribute<T> = {
 >BaseAttribute : Symbol(BaseAttribute, Decl(excessPropertyCheckWithMultipleDiscriminants.ts, 93, 1))

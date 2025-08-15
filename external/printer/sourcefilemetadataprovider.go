@@ -1,8 +1,8 @@
 package printer
 
 import (
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 type SourceFileMetaDataProvider interface {

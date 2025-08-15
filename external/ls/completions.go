@@ -12,20 +12,20 @@ import (
 	"unicode/utf8"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/astnav"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/collections"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/format"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/lsutil"
-	"github.com/microsoft/typescript-go/external/nodebuilder"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/scanner"
-	"github.com/microsoft/typescript-go/external/stringutil"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/astnav"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/format"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/lsutil"
+	"github.com/machship/typescript-go/external/nodebuilder"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/stringutil"
 	"golang.org/x/text/collate"
 )
 
@@ -2506,7 +2506,7 @@ func getCompletionEntryDisplayNameForSymbol(
 		return escapedName, false
 	case CompletionKindPropertyAccess, CompletionKindGlobal:
 		// For a 'this.' completion it will be in a global context, but may have a non-identifier name.
-		// Don't add a completion for a name starting with a space. See https://github.com/Microsoft/TypeScript/pull/20547
+		// Don't add a completion for a name starting with a space. See https://github.com/machship/TypeScript/pull/20547
 		ch, _ := utf8.DecodeRuneInString(name)
 		if ch == ' ' {
 			return "", false

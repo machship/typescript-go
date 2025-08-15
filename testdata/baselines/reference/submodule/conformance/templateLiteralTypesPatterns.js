@@ -203,7 +203,7 @@ export abstract class BB {
     }
 }
 
-// repro from https://github.com/microsoft/TypeScript/issues/54177#issuecomment-1538436654
+// repro from https://github.com/machship/TypeScript/issues/54177#issuecomment-1538436654
 function conversionTest(groupName: | "downcast" | "dataDowncast" | "editingDowncast" | `${string}Downcast` & {}) {}
 conversionTest("testDowncast");
 function conversionTest2(groupName: | "downcast" | "dataDowncast" | "editingDowncast" | {} & `${string}Downcast`) {}
@@ -360,7 +360,7 @@ class BB {
     }
 }
 exports.BB = BB;
-// repro from https://github.com/microsoft/TypeScript/issues/54177#issuecomment-1538436654
+// repro from https://github.com/machship/TypeScript/issues/54177#issuecomment-1538436654
 function conversionTest(groupName) { }
 conversionTest("testDowncast");
 function conversionTest2(groupName) { }

@@ -2125,7 +2125,7 @@ const Derived02c03 = new Derived02<number>(1);
 >Derived02c03 : Symbol(Derived02c03, Decl(genericDefaults.ts, 457, 5))
 >Derived02 : Symbol(Derived02, Decl(genericDefaults.ts, 451, 46))
 
-// https://github.com/Microsoft/TypeScript/issues/16211
+// https://github.com/machship/TypeScript/issues/16211
 interface Base02 {}
 >Base02 : Symbol(Base02, Decl(genericDefaults.ts, 457, 46), Decl(genericDefaults.ts, 462, 13))
 
@@ -2293,7 +2293,7 @@ const t03c04 = (<t03<number, 1>>x).a;
 >x : Symbol(x, Decl(genericDefaults.ts, 13, 13))
 >a : Symbol(a, Decl(genericDefaults.ts, 483, 47))
 
-// https://github.com/Microsoft/TypeScript/issues/16221
+// https://github.com/machship/TypeScript/issues/16221
 interface SelfReference<T = SelfReference<string>> {}
 >SelfReference : Symbol(SelfReference, Decl(genericDefaults.ts, 488, 37))
 >T : Symbol(T, Decl(genericDefaults.ts, 491, 24))

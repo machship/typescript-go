@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/core"
 	"gotest.tools/v3/assert"
 )
 

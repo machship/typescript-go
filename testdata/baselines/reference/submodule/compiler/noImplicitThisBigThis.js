@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/noImplicitThisBigThis.ts] ////
 
 //// [noImplicitThisBigThis.ts]
-// https://github.com/microsoft/TypeScript/issues/29902
+// https://github.com/machship/TypeScript/issues/29902
 
 function createObj() {
     return {
@@ -51,7 +51,7 @@ function createObjNoCrash() {
 
 
 //// [noImplicitThisBigThis.js]
-// https://github.com/microsoft/TypeScript/issues/29902
+// https://github.com/machship/TypeScript/issues/29902
 function createObj() {
     return {
         func1() {
@@ -99,7 +99,7 @@ function createObjNoCrash() {
 
 
 //// [noImplicitThisBigThis.d.ts]
-// https://github.com/microsoft/TypeScript/issues/29902
+// https://github.com/machship/TypeScript/issues/29902
 declare function createObj(): {
     func1(): any;
     func2(): any;

@@ -7,13 +7,13 @@ package tstransforms
 import (
 	"slices"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/binder"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/evaluator"
-	"github.com/microsoft/typescript-go/external/jsnum"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/transformers"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/binder"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/evaluator"
+	"github.com/machship/typescript-go/external/jsnum"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/transformers"
 )
 
 // Transforms TypeScript-specific runtime syntax into JavaScript-compatible syntax.

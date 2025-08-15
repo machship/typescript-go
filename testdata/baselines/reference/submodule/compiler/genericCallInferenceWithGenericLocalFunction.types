@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/genericCallInferenceWithGenericLocalFunction.ts] ////
 
 === genericCallInferenceWithGenericLocalFunction.ts ===
-// https://github.com/microsoft/TypeScript/issues/43961
+// https://github.com/machship/TypeScript/issues/43961
 
 const createTransform = <I, O>(tr: (from: I) => O) => tr;
 >createTransform : <I, O>(tr: (from: I) => O) => (from: I) => O

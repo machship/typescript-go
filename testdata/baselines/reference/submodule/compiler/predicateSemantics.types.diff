@@ -11,7 +11,7 @@
      // Should be OK
 @@= skipped -69, +69 lines =@@
 
- // https://github.com/microsoft/TypeScript/issues/60614
+ // https://github.com/machship/TypeScript/issues/60614
  declare function tag<T>(
 ->tag : <T>(strings: TemplateStringsArray, ...values: number[]) => T | null
 +>tag : <T>(strings: TemplateStringsArray, ...values: number[]) => T

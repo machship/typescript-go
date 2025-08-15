@@ -86,7 +86,7 @@ f6(async function* () { return null; });
 >f6 : <T>(cb: () => AsyncGenerator<unknown, T, any>) => void
 >async function* () { return null; } : () => AsyncGenerator<never, any, any>
 
-// https://github.com/microsoft/TypeScript/issues/44913
+// https://github.com/machship/TypeScript/issues/44913
 Promise.resolve().catch(e => null);
 >Promise.resolve().catch(e => null) : Promise<any>
 >Promise.resolve().catch : <TResult = never>(onrejected?: (reason: any) => TResult | PromiseLike<TResult>) => Promise<void | TResult>

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/isolatedDeclarationsAddUndefined2.ts] ////
 
 === isolatedDeclarationsAddUndefined2.ts ===
-// https://github.com/microsoft/TypeScript/issues/60123
+// https://github.com/machship/TypeScript/issues/60123
 
 export class Bar {
 >Bar : Bar

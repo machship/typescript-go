@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/intersectionReductionGenericStringLikeType.ts] ////
 
 === intersectionReductionGenericStringLikeType.ts ===
-// https://github.com/microsoft/TypeScript/issues/57736
+// https://github.com/machship/TypeScript/issues/57736
 
 type obj = {
 >obj : obj

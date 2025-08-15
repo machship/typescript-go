@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/testutil/race"
+	"github.com/machship/typescript-go/external/testutil/race"
 	"gotest.tools/v3/assert"
 )
 

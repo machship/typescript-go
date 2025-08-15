@@ -127,7 +127,7 @@
          [P in K as T[P] extends U ? K : never]: true;
      }]: string;
  };
-+// repro from https://github.com/microsoft/TypeScript/issues/55129
++// repro from https://github.com/machship/TypeScript/issues/55129
  type Fruit = {
      name: "apple";
      color: "red";

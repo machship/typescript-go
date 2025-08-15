@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/contextualOuterTypeParameters.ts] ////
 
 === contextualOuterTypeParameters.ts ===
-// https://github.com/microsoft/TypeScript/issues/59450
+// https://github.com/machship/TypeScript/issues/59450
 
 declare function f(fun: <T>(t: T) => void): void
 >f : Symbol(f, Decl(contextualOuterTypeParameters.ts, 0, 0))

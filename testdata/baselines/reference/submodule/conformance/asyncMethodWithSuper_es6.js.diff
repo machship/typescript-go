@@ -306,7 +306,7 @@
 +        (async () => super["x"] = f);
      }
  }
- // https://github.com/microsoft/TypeScript/issues/46828
+ // https://github.com/machship/TypeScript/issues/46828
 @@= skipped -191, +135 lines =@@
      static method(x) { }
  }

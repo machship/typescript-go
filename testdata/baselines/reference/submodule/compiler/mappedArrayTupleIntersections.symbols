@@ -37,7 +37,7 @@ type T5 = Boxify<string[] & { x: string }>;
 >Boxify : Symbol(Boxify, Decl(mappedArrayTupleIntersections.ts, 0, 27))
 >x : Symbol(x, Decl(mappedArrayTupleIntersections.ts, 7, 29))
 
-// https://github.com/microsoft/TypeScript/issues/57744
+// https://github.com/machship/TypeScript/issues/57744
 
 type MustBeArray<T extends any[]> = T;
 >MustBeArray : Symbol(MustBeArray, Decl(mappedArrayTupleIntersections.ts, 7, 43))

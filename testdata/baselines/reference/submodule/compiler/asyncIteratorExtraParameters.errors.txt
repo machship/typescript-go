@@ -3,7 +3,7 @@ asyncIteratorExtraParameters.ts(13,12): error TS2504: Type '{ [Symbol.asyncItera
 
 
 ==== asyncIteratorExtraParameters.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/57130
+    // https://github.com/machship/TypeScript/issues/57130
     const iter = {
         async *[Symbol.asyncIterator](_: number) {
             yield 0;

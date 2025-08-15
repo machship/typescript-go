@@ -7,8 +7,8 @@ import (
 	"context"
 	"sync"
 
-	"github.com/microsoft/typescript-go/external/lsp/lsproto"
-	"github.com/microsoft/typescript-go/external/project"
+	"github.com/machship/typescript-go/external/lsp/lsproto"
+	"github.com/machship/typescript-go/external/project"
 )
 
 // Ensure, that ClientMock does implement project.Client.

@@ -5,7 +5,7 @@ contextuallyTypedParametersWithQuestionToken.ts(12,13): error TS2345: Argument o
 
 
 ==== contextuallyTypedParametersWithQuestionToken.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/54948
+    // https://github.com/machship/TypeScript/issues/54948
     
     function acceptNum(num: number) {}
     

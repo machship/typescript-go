@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/awaitInNonAsyncFunction.ts] ////
 
 //// [awaitInNonAsyncFunction.ts]
-// https://github.com/Microsoft/TypeScript/issues/26586
+// https://github.com/machship/TypeScript/issues/26586
 
 function normalFunc(p: Promise<number>) {
   for await (const _ of []);
@@ -43,7 +43,7 @@ for await (const _ of []);
 await null;
 
 //// [awaitInNonAsyncFunction.js]
-// https://github.com/Microsoft/TypeScript/issues/26586
+// https://github.com/machship/TypeScript/issues/26586
 function normalFunc(p) {
     for await (const _ of [])
         ;

@@ -24,7 +24,7 @@ type T5 = Boxify<string[] & { x: string }>;
 >T5 : Boxify<string[] & { x: string; }>
 >x : string
 
-// https://github.com/microsoft/TypeScript/issues/57744
+// https://github.com/machship/TypeScript/issues/57744
 
 type MustBeArray<T extends any[]> = T;
 >MustBeArray : T

@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/union/unionTypeCallSignatures7.ts] ////
 
 === unionTypeCallSignatures7.ts ===
-// https://github.com/microsoft/TypeScript/issues/55203
+// https://github.com/machship/TypeScript/issues/55203
 
 interface Callable<Name extends string> {
 >Callable : Symbol(Callable, Decl(unionTypeCallSignatures7.ts, 0, 0))

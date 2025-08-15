@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/asyncYieldStarContextualType.ts] ////
 
 === asyncYieldStarContextualType.ts ===
-// https://github.com/microsoft/TypeScript/issues/57903
+// https://github.com/machship/TypeScript/issues/57903
 interface Result<T, E> {
     [Symbol.iterator](): Generator<E, T, unknown>
 >[Symbol.iterator] : () => Generator<E, T, unknown>

@@ -2,7 +2,7 @@ intraBindingPatternReferences.ts(18,71): error TS7006: Parameter 'x' implicitly 
 
 
 ==== intraBindingPatternReferences.ts (1 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/59177
+    // https://github.com/machship/TypeScript/issues/59177
     
     function foo() { return a }
     

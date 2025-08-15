@@ -36,7 +36,7 @@ function f<X>(arg: X) {
 >x : Symbol(x, Decl(identicalGenericConditionalsWithInferRelated.ts, 4, 7))
 }
 
-// repro from https://github.com/microsoft/TypeScript/issues/26627
+// repro from https://github.com/machship/TypeScript/issues/26627
 export type Constructor<T> = new (...args: any[]) => T
 >Constructor : Symbol(Constructor, Decl(identicalGenericConditionalsWithInferRelated.ts, 8, 1))
 >T : Symbol(T, Decl(identicalGenericConditionalsWithInferRelated.ts, 11, 24))

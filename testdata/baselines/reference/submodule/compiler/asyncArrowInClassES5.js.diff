@@ -2,7 +2,7 @@
 +++ new.asyncArrowInClassES5.js
 @@= skipped -11, +11 lines =@@
  //// [asyncArrowInClassES5.js]
- // https://github.com/Microsoft/TypeScript/issues/16924
+ // https://github.com/machship/TypeScript/issues/16924
  // Should capture `this`
 -let Test = (() => {
 -    var _a;

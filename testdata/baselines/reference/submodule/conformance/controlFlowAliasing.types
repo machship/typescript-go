@@ -920,7 +920,7 @@ const a = obj.fn();
 >obj : { fn: () => boolean; }
 >fn : () => boolean
 
-// repro from https://github.com/microsoft/TypeScript/issues/53267
+// repro from https://github.com/machship/TypeScript/issues/53267
 class Utils {
 >Utils : Utils
 

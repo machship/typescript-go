@@ -8,17 +8,17 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/microsoft/typescript-go/external/ast"
-	"github.com/microsoft/typescript-go/external/checker"
-	"github.com/microsoft/typescript-go/external/compiler"
-	"github.com/microsoft/typescript-go/external/core"
-	"github.com/microsoft/typescript-go/external/nodebuilder"
-	"github.com/microsoft/typescript-go/external/printer"
-	"github.com/microsoft/typescript-go/external/scanner"
-	"github.com/microsoft/typescript-go/external/testutil"
-	"github.com/microsoft/typescript-go/external/testutil/baseline"
-	"github.com/microsoft/typescript-go/external/testutil/harnessutil"
-	"github.com/microsoft/typescript-go/external/tspath"
+	"github.com/machship/typescript-go/external/ast"
+	"github.com/machship/typescript-go/external/checker"
+	"github.com/machship/typescript-go/external/compiler"
+	"github.com/machship/typescript-go/external/core"
+	"github.com/machship/typescript-go/external/nodebuilder"
+	"github.com/machship/typescript-go/external/printer"
+	"github.com/machship/typescript-go/external/scanner"
+	"github.com/machship/typescript-go/external/testutil"
+	"github.com/machship/typescript-go/external/testutil/baseline"
+	"github.com/machship/typescript-go/external/testutil/harnessutil"
+	"github.com/machship/typescript-go/external/tspath"
 )
 
 var (

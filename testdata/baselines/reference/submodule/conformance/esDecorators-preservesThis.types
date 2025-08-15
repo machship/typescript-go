@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/esDecorators/esDecorators-preservesThis.ts] ////
 
 === esDecorators-preservesThis.ts ===
-// https://github.com/microsoft/TypeScript/issues/53752
+// https://github.com/machship/TypeScript/issues/53752
 
 declare class DecoratorProvider {
 >DecoratorProvider : DecoratorProvider

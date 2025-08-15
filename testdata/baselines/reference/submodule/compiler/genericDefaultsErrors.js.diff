@@ -59,6 +59,6 @@
 +} // error
  interface i10<T = number> {
  }
-+// https://github.com/Microsoft/TypeScript/issues/16221
++// https://github.com/machship/TypeScript/issues/16221
  interface SelfReference<T = SelfReference> {
  }

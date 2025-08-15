@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/asyncYieldStarContextualType.ts] ////
 
 === asyncYieldStarContextualType.ts ===
-// https://github.com/microsoft/TypeScript/issues/57903
+// https://github.com/machship/TypeScript/issues/57903
 interface Result<T, E> {
 >Result : Symbol(Result, Decl(asyncYieldStarContextualType.ts, 0, 0))
 >T : Symbol(T, Decl(asyncYieldStarContextualType.ts, 1, 17))

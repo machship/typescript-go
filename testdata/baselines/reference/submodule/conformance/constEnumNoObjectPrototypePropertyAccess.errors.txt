@@ -8,7 +8,7 @@ constEnumNoObjectPrototypePropertyAccess.ts(11,19): error TS2339: Property 'valu
 
 
 ==== constEnumNoObjectPrototypePropertyAccess.ts (7 errors) ====
-    // https://github.com/microsoft/TypeScript/issues/55421
+    // https://github.com/machship/TypeScript/issues/55421
     
     const enum Bebra {}
     

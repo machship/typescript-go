@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/noUsedBeforeDefinedErrorInTypeContext.ts] ////
 
 === noUsedBeforeDefinedErrorInTypeContext.ts ===
-// https://github.com/microsoft/TypeScript/issues/8775
+// https://github.com/machship/TypeScript/issues/8775
 
 interface IThing<T> {
 >IThing : Symbol(IThing, Decl(noUsedBeforeDefinedErrorInTypeContext.ts, 0, 0))

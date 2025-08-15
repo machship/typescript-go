@@ -20,7 +20,7 @@ function f3() {
 }
 
 // Based on comment:
-//   - https://github.com/microsoft/TypeScript/issues/49989#issuecomment-1852694486
+//   - https://github.com/machship/TypeScript/issues/49989#issuecomment-1852694486
 declare const yadda: { a?: number, b?: number } | undefined
 function f4() {
     const { a, b = a } = yadda ?? {};

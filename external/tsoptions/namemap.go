@@ -3,7 +3,7 @@ package tsoptions
 import (
 	"strings"
 
-	"github.com/microsoft/typescript-go/external/collections"
+	"github.com/machship/typescript-go/external/collections"
 )
 
 var (

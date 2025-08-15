@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/awaitUnionPromise.ts] ////
 
 //// [awaitUnionPromise.ts]
-// https://github.com/Microsoft/TypeScript/issues/18186
+// https://github.com/machship/TypeScript/issues/18186
 
 class AsyncEnumeratorDone { };
 
@@ -22,7 +22,7 @@ async function main() {
 
 
 //// [awaitUnionPromise.js]
-// https://github.com/Microsoft/TypeScript/issues/18186
+// https://github.com/machship/TypeScript/issues/18186
 class AsyncEnumeratorDone {
 }
 ;

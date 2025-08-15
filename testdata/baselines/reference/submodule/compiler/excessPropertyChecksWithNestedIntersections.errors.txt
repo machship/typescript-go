@@ -9,7 +9,7 @@ excessPropertyChecksWithNestedIntersections.ts(70,50): error TS2353: Object lite
 
 
 ==== excessPropertyChecksWithNestedIntersections.ts (8 errors) ====
-    // https://github.com/Microsoft/TypeScript/issues/13813
+    // https://github.com/machship/TypeScript/issues/13813
     
     interface A {
         x: string
@@ -45,7 +45,7 @@ excessPropertyChecksWithNestedIntersections.ts(70,50): error TS2353: Object lite
 !!! error TS2353: Object literal may only specify known properties, and 'y' does not exist in type 'A'.
 !!! related TS6500 excessPropertyChecksWithNestedIntersections.ts:8:5: The expected type comes from property 'a' which is declared here on type 'D'
     
-    // https://github.com/Microsoft/TypeScript/issues/18075
+    // https://github.com/machship/TypeScript/issues/18075
     
     export type MyType = { id: number; } & { name: string; } & { photo: { id: number; } & { url: string; } }
     
@@ -72,7 +72,7 @@ excessPropertyChecksWithNestedIntersections.ts(70,50): error TS2353: Object lite
         }
     };
     
-    // https://github.com/Microsoft/TypeScript/issues/28616
+    // https://github.com/machship/TypeScript/issues/28616
     
     export type View<T> = { [K in keyof T]: T[K] extends object ? boolean | View<T[K]> : boolean };
     

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/asyncArrowInClassES5.ts] ////
 
 //// [asyncArrowInClassES5.ts]
-// https://github.com/Microsoft/TypeScript/issues/16924
+// https://github.com/machship/TypeScript/issues/16924
 // Should capture `this`
 
 class Test {
@@ -10,7 +10,7 @@ class Test {
 
 
 //// [asyncArrowInClassES5.js]
-// https://github.com/Microsoft/TypeScript/issues/16924
+// https://github.com/machship/TypeScript/issues/16924
 // Should capture `this`
 class Test {
     static member = async (x) => { };

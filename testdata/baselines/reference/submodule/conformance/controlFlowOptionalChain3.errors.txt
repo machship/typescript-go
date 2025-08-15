@@ -5,7 +5,7 @@ controlFlowOptionalChain3.tsx(36,31): error TS18048: 'options' is possibly 'unde
 ==== controlFlowOptionalChain3.tsx (2 errors) ====
     /// <reference path="/.lib/react16.d.ts" />
     
-    // https://github.com/microsoft/TypeScript/issues/56482
+    // https://github.com/machship/TypeScript/issues/56482
     
     import React from "react";
     

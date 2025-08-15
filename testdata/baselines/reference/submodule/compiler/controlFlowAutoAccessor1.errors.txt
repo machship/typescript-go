@@ -29,7 +29,7 @@ controlFlowAutoAccessor1.ts(54,19): error TS7008: Member 'value' implicitly has 
       }
     }
     
-    // https://github.com/microsoft/TypeScript/issues/59728
+    // https://github.com/machship/TypeScript/issues/59728
     
     class Example3 {
       accessor value;

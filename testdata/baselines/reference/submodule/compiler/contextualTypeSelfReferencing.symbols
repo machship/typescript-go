@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/contextualTypeSelfReferencing.ts] ////
 
 === contextualTypeSelfReferencing.ts ===
-// repro from https://github.com/microsoft/TypeScript/issues/54048
+// repro from https://github.com/machship/TypeScript/issues/54048
 
 type narrow<def> = def extends string
 >narrow : Symbol(narrow, Decl(contextualTypeSelfReferencing.ts, 0, 0))

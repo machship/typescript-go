@@ -51,7 +51,7 @@ async function* f4() {
     }
 }
 === file5.ts ===
-// https://github.com/Microsoft/TypeScript/issues/21363
+// https://github.com/machship/TypeScript/issues/21363
 async function f5() {
 >f5 : Symbol(f5, Decl(file5.ts, 0, 0))
 
@@ -66,7 +66,7 @@ async function f5() {
     }
 }
 === file6.ts ===
-// https://github.com/Microsoft/TypeScript/issues/21363
+// https://github.com/machship/TypeScript/issues/21363
 async function* f6() {
 >f6 : Symbol(f6, Decl(file6.ts, 0, 0))
 
@@ -81,7 +81,7 @@ async function* f6() {
     }
 }
 === file7.ts ===
-// https://github.com/microsoft/TypeScript/issues/36166
+// https://github.com/machship/TypeScript/issues/36166
 async function* f7() {
 >f7 : Symbol(f7, Decl(file7.ts, 0, 0))
 

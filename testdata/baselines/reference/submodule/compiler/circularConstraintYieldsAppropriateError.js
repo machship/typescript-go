@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/circularConstraintYieldsAppropriateError.ts] ////
 
 //// [circularConstraintYieldsAppropriateError.ts]
-// https://github.com/Microsoft/TypeScript/issues/16861
+// https://github.com/machship/TypeScript/issues/16861
 class BaseType<T> {
     bar: T
 }
@@ -20,7 +20,7 @@ const foo = new Foo();
 foo.bar.test
 
 //// [circularConstraintYieldsAppropriateError.js]
-// https://github.com/Microsoft/TypeScript/issues/16861
+// https://github.com/machship/TypeScript/issues/16861
 class BaseType {
     bar;
 }

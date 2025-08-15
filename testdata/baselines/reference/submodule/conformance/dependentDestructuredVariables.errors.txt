@@ -251,7 +251,7 @@ dependentDestructuredVariables.ts(431,15): error TS2322: Type '1' is not assigna
     reducer("add", { a: 1, b: 3 });
     reducer("concat", { firstArr: [1, 2], secondArr: [3, 4] });
     
-    // repro from https://github.com/microsoft/TypeScript/pull/47190#issuecomment-1057603588
+    // repro from https://github.com/machship/TypeScript/pull/47190#issuecomment-1057603588
     
     type FooMethod = {
       method(...args:
@@ -444,7 +444,7 @@ dependentDestructuredVariables.ts(431,15): error TS2322: Type '1' is not assigna
         }
     }
     
-    // https://github.com/microsoft/TypeScript/issues/56312
+    // https://github.com/machship/TypeScript/issues/56312
     
     function parameterReassigned1([x, y]: [1, 2] | [3, 4]) {
       if (Math.random()) {
@@ -464,7 +464,7 @@ dependentDestructuredVariables.ts(431,15): error TS2322: Type '1' is not assigna
       }
     }
     
-    // https://github.com/microsoft/TypeScript/pull/56313#discussion_r1416482490
+    // https://github.com/machship/TypeScript/pull/56313#discussion_r1416482490
     
     const parameterReassignedContextualRest1: (...args: [1, 2] | [3, 4]) => void = (x, y) => {
       if (Math.random()) {

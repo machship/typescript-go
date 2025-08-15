@@ -3,7 +3,7 @@ awaitUsingDeclarationsInForOf.5.ts(8,19): error TS1123: Variable declaration lis
 
 
 ==== awaitUsingDeclarationsInForOf.5.ts (2 errors) ====
-    // https://github.com/microsoft/TypeScript/pull/55558#issuecomment-1817595357
+    // https://github.com/machship/TypeScript/pull/55558#issuecomment-1817595357
     
     declare const x: any[]
     

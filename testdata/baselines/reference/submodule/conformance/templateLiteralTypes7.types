@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/types/literal/templateLiteralTypes7.ts] ////
 
 === templateLiteralTypes7.ts ===
-// https://github.com/microsoft/TypeScript/issues/57807
+// https://github.com/machship/TypeScript/issues/57807
 
 interface NMap {
   1: 'A'

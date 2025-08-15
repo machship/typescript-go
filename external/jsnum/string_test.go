@@ -10,7 +10,7 @@ import (
 	"testing"
 
 	"github.com/go-json-experiment/json"
-	"github.com/microsoft/typescript-go/external/testutil/jstest"
+	"github.com/machship/typescript-go/external/testutil/jstest"
 	"gotest.tools/v3/assert"
 )
 

@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/templateExpressionAsPossiblyDiscriminantValue.ts] ////
 
 === templateExpressionAsPossiblyDiscriminantValue.ts ===
-// repro mentioned in https://github.com/microsoft/TypeScript/issues/53888
+// repro mentioned in https://github.com/machship/TypeScript/issues/53888
 
 type BiomePlainLinkProps = {
 >BiomePlainLinkProps : BiomePlainLinkProps

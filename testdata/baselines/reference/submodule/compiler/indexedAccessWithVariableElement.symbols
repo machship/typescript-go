@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/indexedAccessWithVariableElement.ts] ////
 
 === indexedAccessWithVariableElement.ts ===
-// repro from https://github.com/microsoft/TypeScript/issues/54420
+// repro from https://github.com/machship/TypeScript/issues/54420
 
 declare const array1: [...number[], number]
 >array1 : Symbol(array1, Decl(indexedAccessWithVariableElement.ts, 2, 13))

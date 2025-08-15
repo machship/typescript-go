@@ -1,7 +1,7 @@
 //// [tests/cases/compiler/awaitUnionPromise.ts] ////
 
 === awaitUnionPromise.ts ===
-// https://github.com/Microsoft/TypeScript/issues/18186
+// https://github.com/machship/TypeScript/issues/18186
 
 class AsyncEnumeratorDone { };
 >AsyncEnumeratorDone : Symbol(AsyncEnumeratorDone, Decl(awaitUnionPromise.ts, 0, 0))

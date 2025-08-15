@@ -1,7 +1,7 @@
 //// [tests/cases/conformance/classes/propertyMemberDeclarations/autoAccessorNoUseDefineForClassFields.ts] ////
 
 //// [file1.ts]
-// https://github.com/microsoft/TypeScript/issues/51528
+// https://github.com/machship/TypeScript/issues/51528
 class C1 {
     static accessor x = 0;
 }
@@ -41,7 +41,7 @@ class C6 {
 
 
 //// [file1.js]
-// https://github.com/microsoft/TypeScript/issues/51528
+// https://github.com/machship/TypeScript/issues/51528
 class C1 {
     static accessor x = 0;
 }

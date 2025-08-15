@@ -5,7 +5,7 @@ indexedAccessWithVariableElement.ts(13,7): error TS2322: Type 'number | undefine
 
 
 ==== indexedAccessWithVariableElement.ts (2 errors) ====
-    // repro from https://github.com/microsoft/TypeScript/issues/54420
+    // repro from https://github.com/machship/TypeScript/issues/54420
     
     declare const array1: [...number[], number]
     const el1: number = array1[0]

@@ -53,7 +53,7 @@ export const prepareConfigWithContextualSignature = ({
 >json : Symbol(json, Decl(index.js, 24, 22))
 }
 
-// Additional repros from https://github.com/microsoft/TypeScript/issues/59936
+// Additional repros from https://github.com/machship/TypeScript/issues/59936
 
 /**
  * @param {{ a?: { json?: string[] }}} [config]

@@ -15,7 +15,7 @@ eacher((a, b) => {
     b;
 });
 
-// TODO: https://github.com/microsoft/TypeScript/issues/53255
+// TODO: https://github.com/machship/TypeScript/issues/53255
 eacher((...args) => {
     const [a, b] = args;
     a;
@@ -33,7 +33,7 @@ eacher((a, b) => {
     a;
     b;
 });
-// TODO: https://github.com/microsoft/TypeScript/issues/53255
+// TODO: https://github.com/machship/TypeScript/issues/53255
 eacher((...args) => {
     const [a, b] = args;
     a;

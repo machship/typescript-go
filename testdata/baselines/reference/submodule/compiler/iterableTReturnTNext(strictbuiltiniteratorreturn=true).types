@@ -74,7 +74,7 @@ const r3: number | undefined = set.values().next().value;
 >next : (...[value]: [] | [unknown]) => IteratorResult<number, undefined>
 >value : number | undefined
 
-// based on: https://github.com/microsoft/TypeScript/blob/15f67e0b482faf9f6a3ab9965f3c11196bf3e99b/src/harness/compilerImpl.ts#L77
+// based on: https://github.com/machship/TypeScript/blob/15f67e0b482faf9f6a3ab9965f3c11196bf3e99b/src/harness/compilerImpl.ts#L77
 class MyMap implements Map<string, number> {
 >MyMap : MyMap
 
